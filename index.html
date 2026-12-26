@@ -58,7 +58,7 @@ details{margin-top:12px}summary{cursor:pointer;color:var(--gold);font-weight:600
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,285px),1fr));gap:8px}
 .up{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center;background:var(--pan);border:1px solid #2a3036;border-radius:5px;padding:8px 11px;width:100%;text-align:left;color:inherit;text-decoration:none}
 .up:hover{background:var(--card)}.pip{display:flex;gap:3px;align-items:end;height:20px}.pip i{width:6px;background:#414a52;border-radius:1px}.pip i:nth-child(1){height:8px}.pip i:nth-child(2){height:14px}.pip i:nth-child(3){height:20px}.pip i.f{background:var(--fel)}
-@media(max-width:1080px){.sheet{grid-template-columns:minmax(0,1fr)}.sheet .stage{order:-1}}@media(max-width:560px){.stage{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:1080px){.sheet{grid-template-columns:minmax(0,1fr)}.sheet .stage{order:-1}}@media(max-width:560px){.stage{grid-template-columns:minmax(0,1fr)}}.stage:not(:has(.tip)){grid-template-columns:minmax(0,1fr)}.stage:not(:has(.tip))>div{max-width:560px}
 </style>
 <section id="s-item"><div class="sheet"><div class="pan doll" id="doll"></div><div class="pan stage" id="ans" aria-live="polite"><div><div class="big mid">Loading</div><p class="dim">Getting your gear ready.</p></div></div></div><div class="strip" id="strip"></div></section>
 <style>
