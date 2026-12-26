@@ -48,14 +48,15 @@ export async function harvest({ wcl, out, names, goal = GOAL, until = Infinity, 
         try { for (let i = 0; i < 4 && !L.length; i++) { const x = parsed(((await wcl.ask('rankings', rankQuery(t.boss, cls, spec, page, day()), 3)).worldData.encounter || {}).characterRankings) || {}; L = (x.rankings || []).filter(q => q.report && q.report.code && q.report.fightID); if (t.want === 'top') break; } } catch (e) { if (!(e instanceof Bad)) throw e; }
         st.asked[key] = n + 1; save(); go = true; const pickd = L.map(q => [rnd(), q]).sort((a, b) => a[0] - b[0]).slice(0, 2); for (const [, q] of pickd) await take({ code: q.report.code, fight: q.report.fightID, boss: t.boss, src: t.want }); B = tally(kills); } }
   } catch (e) { if (!(e instanceof Stop)) { save(); throw e; } why = e.message; }
-  const r = wcl.rate(); st.runs = [...st.runs.slice(-59), { at: new Date(start).toISOString(), added, why, spent: r && r.pointsSpentThisHour, cost: Object.fromEntries(Object.entries(wcl.cost).map(([k, c]) => [k, +(c.points / c.n).toFixed(1)])) }]; save();
+  const r = wcl.rate(); st.runs = [...st.runs.slice(-59), { at: new Date(start).toISOString(), added, why, spent: r && r.pointsSpentThisHour, cost: Object.fromEntries(Object.entries(wcl.cost).map(([k, c]) => [k, `${(c.points / c.n).toFixed(1)}, of which lists ${(c.lists / c.n).toFixed(1)}`])) }]; save();
   return { added, why, total: kills.length, table: Object.entries(st.bosses || {}).map(([i, n]) => ({ boss: n, kills: (B[i] || {}).n || 0, random: (B[i] || {}).random || 0, players: kills.filter(k => k.boss === +i).reduce((s, k) => s + k.players.length, 0) })), cost: st.runs[st.runs.length - 1].cost, missing: st.missing };
 }
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 export const bossNames = () => JSON.parse(readFileSync(join(HERE, '../facts.json'), 'utf8')).raids.flatMap(r => r.bosses.map(b => [...new Set([b.n, ...(b.m || [])])]));
 if (import.meta.url === pathToFileURL(process.argv[1] || '').href) {
-  const arg = (n, d) => { const i = process.argv.indexOf('--' + n); return i < 0 ? d : process.argv[i + 1]; }, wcl = client({ id: process.env.WCL_ID, secret: process.env.WCL_SECRET });
+  const arg = (n, d) => { const i = process.argv.indexOf('--' + n); return i < 0 ? d : process.argv[i + 1]; }, wcl = client({ id: process.env.WCL_ID, secret: process.env.WCL_SECRET, reserve: 25 });
   const r = await harvest({ wcl, out: arg('out', 'data'), names: bossNames(), until: Date.now() + arg('minutes', 50) * 60000 });
+  const q = wcl.rate(); writeFileSync(join(arg('out', 'data'), '..', 'next'), `${r.why === 'done' ? 'done' : 'stop'} ${(q ? q.pointsResetIn : 600) + 20}\n`);
   console.log(`Added ${r.added} kills (${r.total} in all). Stopped: ${r.why}. Points per request:`, r.cost); console.table(r.table); if ((r.missing || []).length) console.log('Not found at Warcraft Logs:', r.missing.join(', '));
 }
