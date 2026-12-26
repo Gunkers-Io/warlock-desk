@@ -8,6 +8,9 @@ on:
     inputs: { mode: { type: choice, options: [probe, harvest], default: probe } }
 permissions: { contents: read }
 concurrency: { group: benchmarks, cancel-in-progress: false }
+env:
+  # a push to the side branch only does the tiny check, unless its message says [harvest]
+  HARVEST: ${{ github.event_name == 'schedule' || inputs.mode == 'harvest' || contains(github.event.head_commit.message, '[harvest]') }}
 jobs:
   run:
     runs-on: ubuntu-latest
@@ -20,20 +23,20 @@ jobs:
         with: { node-version: 22 }
       - run: node --test bench/test/*.test.mjs
       - name: Tiny check of the secrets
-        if: github.event_name == 'push' || inputs.mode == 'probe'
+        if: env.HARVEST != 'true'
         run: node bench/probe.mjs
         env: { WCL_ID: '${{ secrets.WCL_ID }}', WCL_SECRET: '${{ secrets.WCL_SECRET }}' }
       - name: Fetch what we have
-        if: github.event_name == 'schedule' || inputs.mode == 'harvest'
+        if: env.HARVEST == 'true'
         run: |
           url="https://github.com/$GITHUB_REPOSITORY"
           if git ls-remote --exit-code --heads "$url" benchmarks; then git clone --depth 1 --branch benchmarks "$url" ../data; else git init -b benchmarks ../data && git -C ../data remote add origin "$url"; fi
       - name: Collect
-        if: github.event_name == 'schedule' || inputs.mode == 'harvest'
+        if: env.HARVEST == 'true'
         run: node bench/harvest.mjs --out ../data --minutes 45
         env: { WCL_ID: '${{ secrets.WCL_ID }}', WCL_SECRET: '${{ secrets.WCL_SECRET }}' }
       - name: Keep it, also after a failed or cancelled run
-        if: always() && (github.event_name == 'schedule' || inputs.mode == 'harvest')
+        if: always() && env.HARVEST == 'true'
         env: { TOKEN: '${{ github.token }}' }
         run: |
           cd ../data && find . -name '*.tmp' -delete && git add -A
