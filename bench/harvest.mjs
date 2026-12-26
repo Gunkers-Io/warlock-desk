@@ -24,6 +24,16 @@ export const killsQuery = (boss, from, page) => `worldData{encounter(id:${+boss}
 export async function killPage(wcl, boss, from, page) { const x = parsed(((await wcl.ask('kill list', killsQuery(boss, from, page), 3)).worldData.encounter || {}).fightRankings) || {}; if (x.error) throw new Bad(x.error); return (x.rankings || []).filter(q => q.report && q.report.code && q.report.fightID).map(q => ({ code: q.report.code, fight: q.report.fightID, boss, src: 'random', guild: guildKey(q.guild), at: Math.round(q.startTime / 60000), dur: q.duration / 1000 })); }
 export const rankQuery = (boss, cls, spec, page, from = 0) => `worldData{encounter(id:${+boss}){characterRankings(className:"${word(cls)}",specName:"${word(spec)}",metric:dps,page:${+page}${from ? between(from) : ''})}}`;
 
+// The pink ghost: the five best ranked logs of every spec on every boss. Only where to find them: the site reads the fight itself.
+export const SPECS = ['Druid/Balance', 'Druid/Feral', 'Hunter/BeastMastery', 'Hunter/Marksmanship', 'Hunter/Survival', 'Mage/Arcane', 'Mage/Fire', 'Mage/Frost', 'Paladin/Retribution', 'Priest/Shadow', 'Rogue/Assassination', 'Rogue/Combat', 'Rogue/Subtlety', 'Shaman/Elemental', 'Shaman/Enhancement', 'Warlock/Affliction', 'Warlock/Demonology', 'Warlock/Destruction', 'Warrior/Arms', 'Warrior/Fury'];
+// the same name code as in the site (shell.js), so no names are stored
+export const nameCode = s => { let h = 2166136261; for (const c of String(s)) h = Math.imul(h ^ c.codePointAt(0), 16777619); return (h >>> 0).toString(36); };
+export async function topFive({ wcl, out, bosses, now = Date.now, until = Infinity }) {
+  const file = join(out, 'top.json'); let T = {}; if (existsSync(file)) try { T = JSON.parse(readFileSync(file, 'utf8')); } catch { /* made again */ }
+  for (const boss of bosses.keys()) for (const sp of SPECS) { const old = (T[boss] = T[boss] || {})[sp]; if (old && now() - old.at < 7 * 864e5) continue; if (now() > until) throw new Stop('time is up');
+    const [cls, spec] = sp.split('/'); let L = [], n = 0; try { const x = parsed(((await wcl.ask('rankings', rankQuery(boss, cls, spec, 1), 3)).worldData.encounter || {}).characterRankings) || {}; n = (x.rankings || []).length; L = (x.rankings || []).filter(q => q.report && q.report.code && q.report.fightID).slice(0, 5); } catch (e) { if (!(e instanceof Bad)) throw e; }
+    T[boss][sp] = { at: now(), n, l: L.map(q => [q.report.code, q.report.fightID, nameCode(q.name), Math.round(q.amount), Math.round(q.duration / 1000)]) }; put(file, T); }
+  return T; }
 export async function harvest({ wcl, out, names, goal = GOAL, until = Infinity, now = Date.now, rnd = Math.random, log = console.log }) {
   const file = join(out, 'state.json'); let st = { v: 1, zones: null, bad: {}, plan: {}, asked: {}, runs: [] }; if (existsSync(file)) try { st = { ...st, ...JSON.parse(readFileSync(file, 'utf8')) }; } catch { log('state.json was broken, starting it again'); }
   const kills = loadKills(out), seen = new Set([...kills.map(k => k.code + '-' + k.fight), ...Object.keys(st.bad)]); let B = tally(kills), added = 0, why = 'done', errors = 0; const save = () => put(file, st), start = now();
@@ -36,6 +46,7 @@ export async function harvest({ wcl, out, names, goal = GOAL, until = Infinity, 
   try {
     if (!st.zones) { Object.assign(st, await findBosses(wcl, names)); save(); }
     const bosses = new Map(Object.entries(st.bosses).map(([i, n]) => [+i, n]));
+    await topFive({ wcl, out, bosses, now, until });
     // 1. random kills, one page per boss in turn, so all bosses fill up together
     for (let busy = true; busy;) { busy = false; for (const boss of bosses.keys()) { if (full(B, boss, 'random', goal)) continue; if (now() > until) throw new Stop('time is up');
       let p = st.plan[boss]; if (!p || p.tries >= 60) { if (p && now() - p.made < 7 * 864e5 && p.round >= 3) continue; p = st.plan[boss] = { made: now(), round: p && now() - p.made < 7 * 864e5 ? p.round + 1 : 1, tries: 0, s: slices(now(), rnd) }; }
