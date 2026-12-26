@@ -1,7 +1,7 @@
 // A look around, for building only. No names.
 import { client, parsed } from './wcl.mjs'; import { reportsQuery, rankQuery } from './harvest.mjs';
 const w = client({ id: process.env.WCL_ID, secret: process.env.WCL_SECRET }), hide = (k, v) => ['name', 'server', 'guild', 'code', 'guid'].includes(k) ? undefined : v;
-const r = (await w.ask('reports', reportsQuery(3002, 3, 3, Date.now() - 2 * 864e5))).reportData.reports.data, x = r.find(q => q.fights.length > 3), f = x.fights[2].id, rep = q => `reportData{report(code:"${x.code}",allowUnlisted:true){${q}}}`;
+const r = (await w.ask('reports', reportsQuery(3002, 3, 12, Date.now() - 2 * 864e5))).reportData.reports.data, x = r.find(q => q.fights.length > 3), f = x.fights[2].id, rep = q => `reportData{report(code:"${x.code}",allowUnlisted:true){${q}}}`;
 const t = async (n, q, show) => { try { const d = await w.ask(n, q); console.log(n, show(d)); return d; } catch (e) { console.log(n, 'ERR', e.message); } };
 const ro = d => { const k = (parsed(d.reportData.report.rankings) || {}).data || []; return JSON.stringify(k.map(q => Object.fromEntries(Object.entries(q.roles || {}).map(([a, b]) => [a, (b.characters || []).length])))) + JSON.stringify((((k[0] || {}).roles || {}).dps || { characters: [] }).characters[0] || null, hide).slice(0, 500); };
 await t('args', 'a:__type(name:"Report"){fields{name args{name type{name kind}}}}', d => JSON.stringify(d.a.fields.filter(q => ['rankings', 'rankedCharacters', 'playerDetails', 'table'].includes(q.name)).map(q => [q.name, q.args.map(a => a.name + ':' + (a.type.name || a.type.kind))])));
