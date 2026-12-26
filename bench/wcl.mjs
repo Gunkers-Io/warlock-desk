@@ -3,8 +3,12 @@ const HOST = 'https://www.warcraftlogs.com', RATE = 'rateLimitData{limitPerHour 
 export class Stop extends Error {}                  // out of points: finish quietly, the next run carries on
 export class Bad extends Error {}                   // this one request is no good: skip it
 
+// what is wrong with the keys, in words, never the keys
+const UUID = /^[0-9a-f]{8}(-[0-9a-f]{4}){3}-[0-9a-f]{12}$/i, PUBLIC = ['01a2b377-a073-72e9-8c25-a0599a62cd6a', '01a2b471-db38-7020-b025-63aeed700325'];
+export const shape = (id, secret) => id === secret ? 'Both hold the same value.' : UUID.test(secret) && !UUID.test(id) ? 'They look swapped.' : !UUID.test(id) ? 'WCL_ID does not look like a client ID.' : PUBLIC.includes(id) ? 'WCL_ID is one of the two public clients, which have no secret.' : UUID.test(secret) ? 'WCL_SECRET holds a client ID, not a secret.' : /\s/.test(secret) ? 'WCL_SECRET has a space or line break inside.' : secret.length < 30 ? 'WCL_SECRET looks cut off.' : 'Both have the right form, so the secret does not belong to this ID.';
 export function client({ id, secret, fetchFn = fetch, reserve = 150, wait = ms => new Promise(r => setTimeout(r, ms)), timeout = 90000 }) {
   if (!id || !secret) throw new Error('WCL_ID or WCL_SECRET is missing');
+  id = id.trim(); secret = secret.trim();            // a pasted space or line end is not part of the key
   let token = null, rate = null; const cost = {};
   const hide = s => [id, secret, token].filter(Boolean).reduce((t, x) => t.split(x).join('***'), String(s)).slice(0, 300);
   const post = async (path, headers, body) => {
@@ -18,7 +22,7 @@ export function client({ id, secret, fetchFn = fetch, reserve = 150, wait = ms =
     for (let go = 0; go < 3; go++) {
       const r = await post('/oauth/token', { 'Content-Type': 'application/x-www-form-urlencoded', Authorization: 'Basic ' + Buffer.from(id + ':' + secret).toString('base64') }, 'grant_type=client_credentials');
       if (r.status === 200 && r.json && r.json.access_token) { token = r.json.access_token; return; }
-      if (r.status === 400 || r.status === 401) throw new Error('Warcraft Logs refused WCL_ID and WCL_SECRET (' + r.status + ')');
+      if (r.status === 400 || r.status === 401) throw new Error('Warcraft Logs refused WCL_ID and WCL_SECRET (' + r.status + '). ' + shape(id, secret));
       await wait(4000 * (go + 1));
     }
     throw new Error('Could not sign in to Warcraft Logs');
