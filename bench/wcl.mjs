@@ -1,6 +1,8 @@
 // Warcraft Logs v2 with client credentials. Never prints the id, the secret or the token.
-const HOST = 'https://www.warcraftlogs.com', RATE = 'rateLimitData{limitPerHour pointsSpentThisHour pointsResetIn}';
+const LISTS = new Set(['kill list', 'rankings']);
+const HOST = 'https://www.warcraftlogs.com', RATE = 'rateLimitData{limitPerHour pointsSpentThisHour pointsResetIn databaseLimitPerHour databasePointsSpentThisHour currentRequest}';
 export class Stop extends Error {}                  // out of points: finish quietly, the next run carries on
+export class NoLists extends Stop {}                // out of database points: no lists or rankings this hour, reading fights may still work
 export class Bad extends Error {}                   // this one request is no good: skip it
 
 // what is wrong with the keys, in words, never the keys
@@ -31,6 +33,7 @@ export function client({ id, secret, fetchFn = fetch, reserve = 150, wait = ms =
   async function ask(kind, query, need = 10) {
     if (!token) await login();
     if (rate && rate.limitPerHour - rate.pointsSpentThisHour - need < reserve) throw new Stop('hourly points used up');
+    if (rate && LISTS.has(kind) && rate.databaseLimitPerHour - rate.databasePointsSpentThisHour < 5) throw new NoLists('hourly list points used up');
     for (let go = 0; ; go++) {
       const r = await post('/api/v2/client', { 'Content-Type': 'application/json', Authorization: 'Bearer ' + token }, JSON.stringify({ query: `query{${RATE} ${query}}` }));
       if (r.status === 429) throw new Stop('Warcraft Logs says slow down');
@@ -38,8 +41,8 @@ export function client({ id, secret, fetchFn = fetch, reserve = 150, wait = ms =
       if ((r.status === 0 || r.status >= 500) && go < 3) { await wait(3000 * 2 ** go); continue; }
       if (!r.json) throw new Bad(r.why);
       const now = r.json.data && r.json.data.rateLimitData;
-      if (now) { const spent = rate && now.pointsSpentThisHour >= rate.pointsSpentThisHour ? now.pointsSpentThisHour - rate.pointsSpentThisHour : null; rate = now; if (spent != null) { const c = cost[kind] = cost[kind] || { n: 0, points: 0 }; c.n++; c.points += spent; } }
-      if (r.json.errors && r.json.errors.length) { const m = hide(r.json.errors.map(e => e.message).join('; ')); if (/rate limit|too many|points remaining/i.test(m)) throw new Stop(m); throw new Bad(m); }
+      if (now) { rate = now; const q = now.currentRequest || {}, c = cost[kind] = cost[kind] || { n: 0, points: 0, lists: 0 }; c.n++; c.points += q.total || 0; c.lists += q.database || 0; }
+      if (r.json.errors && r.json.errors.length) { const m = hide(r.json.errors.map(e => e.message).join('; ')); if (/database points/i.test(m)) throw new NoLists(m); if (/rate limit|too many|points remaining/i.test(m)) throw new Stop(m); throw new Bad(m); }
       if (!r.json.data) throw new Bad(r.why);
       return r.json.data;
     }
