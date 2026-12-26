@@ -1,5 +1,5 @@
 // Warcraft Logs v2 with client credentials. Never prints the id, the secret or the token.
-const LISTS = new Set(['kill list', 'rankings']);
+const LISTS = new Set(['kill list', 'rankings', 'kill']);
 const HOST = 'https://www.warcraftlogs.com', RATE = 'rateLimitData{limitPerHour pointsSpentThisHour pointsResetIn databaseLimitPerHour databasePointsSpentThisHour currentRequest}';
 export class Stop extends Error {}                  // out of points: finish quietly, the next run carries on
 export class NoLists extends Stop {}                // out of database points: no lists or rankings this hour, reading fights may still work
@@ -8,7 +8,8 @@ export class Bad extends Error {}                   // this one request is no go
 // what is wrong with the keys, in words, never the keys
 const UUID = /^[0-9a-f]{8}(-[0-9a-f]{4}){3}-[0-9a-f]{12}$/i, PUBLIC = ['01a2b377-a073-72e9-8c25-a0599a62cd6a', '01a2b471-db38-7020-b025-63aeed700325'];
 export const shape = (id, secret) => id === secret ? (UUID.test(id) ? 'Both hold the client ID: WCL_SECRET is wrong.' : 'Both hold the secret: WCL_ID is wrong.') : UUID.test(secret) && !UUID.test(id) ? 'They look swapped.' : !UUID.test(id) ? 'WCL_ID does not look like a client ID.' : PUBLIC.includes(id) ? 'WCL_ID is one of the two public clients, which have no secret.' : UUID.test(secret) ? 'WCL_SECRET holds a client ID, not a secret.' : /\s/.test(secret) ? 'WCL_SECRET has a space or line break inside.' : secret.length < 30 ? 'WCL_SECRET looks cut off.' : 'Both have the right form, so the secret does not belong to this ID.';
-export function client({ id, secret, fetchFn = fetch, reserve = 150, wait = ms => new Promise(r => setTimeout(r, ms)), timeout = 90000 }) {
+const room = x => typeof x === 'function' ? x() : x;
+export function client({ id, secret, fetchFn = fetch, reserve = 150, lists = 5, wait = ms => new Promise(r => setTimeout(r, ms)), timeout = 90000 }) {
   if (!id || !secret) throw new Error('WCL_ID or WCL_SECRET is missing');
   id = id.trim(); secret = secret.trim();            // a pasted space or line end is not part of the key
   let token = null, rate = null; const cost = {};
@@ -32,8 +33,8 @@ export function client({ id, secret, fetchFn = fetch, reserve = 150, wait = ms =
   // kind is only a label for the price list. need: points this request may cost
   async function ask(kind, query, need = 10) {
     if (!token) await login();
-    if (rate && rate.limitPerHour - rate.pointsSpentThisHour - need < reserve) throw new Stop('hourly points used up');
-    if (rate && LISTS.has(kind) && rate.databaseLimitPerHour - rate.databasePointsSpentThisHour < 5) throw new NoLists('hourly list points used up');
+    if (rate && rate.limitPerHour - rate.pointsSpentThisHour - need < room(reserve)) throw new Stop('hourly points used up');
+    if (rate && LISTS.has(kind) && rate.databaseLimitPerHour - rate.databasePointsSpentThisHour < room(lists)) throw new NoLists('hourly list points used up');
     for (let go = 0; ; go++) {
       const r = await post('/api/v2/client', { 'Content-Type': 'application/json', Authorization: 'Bearer ' + token }, JSON.stringify({ query: `query{${RATE} ${query}}` }));
       if (r.status === 429) throw new Stop('Warcraft Logs says slow down');

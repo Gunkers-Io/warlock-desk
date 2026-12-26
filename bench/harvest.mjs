@@ -52,10 +52,12 @@ export async function harvest({ wcl, out, names, goal = GOAL, until = Infinity, 
   return { added, why, total: kills.length, table: Object.entries(st.bosses || {}).map(([i, n]) => ({ boss: n, kills: (B[i] || {}).n || 0, random: (B[i] || {}).random || 0, players: kills.filter(k => k.boss === +i).reduce((s, k) => s + k.players.length, 0) })), cost: st.runs[st.runs.length - 1].cost, missing: st.missing };
 }
 
+// The site and this job share one allowance per Warcraft Logs account. By day most of the lists are left for visitors, from midnight to eight we use it all.
+export const night = (h = new Date().getUTCHours()) => h < 8;
 const HERE = dirname(fileURLToPath(import.meta.url));
 export const bossNames = () => JSON.parse(readFileSync(join(HERE, '../facts.json'), 'utf8')).raids.flatMap(r => r.bosses.map(b => [...new Set([b.n, ...(b.m || [])])]));
 if (import.meta.url === pathToFileURL(process.argv[1] || '').href) {
-  const arg = (n, d) => { const i = process.argv.indexOf('--' + n); return i < 0 ? d : process.argv[i + 1]; }, wcl = client({ id: process.env.WCL_ID, secret: process.env.WCL_SECRET, reserve: 25 });
+  const arg = (n, d) => { const i = process.argv.indexOf('--' + n); return i < 0 ? d : process.argv[i + 1]; }, wcl = client({ id: process.env.WCL_ID, secret: process.env.WCL_SECRET, reserve: () => night() ? 25 : 300, lists: () => night() ? 5 : 110 });
   const r = await harvest({ wcl, out: arg('out', 'data'), names: bossNames(), until: Date.now() + arg('minutes', 50) * 60000 });
   const q = wcl.rate(); writeFileSync(join(arg('out', 'data'), '..', 'next'), `${r.why === 'done' ? 'done' : 'stop'} ${(q ? q.pointsResetIn : 600) + 20}\n`);
   console.log(`Added ${r.added} kills (${r.total} in all). Stopped: ${r.why}. Points per request:`, r.cost); console.table(r.table); if ((r.missing || []).length) console.log('Not found at Warcraft Logs:', r.missing.join(', '));
