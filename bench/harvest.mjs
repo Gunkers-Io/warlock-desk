@@ -4,8 +4,8 @@ import { mkdirSync, readdirSync, readFileSync, writeFileSync, renameSync, exists
 import { join, dirname } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { client, parsed, word, Stop, Bad } from './wcl.mjs';
-import { fetchKill, readKill, VERSION } from './read.mjs';
-import { tally, same, full, fromReport, thin, GOAL } from './pick.mjs';
+import { fetchKill, readKill, guildKey, VERSION } from './read.mjs';
+import { tally, same, full, thin, slices, pages, draw, SLICE, GOAL } from './pick.mjs';
 
 const put = (file, x) => { mkdirSync(dirname(file), { recursive: true }); writeFileSync(file + '.tmp', JSON.stringify(x)); renameSync(file + '.tmp', file); };
 export const norm = s => String(s || '').toLowerCase().normalize('NFD').replace(/[^a-z]/g, '');
@@ -19,11 +19,13 @@ export async function findBosses(wcl, names) {
   if (all.length < 3) throw new Error('Our bosses were not found at Warcraft Logs');
   return { zones: zones.map(z => ({ id: z.id, name: z.name })), bosses: Object.fromEntries(all.map(b => [b.id, b.name])), missing: names.filter(n => !all.some(b => n.some(a => norm(b.name).includes(norm(a))))).map(n => n[0]) };
 }
-export const reportsQuery = (zone, page, limit = 25, end = null) => `reportData{reports(zoneID:${+zone},page:${+page},limit:${+limit}${end ? `,endTime:${+end}` : ''}){has_more_pages data{code startTime guild{id} fights(killType:Kills){id encounterID startTime endTime}}}}`;
-export const rankQuery = (boss, cls, spec, page) => `worldData{encounter(id:${+boss}){characterRankings(className:"${word(cls)}",specName:"${word(spec)}",metric:dps,page:${+page})}}`;
+const between = from => `,filter:"date.${Math.round(from)}.${Math.round(from + SLICE)}"`;
+export const killsQuery = (boss, from, page) => `worldData{encounter(id:${+boss}){fightRankings(metric:speed,page:${+page}${between(from)})}}`;
+export async function killPage(wcl, boss, from, page) { const x = parsed(((await wcl.ask('kill list', killsQuery(boss, from, page), 3)).worldData.encounter || {}).fightRankings) || {}; if (x.error) throw new Bad(x.error); return (x.rankings || []).filter(q => q.report && q.report.code && q.report.fightID).map(q => ({ code: q.report.code, fight: q.report.fightID, boss, src: 'random', guild: guildKey(q.guild), at: Math.round(q.startTime / 60000), dur: q.duration / 1000 })); }
+export const rankQuery = (boss, cls, spec, page, from = 0) => `worldData{encounter(id:${+boss}){characterRankings(className:"${word(cls)}",specName:"${word(spec)}",metric:dps,page:${+page}${from ? between(from) : ''})}}`;
 
 export async function harvest({ wcl, out, names, goal = GOAL, until = Infinity, now = Date.now, rnd = Math.random, log = console.log }) {
-  const file = join(out, 'state.json'); let st = { v: 1, zones: null, bad: {}, page: {}, asked: {}, runs: [] }; if (existsSync(file)) try { st = { ...st, ...JSON.parse(readFileSync(file, 'utf8')) }; } catch { log('state.json was broken, starting it again'); }
+  const file = join(out, 'state.json'); let st = { v: 1, zones: null, bad: {}, plan: {}, asked: {}, runs: [] }; if (existsSync(file)) try { st = { ...st, ...JSON.parse(readFileSync(file, 'utf8')) }; } catch { log('state.json was broken, starting it again'); }
   const kills = loadKills(out), seen = new Set([...kills.map(k => k.code + '-' + k.fight), ...Object.keys(st.bad)]); let B = tally(kills), added = 0, why = 'done', errors = 0; const save = () => put(file, st), start = now();
   const take = async j => { const id = j.code + '-' + j.fight; if (seen.has(id) || full(B, j.boss, j.src, goal)) return; if (now() > until) throw new Stop('time is up'); let k;
     // cheap checks before spending points
@@ -34,18 +36,16 @@ export async function harvest({ wcl, out, names, goal = GOAL, until = Infinity, 
   try {
     if (!st.zones) { Object.assign(st, await findBosses(wcl, names)); save(); }
     const bosses = new Map(Object.entries(st.bosses).map(([i, n]) => [+i, n]));
-    // 1. random raids: pages of recent reports, walked from a fixed moment so pages do not shift
-    for (const z of st.zones) { let pg = st.page[z.id], empty = 0;
-      if (!pg || pg.over && now() - pg.end > 7 * 864e5) pg = st.page[z.id] = { end: now(), n: 0, over: false, ids: (pg || {}).ids || [] };
-      while (!pg.over) { if (now() > until) throw new Stop('time is up');
-        let r; try { r = (await wcl.ask('reports', reportsQuery(z.id, pg.n + 1, 25, pg.end), 20)).reportData.reports; } catch (e) { if (!(e instanceof Bad)) throw e; log('Report list refused: ' + e.message); pg.over = true; pg.refused = String(e.message).slice(0, 120); save(); break; }
-        const list = r.data || [], before = added; for (const f of list.flatMap(x => x.fights || [])) if (bosses.has(f.encounterID) && !pg.ids.includes(f.encounterID)) pg.ids.push(f.encounterID);
-        for (const [, rep] of list.map(x => [rnd(), x]).sort((a, b) => a[0] - b[0])) for (const j of fromReport(rep, bosses, B, seen, goal)) await take(j);
-        pg.n++; empty = added === before ? empty + 1 : 0; pg.over = !r.has_more_pages || !list.length || empty >= 25 || pg.ids.length > 0 && pg.ids.every(b => full(B, b, 'random', goal)); save(); } }
+    // 1. random kills, one page per boss in turn, so all bosses fill up together
+    for (let busy = true; busy;) { busy = false; for (const boss of bosses.keys()) { if (full(B, boss, 'random', goal)) continue; if (now() > until) throw new Stop('time is up');
+      let p = st.plan[boss]; if (!p || p.tries >= 60) { if (p && now() - p.made < 7 * 864e5 && p.round >= 3) continue; p = st.plan[boss] = { made: now(), round: p && now() - p.made < 7 * 864e5 ? p.round + 1 : 1, tries: 0, s: slices(now(), rnd) }; }
+      busy = true; for (const s of p.s) if (s[1] == null) { s[1] = await pages(async n => (await killPage(wcl, boss, s[0], n)).length > 0); save(); }
+      p.tries++; const d = draw(p.s, rnd); if (!d) { p.tries = 60; save(); continue; } const L = (await killPage(wcl, boss, d.from, d.page)).filter(j => !seen.has(j.code + '-' + j.fight)); save();
+      for (const [, j] of L.map(q => [rnd(), q]).sort((a, b) => a[0] - b[0]).slice(0, 2)) await take(j); } }
     // 2. thin specs: ask the ranking of that spec. Strong logs from page 1, others spread over all pages
     const specs = [...new Set(kills.flatMap(k => k.players.filter(p => p.role === 'dps' && p.spec).map(p => p.cls + '/' + p.spec)))];
-    for (let go = true; go;) { go = false; for (const t of thin(B, bosses, specs, goal)) { const key = `${t.boss}/${t.spec}/${t.want}`, n = st.asked[key] || 0; if (n >= 2) continue; if (now() > until) throw new Stop('time is up'); const [cls, spec] = t.spec.split('/'); let L = [], page = t.want === 'top' ? 1 : 2 + Math.floor(rnd() * 18);
-        try { for (let i = 0; i < 3 && !L.length; i++, page = Math.ceil(page / 3)) { const x = parsed(((await wcl.ask('rankings', rankQuery(t.boss, cls, spec, page), 3)).worldData.encounter || {}).characterRankings) || {}; L = (x.rankings || []).filter(q => q.report && q.report.code && q.report.fightID); if (page === 1) break; } } catch (e) { if (!(e instanceof Bad)) throw e; }
+    for (let go = true; go;) { go = false; for (const t of thin(B, bosses, specs, goal)) { const key = `${t.boss}/${t.spec}/${t.want}`, n = st.asked[key] || 0; if (n >= 2) continue; if (now() > until) throw new Stop('time is up'); const [cls, spec] = t.spec.split('/'); let L = [], page = 1; const day = () => t.want === 'top' ? 0 : slices(now(), rnd, 1)[0][0];
+        try { for (let i = 0; i < 4 && !L.length; i++) { const x = parsed(((await wcl.ask('rankings', rankQuery(t.boss, cls, spec, page, day()), 3)).worldData.encounter || {}).characterRankings) || {}; L = (x.rankings || []).filter(q => q.report && q.report.code && q.report.fightID); if (t.want === 'top') break; } } catch (e) { if (!(e instanceof Bad)) throw e; }
         st.asked[key] = n + 1; save(); go = true; const pickd = L.map(q => [rnd(), q]).sort((a, b) => a[0] - b[0]).slice(0, 2); for (const [, q] of pickd) await take({ code: q.report.code, fight: q.report.fightID, boss: t.boss, src: t.want }); B = tally(kills); } }
   } catch (e) { if (!(e instanceof Stop)) { save(); throw e; } why = e.message; }
   const r = wcl.rate(); st.runs = [...st.runs.slice(-59), { at: new Date(start).toISOString(), added, why, spent: r && r.pointsSpentThisHour, cost: Object.fromEntries(Object.entries(wcl.cost).map(([k, c]) => [k, +(c.points / c.n).toFixed(1)])) }]; save();

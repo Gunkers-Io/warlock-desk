@@ -6,7 +6,7 @@ Not part of the page. Runs in GitHub Actions or on a desk.
 |---|---|
 | wcl.mjs | Warcraft Logs with client credentials. Counts points, stops before the hourly limit |
 | read.mjs | One kill in, one small record per player out. No names are kept |
-| pick.mjs | Chooses kills: mostly random raids, a few aimed at specs we lack |
+| pick.mjs | Chooses kills: mostly drawn at random from all ranked kills, a few aimed at specs we lack |
 | harvest.mjs | The nightly job. Every kill is its own file, so a stop loses nothing |
 | probe.mjs | The tiny first run: do the secrets work, what does each request cost |
 | score.mjs | How much of the difference between players the rules explain, on unseen kills |

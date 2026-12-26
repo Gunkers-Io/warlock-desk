@@ -21,7 +21,7 @@ jobs:
       - run: node --test bench/test/*.test.mjs
       - name: Tiny check of the secrets
         if: github.event_name == 'push' || inputs.mode == 'probe'
-        run: node bench/look.mjs
+        run: node bench/probe.mjs
         env: { WCL_ID: '${{ secrets.WCL_ID }}', WCL_SECRET: '${{ secrets.WCL_SECRET }}' }
       - name: Fetch what we have
         if: github.event_name == 'schedule' || inputs.mode == 'harvest'

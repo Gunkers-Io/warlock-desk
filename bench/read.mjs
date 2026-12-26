@@ -36,6 +36,8 @@ export function readKill({ code, rep, fi, dmg, casts }, src = 'random') {
     const k = N.get(e.abilityGameID) || 'Unknown', s = o.spells[k] = o.spells[k] || { v: 0, hits: 0, crit: 0, tick: 0, casts: 0 }; s.v += v; if (e.tick) { s.tick++; const m = o.ticks.get(k) || new Map(), id = e.targetID + '.' + (e.targetInstance || 0); if (!m.has(id)) m.set(id, []); m.get(id).push(t); o.ticks.set(k, m); } else s.hits++; if (e.hitType === 2) s.crit++; }
   for (const e of casts) { const o = P.get(e.sourceID); if (!o || !inside(e.timestamp)) continue; const t = (e.timestamp - S) / 1000, k = N.get(e.abilityGameID) || 'Unknown'; if (e.type === 'begincast') { o.begun.set(k, t); continue; } if (e.type !== 'cast') continue; const s = o.spells[k] = o.spells[k] || { v: 0, hits: 0, crit: 0, tick: 0, casts: 0 }; s.casts++; if (AUTO.test(k)) continue; const b = o.begun.get(k); o.begun.delete(k); o.casts.push([b != null && t - b < 12 ? b : t, t, k]); }
   const died = new Map(); for (const e of parsed(rep.dead.data) || []) if (P.has(e.targetID) && inside(e.timestamp) && !died.has(e.targetID)) died.set(e.targetID, r1((e.timestamp - S) / 1000));
+  if (pulls.size < P.size * .7) throw new Bad('gear was not recorded');
+  if (!Object.values(rank).some(r => r.role === 'dps')) throw new Bad('not ranked, so no parses');
   const players = []; for (const [id, o] of P) { const e = pulls.get(id) || {}, r = rank[o.a.name] || {}, C = o.casts.sort((a, b) => a[0] - b[0]);
     if (!o.total) continue;
     // idle: seconds beyond 2 with no cast going and no tick of a channelled or running spell that was just cast
