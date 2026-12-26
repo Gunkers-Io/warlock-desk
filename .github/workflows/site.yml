@@ -20,7 +20,7 @@ jobs:
           # A daily run stops here, so the site that is live stays as it is
           [ "${{ github.event_name }}" = schedule ] && exit 1
           git checkout -- . && node tools/check.js
-      - run: mkdir /tmp/site && cp -r index.html *.js *.json sim wcl LICENSE /tmp/site/
+      - run: mkdir /tmp/site && cp -r index.html *.js *.json sim wcl fonts src LICENSE /tmp/site/
       - uses: actions/upload-pages-artifact@v3
         with: { path: /tmp/site }
   publish:

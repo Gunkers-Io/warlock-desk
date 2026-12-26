@@ -58,7 +58,7 @@ const doImport = async text => { const m = $('imsg'); m.className = ''; m.textCo
     const p = { name: r.name, race: r.race || 'none', build: r.build || old.build || (P && P.name === r.name && P.build) || 'WR', slots: r.slots, enchants: r.enchants, custom: { ...(old.custom || {}), ...r.custom }, skip: old.skip || [], imported: 1,
       owned: [...new Set([...r.owned, ...(old.owned || []), ...Object.values(old.slots || {})])].filter(i => !worn.includes(i)) }; if (r.talents) p.talents = r.talents;
     if (!Object.keys(p.custom).length) delete p.custom; $('imp').close(); await become(p, true); const n = [...r.notes]; if (r.unknown.length) n.push('Not a caster item, so left out: ' + r.unknown.join(', ') + '.'); if (r.level && r.level < 60) n.push('This is built for level 60 raids, so take the answers lightly at ' + r.level + '.');
-    $('ans').innerHTML = SIG + `<div><div class="big mid yes">You're in</div><p>${esc(r.name)}: ${worn.length} items worn, ${r.owned.length} more in your bags. Playing ${NAMES[p.build]}${p.talents ? ' with your own talents' : ''}.</p>${n.length ? `<p class="dim" style="font-size:15.5px;margin-top:10px">${n.map(esc).join('<br>')}</p>` : ''}<p style="margin-top:12px">Finding your upgrades now, about a minute.</p><div class="row act"><button class="go" onclick="location.hash='home'">Get ready for raid</button></div></div>`; drawDoll();
+    $('ans').innerHTML = SIG + `<div><div class="big mid yes">You're in</div><p>${esc(r.name)}: ${worn.length} items worn, ${r.owned.length} more in your bags. Playing ${NAMES[p.build]}${p.talents ? ' with your own talents' : ''}.</p>${n.length ? `<p class="dim" style="font-size:15.5px;margin-top:10px">${n.map(esc).join('<br>')}</p>` : ''}<p style="margin-top:12px">Finding your upgrades now, about a minute.</p><div class="row act"><button class="go" onclick="location.hash='next'">See upgrades</button></div></div>`; drawDoll();
   } catch (e) { m.className = 'no'; m.textContent = e.message; } };
 const become = async (p, scan) => { stopScan(); if (!SHIP) { CH = cid0(p.name); const L = LS.get('chars') || {}; L[CH] = p.name || 'My Warlock'; try { LS.set('chars', L); LS.set('active', CH); } catch (e) {} LOG = LS.get(CH + '/reviews') || []; SETS = (LS.get(CH + '/desk/sets') || {}).sets || {}; }
   const race = P && P.race, same = P && P.name === p.name; P = p; if (!IX || race !== p.race) { IX = await job({ k: 'index', race: p.race }); for (const k in IT) delete IT[k]; IX.items.forEach(t => IT[t.id] = t); IX.ench.forEach(t => EN[t.id] = t); }
@@ -192,31 +192,18 @@ $('rescan').onclick = async () => { stopScan(); const me = tok, btn = $('rescan'
 // ---- Bosses
 let ri = 0, bi = 0;
 let drawBoss = () => {};
-const drawRules = () => { const r = FACTS.rules; $('rul').innerHTML = `<h3>Wrack opener</h3><ol>${r.open.map(x => `<li>${esc(x)}</li>`).join('')}</ol><h3>Between Wracks</h3><ol>${r.between.map(x => `<li>${esc(x)}</li>`).join('')}</ol><h3>Cut a Wrack only when</h3><p>Corruption or Agony has dropped. Wait for the next tick, then refresh.</p>`;
-  $('bag').innerHTML = FACTS.bag.map(b => `<a class="up" href="${wh(b.item)}" target="_blank" rel="noopener"><span class="it"><span class="ic q1" style="background-position:center;background-size:36px;background-image:url(${WL.ICONS['consumable_' + b.i] || ''})"></span><span><b>${esc(b.n)}</b><small>${esc(b.t || '')}</small></span></span>${pips(b.v > 40 ? 3 : b.v > 20 ? 2 : 1)}</a>`).join(''); };
+const drawRules = () => { $('bag').innerHTML = FACTS.bag.map(b => `<a class="up" href="${wh(b.item)}" target="_blank" rel="noopener"><span class="it"><span class="ic q1" style="background-position:center;background-size:36px;background-image:url(${WL.ICONS['consumable_' + b.i] || ''})"></span><span><b>${esc(b.n)}</b><small>${esc(b.t || '')}</small></span></span>${pips(b.v > 40 ? 3 : b.v > 20 ? 2 : 1)}</a>`).join(''); };
 
-// ---- After the raid
-const val = i => { const v = parseFloat(String($(i).value).replace(',', '.').replace('%', '')); return isFinite(v) ? v : null; };
-const cost = r => { const C = FACTS.costs, L = [], T = C.ticks; if (r.died) L.push([999, 'Stay alive', 'Nothing costs more than dying. On fights with a lot of movement, drop a cast before you risk it.']);
-  if (r.tpc != null) { const x = Math.max(2, Math.min(6, r.tpc)); let c = 0; for (let i = 1; i < T.length; i++) if (x <= T[i][0]) { const [a, b] = [T[i - 1], T[i]]; c = a[1] + (b[1] - a[1]) * (x - a[0]) / (b[0] - a[0]); break; } if (x < 4) L.push([c, 'Let Wrack run longer', `You get about ${r.tpc.toFixed(1)} ticks out of each Wrack. Aim for 4 or more. If Corruption and Agony are up, leave it alone.`]); }
-  [['corr', 'corruption', 'Keep Corruption up', 'Refresh it between Wracks when it is nearly gone.'], ['agony', 'agony', 'Keep Agony up', 'Put it straight back when it drops, even if you have to cut Wrack.'], ['siph', 'siphon', 'Keep Siphon Life up', 'Refresh it between Wracks, never during one.']].forEach(([k, c, h, t]) => { if (r[k] != null && r[k] < 93) L.push([C[c] * (95 - r[k]) / 100, h, `It was up ${Math.round(r[k])}% of the time. Aim for 95%. ${t}`]); });
-  if (r.idle != null && r.idle > 8) L.push([C.base * (r.idle - 5) / 100 * .7, 'Always be casting', `You did nothing for ${Math.round(r.idle)}% of the fight. When you have to move, refresh a DoT or Life Tap instead of just walking.`]);
-  return L.sort((a, b) => b[0] - a[0]); };
-const drawLog = () => { $('rlog').innerHTML = LOG.slice().sort((a, b) => a.at < b.at ? 1 : -1).map(r => `<div class="lg"><b>${esc(r.boss)}</b><span class="dim">${esc(String(r.at).slice(0, 10))}</span><span class="hb">${[0, 1, 2, 3, 4, 5].map(i => `<i><u style="width:${Math.max(0, Math.min(1, (+r.tpc || 0) - i)) * 100}%"></u></i>`).join('')}</span><span>${r.tpc != null ? (+r.tpc).toFixed(1) : '?'} of 6</span></div>`).slice(0, 14).join('') || '<p>No raids saved yet.</p>'; };
-$('rform').addEventListener('submit', async e => { e.preventDefault(); const c = val('r-casts'), k = val('r-ticks'), n = new Date(), r = { boss: $('r-boss').value, dps: val('r-dps'), tpc: c && k ? k / c : null, corr: val('r-corr'), agony: val('r-agony'), siph: val('r-siph'), died: !!$('r-died').value, at: n.toLocaleDateString('en-CA') + ' ' + n.toTimeString().slice(0, 5) };
-  const L = cost(r), known = [r.tpc, r.corr, r.agony, r.siph].filter(x => x != null).length; $('rans').hidden = false;
-  $('rans').innerHTML = SIG + (!known && !r.died ? '<div><div class="big mid">Add a number</div><p>Fill in Wrack casts and ticks, or an uptime, and I can tell you what to fix.</p></div>' : L.length ? `<div><div class="big mid">${esc(L[0][1])}</div><p>${esc(L[0][2])}</p>${conf(L[0][0] > 8 ? 3 : 2, 'The gap is small.')}</div><div>${L.slice(1, 3).map(x => `<h3 style="font-size:23px;margin-bottom:4px">${esc(x[1])}</h3><p style="margin-bottom:14px">${esc(x[2])}</p>`).join('') || '<p>Everything else looks fine.</p>'}</div>` : '<div><div class="big yes">Clean</div><p>Nothing here needs fixing. More damage now comes from gear and cooldown timing.</p></div>');
-  if (known || r.died) { LOG.push(r); drawLog(); if (db) try { await db.doc('reviews/r' + n.getTime()).set(r); } catch (x) { $('savemsg').textContent = 'Could not save this raid.'; } else if (!SHIP && CH) LS.set(CH + '/reviews', LOG); $('rform').reset(); } });
-
+const drawLog = () => {}, drawConn = () => {}, drawHome = () => {};
 // ---- clicks
-$('nav').innerHTML = [['home', 'Home', 'talent_soulLink'], ['bosses', 'Bosses', 'baneOfDoom'], ['review', 'My logs', 'wrack'], ['item', 'Worth it?', 'curseOfElements'], ['next', 'Upgrades', 'talent_demonicPact'], ['compare', 'Compare', 'corruption']].map(([h, n, i]) => `<a href="#${h}"><i style="background-image:url(${WL.ICONS[i] || ''})"></i>${n}</a>`).join('');
+$('tabs').innerHTML = [['item', 'Worth it?'], ['next', 'Upgrades'], ['compare', 'Compare']].map(([h, n]) => `<a href="#${h}">${n}</a>`).join('');
 const place = e => { const t = $('tt'), w = t.offsetWidth, h = t.offsetHeight; t.style.left = Math.max(6, Math.min(e.clientX + 16, innerWidth - w - 8)) + 'px'; t.style.top = Math.max(6, Math.min(e.clientY + 16, innerHeight - h - 8)) + 'px'; };
 document.addEventListener('mousemove', e => { const t = $('tt'), x = e.target.closest && e.target.closest('[data-tip],[data-tal]'); if (!x || matchMedia('(hover:none)').matches) { t.hidden = true; t.k = ''; return; }
   const k = x.dataset.tip || x.dataset.tal + x.dataset.pts; if (t.k !== k) { t.k = k; if (x.dataset.tip) t.innerHTML = lines(x.dataset.tip); else { const g = WL.TALENTS.find(z => z.key === x.dataset.tal), v = +x.dataset.pts, D = WL.TALENT_TEXT[g.key] || []; t.innerHTML = `<b>${esc(g.name)}</b><div>${v} of ${g.ranks}</div><div style="color:var(--gold)">${esc(D[Math.max(0, v - 1)] || '')}</div><div class="q2">Click to add, right-click to remove</div>`; } }
   t.hidden = !t.innerHTML; place(e); });
 document.addEventListener('scroll', () => { $('tt').hidden = true; }, { passive: true });
 document.addEventListener('keydown', e => { if (e.key === '/' && !/INPUT|SELECT|TEXTAREA/.test(document.activeElement.tagName)) { e.preventDefault(); $('q').focus(); } });
-const show = () => { const v = ['home', 'item', 'compare', 'next', 'bosses', 'review'].includes(location.hash.slice(1)) ? location.hash.slice(1) : 'home'; for (const s of document.querySelectorAll('section')) s.hidden = s.id !== 's-' + v; for (const a of $('nav').children) a.classList.toggle('on', a.hash === '#' + v); };
+const show = () => { const v = location.hash.slice(1); for (const s of document.querySelectorAll('#gear section')) s.hidden = s.id !== 's-' + v; for (const x of $('tabs').children) x.classList.toggle('on', x.hash === '#' + v); window.route && route(); };
 addEventListener('hashchange', () => { show(); scrollTo(0, 0); });
 let press;
 document.addEventListener('pointerdown', e => { const b = e.target.closest('[data-tal]'); if (b && e.pointerType !== 'mouse') { press = setTimeout(() => { press = 'done'; talent(b.dataset.side, b.dataset.tal, -1); }, 480); } });
@@ -238,8 +225,7 @@ document.addEventListener('click', e => { const b = e.target.closest('button'); 
   else if (d.nb) { nb = d.nb; for (const x of $('nseg').children) x.classList.toggle('on', x === b); drawNext(); }
   else if (d.me) { S = { A: fresh(), B: fresh() }; view = 'gear'; location.hash = 'compare'; drawSides(); openPick('B', d.me); }
   else if (b.id === 'saveB') { const s = S.B, base = NAMES[s.b] + ' set'; let n = base, i = 2; while (SETS[n]) n = base + ' ' + i++; SETS[n] = { b: s.b, t: s.t, slots: s.slots, enchants: s.enchants }; save('desk/sets', { sets: SETS }); drawSides(); $('savemsg').textContent = 'Saved as ' + n + '.'; b.textContent = 'Saved'; setTimeout(() => b.textContent = 'Save right side', 1600); }
-  else if (d.raid) { ri = +d.raid; bi = 0; drawBoss(); }
-  else if (d.boss) { bi = +d.boss; drawBoss(); if (b.closest('.act')) scrollTo(0, 0); } });
+});
 document.addEventListener('change', async e => { const d = e.target.dataset || {}, id = e.target.id;
   if (id === 'mybuild') { stopScan(); const p = copy(P); p.build = e.target.value; delete p.talents; setProfile(p); SCAN = SCAN && SCAN.hash === hash(P) ? SCAN : null; drawNext(); $('rescan').click(); return; }
   if (id === 'mychar') { const v = e.target.value; if (v === '*new') { drawWho(); openImport(); } else if (v === '*del') { const L = LS.get('chars') || {}; for (const k of ['desk/profile', 'desk/scan', 'desk/sets', 'desk/raid', 'reviews']) LS.del(CH + '/' + k); delete L[CH]; LS.set('chars', L); LS.set('active', Object.keys(L)[0] || ''); location.reload(); } else if (LS.get(v + '/desk/profile')) become(LS.get(v + '/desk/profile')).then(() => verdict(278671)); return; }
@@ -256,7 +242,6 @@ const j = f => fetch(f).then(r => { if (!r.ok) throw new Error(f + ' did not loa
     j('tips.json').then(t => { TIPS = t; const a = $('ans').querySelector('[data-cmp]'); if (a && !$('ans').querySelector('.tip')) $('ans').insertAdjacentHTML('beforeend', tip(+a.dataset.cmp)); });
     for (let i = 1; i < N; i++) addWorker();
     $('fight').innerHTML = '<option value="">Normal boss, standing still</option><option value="move">Lots of moving</option><option value="short">Short kill, under 2 minutes</option>' + FACTS.raids.map((r, i) => `<optgroup label="${esc(r.n)}">${r.bosses.map((b, k) => `<option value="${i}:${k}">${esc(b.n)}</option>`).join('')}</optgroup>`).join('');
-    $('r-boss').innerHTML = FACTS.raids.map(r => `<optgroup label="${esc(r.n)}">${r.bosses.map(b => `<option>${esc(b.n)}</option>`).join('')}</optgroup>`).join('');
     drawRules();
     if (SHIP) {
       const use = window.claude && claude.use ? Promise.race([claude.use('db'), new Promise(r => setTimeout(r, 6000, null))]) : Promise.resolve(null);
@@ -268,6 +253,6 @@ const j = f => fetch(f).then(r => { if (!r.ok) throw new Error(f + ' did not loa
     } else { CH = LS.get('active') || ''; P = CH && LS.get(CH + '/desk/profile'); if (P) { SCAN = LS.get(CH + '/desk/scan'); SETS = (LS.get(CH + '/desk/sets') || {}).sets || {}; LOG = LS.get(CH + '/reviews') || []; RD = { ...RD0(), ...(LS.get(CH + '/desk/raid') || {}) }; } }
     if (!P) { P = await job({ k: 'starter', b: 'WR' }); P.name = ''; }
     IX = await job({ k: 'index', race: P.race }); IX.items.forEach(t => IT[t.id] = t); IX.ench.forEach(t => EN[t.id] = t); learn();
-    drawWho(); drawNext(); ri = RD.raid; bi = nextUp(); drawBoss(); drawLog(); drawHome(); resetSides(); drawDoll(); if (!SHIP && !CH) { welcome(); if (!location.hash) location.hash = 'item'; } else verdict(278671); startLogs();
+    drawWho(); drawNext(); ri = RD.raid; bi = nextUp(); drawBoss(); drawLog(); drawHome(); resetSides(); drawDoll(); if (!SHIP && !CH) welcome(); else verdict(278671); window.booted && booted();
   } catch (e) { $('ans').innerHTML = `<div><div class="big mid no">Didn't load</div><p>${esc(e.message)}. Reload the page.</p></div>`; }
 })();
