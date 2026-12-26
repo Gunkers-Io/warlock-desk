@@ -1,7 +1,6 @@
 // A look around, for building only.
 import { client } from './wcl.mjs';
 const w = client({ id: process.env.WCL_ID, secret: process.env.WCL_SECRET }), t = async (n, q) => { try { return await w.ask(n, q); } catch (e) { console.log(n, 'ERR', e.message); return null; } };
-const d = await t('exp', 'worldData{expansions{id name zones{id name encounters{id name}}}}'); for (const e of d.worldData.expansions) console.log(e.id, e.name, '|', (e.zones || []).map(z => `${z.id} ${z.name}(${(z.encounters || []).length})`).join('; ').slice(0, 700));
-const s = await t('schema', 'a:__type(name:"WorldData"){fields{name args{name type{name kind ofType{name}}}}} b:__type(name:"ReportData"){fields{name args{name type{name kind}}}} c:__type(name:"Report"){fields{name}}'); if (s) for (const k of ['a', 'b', 'c']) console.log(JSON.stringify(s[k].fields.map(f => f.args ? f.name + '(' + f.args.map(a => a.name).join(',') + ')' : f.name)));
-const r = await t('reports', 'reportData{reports(limit:5){data{code zone{id name expansion{id name}} masterData{gameVersion}}}}'); if (r) console.log(JSON.stringify(r.reportData.reports.data.map(x => [x.zone, x.masterData])));
+const ids = []; for (let b = 1000; b <= 9000; b += 1000) for (let i = 0; i < 60; i++) ids.push(b + i);
+for (let i = 0; i < ids.length; i += 90) { const d = await t('zones', 'worldData{' + ids.slice(i, i + 90).map(z => `z${z}:zone(id:${z}){id name expansion{id name} encounters{id name}}`).join(' ') + '}'); if (d) for (const z of Object.values(d.worldData)) if (z) console.log(z.id, z.name, '|', z.expansion && z.expansion.id + ' ' + z.expansion.name, '|', z.encounters.slice(0, 25).map(e => e.id + ' ' + e.name).join('; ').slice(0, /hyjal|barrow|onyx/i.test(z.name) ? 900 : 90)); }
 console.log(w.cost, w.rate());
