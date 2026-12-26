@@ -39,7 +39,7 @@ export function client({ id, secret, fetchFn = fetch, reserve = 150, wait = ms =
       if (!r.json) throw new Bad(r.why);
       const now = r.json.data && r.json.data.rateLimitData;
       if (now) { const spent = rate && now.pointsSpentThisHour >= rate.pointsSpentThisHour ? now.pointsSpentThisHour - rate.pointsSpentThisHour : null; rate = now; if (spent != null) { const c = cost[kind] = cost[kind] || { n: 0, points: 0 }; c.n++; c.points += spent; } }
-      if (r.json.errors && r.json.errors.length) { const m = hide(r.json.errors.map(e => e.message).join('; ')); if (/rate limit|too many/i.test(m)) throw new Stop(m); throw new Bad(m); }
+      if (r.json.errors && r.json.errors.length) { const m = hide(r.json.errors.map(e => e.message).join('; ')); if (/rate limit|too many|points remaining/i.test(m)) throw new Stop(m); throw new Bad(m); }
       if (!r.json.data) throw new Bad(r.why);
       return r.json.data;
     }

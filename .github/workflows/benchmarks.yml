@@ -24,7 +24,7 @@ jobs:
       - run: node --test bench/test/*.test.mjs
       - name: Tiny check of the secrets
         if: env.HARVEST != 'true'
-        run: node bench/probe.mjs
+        run: node bench/look.mjs
         env: { WCL_ID: '${{ secrets.WCL_ID }}', WCL_SECRET: '${{ secrets.WCL_SECRET }}' }
       - name: Fetch what we have
         if: env.HARVEST == 'true'
