@@ -329,7 +329,13 @@
       "Stay 40 yards from Sendariel."
      ],
      "hold": "",
-     "call": "Kick every Tranquility, about every 22 seconds."
+     "call": "Kick every Tranquility, about every 22 seconds.",
+     "links": [
+      [
+       "Council guide on wowfguides",
+       "https://wowfguides.com/hyjal-summit/council/#step-pos"
+      ]
+     ]
     },
     {
      "n": "Nythus",

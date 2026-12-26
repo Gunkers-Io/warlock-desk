@@ -2,10 +2,13 @@
 
 Is that drop worth it? Paste your character once and get a plain yes or no. For Warlocks in World of Warcraft Forever.
 
+- **Home.** The next boss, where to stand, the one habit to fix and the loot worth rolling on.
+- **Raid mode.** One boss in big letters for a phone or second screen. After a wipe, tap what got you and see how to avoid it.
 - **Worth it?** Search any item. You get yes, no or same, and how sure the answer is.
 - **Compare.** Two gear sets or talent builds side by side.
 - **Upgrades.** What to chase next, sorted by how much it gives you.
-- **Bosses.** The build and trinkets that fit each fight.
+- **Bosses.** Your job, your spot, what kills people, and the trinkets that fit.
+- **My logs.** Type in your numbers and get the one thing to fix first. Reading Warcraft Logs directly is built and gets switched on once the site has its own Warcraft Logs client ID (`wcl/config.js`).
 
 ## Import your character
 
@@ -26,4 +29,4 @@ Any static web server works, for example `python3 -m http.server`. Opening `inde
 
 ## Credit and licence
 
-The damage engine and item data are [Xn's WarlockSIM](https://github.com/XNWLK/WarlockSIM), used unchanged in `sim/`. Because of that this project is GPL-3.0 too: see [LICENSE](LICENSE). Item names, icons and tooltips come from [Wowhead](https://www.wowhead.com/forever). World of Warcraft belongs to Blizzard Entertainment. This is a fan project with no link to either.
+The damage engine and item data are [Xn's WarlockSIM](https://github.com/XNWLK/WarlockSIM), used unchanged in `sim/`. The log reader in `wcl/` is from [Xn's WCL Analyzer](https://github.com/XNWLK/WCL), with only the client ID changed. Boss plans are cut down from the Remix guild's raid guides. Because of that this project is GPL-3.0 too: see [LICENSE](LICENSE). Item names, icons and tooltips come from [Wowhead](https://www.wowhead.com/forever). World of Warcraft belongs to Blizzard Entertainment. This is a fan project with no link to either.
