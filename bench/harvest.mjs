@@ -11,13 +11,13 @@ const put = (file, x) => { mkdirSync(dirname(file), { recursive: true }); writeF
 export const norm = s => String(s || '').toLowerCase().normalize('NFD').replace(/[^a-z]/g, '');
 export function loadKills(out) { const root = join(out, 'kills'), L = []; if (!existsSync(root)) return L; for (const b of readdirSync(root)) for (const f of readdirSync(join(root, b))) if (f.endsWith('.json')) try { const k = JSON.parse(readFileSync(join(root, b, f), 'utf8')); if (k.v === VERSION && Array.isArray(k.players)) L.push(k); } catch { /* half a file: it is read again */ } return L; }
 
-// Our raids: the zones that hold bosses we have a guide for. Old Onyxia zones have the same name, so a zone counts only in the game version that has the others.
+// Forever's raids. Warcraft Logs leaves them out of its general list, so they are asked for by number.
+// 3004 to 3006 hold the same bosses under other numbers (another kind of realm or a test realm): not mixed in.
+export const ZONES = [3002, 3003, 3001];
 export async function findBosses(wcl, names) {
-  const d = await wcl.ask('zones', 'worldData{expansions{id name zones{id name frozen encounters{id name}}}}'), want = new Set(names.flat().map(norm));
-  const E = d.worldData.expansions.map(e => ({ e, z: (e.zones || []).map(z => ({ ...z, hit: (z.encounters || []).filter(x => want.has(norm(x.name))) })).filter(z => z.hit.length) })).map(x => ({ ...x, n: new Set(x.z.flatMap(z => z.hit.map(h => norm(h.name)))).size })).sort((a, b) => b.n - a.n)[0];
-  if (!E || E.n < 3) throw new Error('Our bosses were not found at Warcraft Logs');
-  const zones = E.z.filter(z => z.hit.length >= 3 || (z.encounters || []).length <= 2);
-  return { zones: zones.map(z => ({ id: z.id, name: z.name })), bosses: Object.fromEntries(zones.flatMap(z => z.encounters.map(b => [b.id, b.name]))), missing: names.filter(n => !zones.some(z => z.encounters.some(b => [n].flat().some(a => norm(a) === norm(b.name))))).map(n => [n].flat()[0]) };
+  const d = await wcl.ask('zones', 'worldData{' + ZONES.map(z => `z${z}:zone(id:${z}){id name encounters{id name}}`).join(' ') + '}'), zones = Object.values(d.worldData).filter(z => z && (z.encounters || []).length), all = zones.flatMap(z => z.encounters);
+  if (all.length < 3) throw new Error('Our bosses were not found at Warcraft Logs');
+  return { zones: zones.map(z => ({ id: z.id, name: z.name })), bosses: Object.fromEntries(all.map(b => [b.id, b.name])), missing: names.filter(n => !all.some(b => n.some(a => norm(b.name).includes(norm(a))))).map(n => n[0]) };
 }
 export const reportsQuery = (zone, page, limit = 25, end = null) => `reportData{reports(zoneID:${+zone},page:${+page},limit:${+limit}${end ? `,endTime:${+end}` : ''}){has_more_pages data{code startTime guild{id} fights(killType:Kills){id encounterID startTime endTime}}}}`;
 export const rankQuery = (boss, cls, spec, page) => `worldData{encounter(id:${+boss}){characterRankings(className:"${word(cls)}",specName:"${word(spec)}",metric:dps,page:${+page})}}`;
