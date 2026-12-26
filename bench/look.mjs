@@ -1,3 +1,4 @@
-import { client, parsed } from './wcl.mjs'; import { killsQuery } from './harvest.mjs';
-const w = client({ id: process.env.WCL_ID, secret: process.env.WCL_SECRET, reserve: 20 }), t = async (n, q) => { try { const d = await w.ask(n, q); console.log(n, 'ok', JSON.stringify(d.x || '').slice(0, 900), w.rate()); } catch (e) { console.log(n, e.constructor.name, e.message, w.rate()); } };
-await t('schema', 'x:__type(name:"RateLimitData"){fields{name description}}'); await t('list', killsQuery(3343, Date.now() - 5 * 864e5, 1)); await t('list plain', 'worldData{encounter(id:3343){fightRankings(metric:speed,page:1)}}'); await t('report', 'reportData{reports(zoneID:3002,limit:1){data{startTime}}}');
+import { client } from './wcl.mjs';
+const w = client({ id: process.env.WCL_ID, secret: process.env.WCL_SECRET, reserve: 20 });
+const d = await w.ask('s', 'x:__type(name:"RateLimitData"){fields{name description type{name kind ofType{name}}}}'); for (const f of d.x.fields.slice(3)) console.log(f.name, JSON.stringify(f.type), '\n' + f.description);
+const u = await w.ask('r', 'y:rateLimitData{currentRequest}').catch(e => ({ y: e.message })); console.log(JSON.stringify(u.y)); console.log(w.rate());
