@@ -1,5 +1,5 @@
 // Settings of the page. The client id is public (there is no secret): it only names this page to Warcraft Logs.
-export const CLIENT_ID = '';
+export const CLIENT_ID = '01a2b377-a073-72e9-8c25-a0599a62cd6a';
 export const AUTHORIZE_URL = 'https://www.warcraftlogs.com/oauth/authorize';
 export const TOKEN_URL = 'https://www.warcraftlogs.com/oauth/token';
 
