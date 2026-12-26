@@ -1,0 +1,664 @@
+{
+ "version": "2026-12-26",
+ "note": "Boss facts: the Remix guild raid guides (20 Dec). logs = median DPS of each spec's top 50 parses, forevermeta.gg, read 24 Dec. Enemy types come from which trinkets the Warlock Discord staff swap in. Item gains are never stored here: the page simulates them.",
+ "odds": {
+  "278229": "about 12%",
+  "228166": "about 10%",
+  "13937": "about 1.75%",
+  "22335": "about 25%"
+ },
+ "costs": {
+  "ticks": [
+   [
+    2,
+    57
+   ],
+   [
+    3,
+    30
+   ],
+   [
+    4,
+    14
+   ],
+   [
+    5,
+    5.5
+   ],
+   [
+    6,
+    0
+   ]
+  ],
+  "corruption": 137,
+  "agony": 182,
+  "siphon": 46,
+  "base": 742
+ },
+ "bag": [
+  {
+   "n": "Flask of Supreme Power",
+   "item": 13512,
+   "v": 115,
+   "t": "The biggest boost, but expensive. For progress nights.",
+   "i": "flaskSupremePower"
+  },
+  {
+   "n": "Elixir of Shadow Power",
+   "item": 9264,
+   "v": 31,
+   "i": "shadowPower"
+  },
+  {
+   "n": "Greater Arcane Elixir",
+   "item": 13454,
+   "v": 27,
+   "i": "greaterArcaneElixir"
+  },
+  {
+   "n": "Baked Salmon",
+   "item": 13935,
+   "v": 22,
+   "i": "bakedSalmon"
+  },
+  {
+   "n": "Major Spellstone",
+   "item": 13603,
+   "v": 19,
+   "t": "Make it yourself. Free.",
+   "i": "majorSpellstone"
+  },
+  {
+   "n": "Wizard Oil",
+   "item": 20750,
+   "v": 18,
+   "t": "Brilliant Wizard Oil adds about as much again.",
+   "i": "wizardOil"
+  },
+  {
+   "n": "Elixir of the Mongoose",
+   "item": 13452,
+   "v": 13,
+   "i": "elixirMongoose"
+  },
+  {
+   "n": "Major Mana Potion",
+   "item": 13444,
+   "v": 19,
+   "t": "For fights where you stand still.",
+   "i": "majorManaPotion"
+  },
+  {
+   "n": "Major Spellblasting Potion",
+   "item": 250937,
+   "v": 10,
+   "t": "Better than mana when you keep moving, or the kill is under 2 minutes.",
+   "i": "majorSpellblasting"
+  }
+ ],
+ "raids": [
+  {
+   "k": "hyjal",
+   "n": "Hyjal Summit",
+   "zone": "forest",
+   "bosses": [
+    {
+     "n": "Bandalar",
+     "m": [
+      "Bandalar"
+     ],
+     "t": 165,
+     "b": "WR",
+     "l": [
+      1248,
+      1229
+     ],
+     "job": [
+      "Treants stacked under him: Hellfire or Rain of Fire. It decides your damage here.",
+      "Heaven's Wrath on you: run out alone, 10 yards."
+     ],
+     "hold": "",
+     "call": "Off-tank drags Treants under the boss."
+    },
+    {
+     "n": "Ancient of Decay",
+     "m": [
+      "Ancient of Decay"
+     ],
+     "t": 210,
+     "b": "WR",
+     "l": [
+      1072,
+      875
+     ],
+     "swap": [
+      278419
+     ],
+     "job": [
+      "Mycosis on you: run left and wait for the one dispeller.",
+      "Putrefaction: walk clockwise with the raid."
+     ],
+     "hold": "",
+     "call": "Walk, a few steps a second."
+    },
+    {
+     "n": "Time-Lost Battalion",
+     "m": [
+      "Time-Lost Battalion",
+      "Vaelorian"
+     ],
+     "t": 360,
+     "b": "WR",
+     "l": [
+      857,
+      701
+     ],
+     "job": [
+      "Put DoTs on the new boss as soon as it is tanked, and keep hitting the old one until about 35%.",
+      "Spread 10 yards. Break the Prismatic Aegis shield fast."
+     ],
+     "hold": "",
+     "call": "New boss at 50%. Never three up at once."
+    },
+    {
+     "n": "Sylvestris Dusksong",
+     "m": [
+      "Sylvestris"
+     ],
+     "t": 300,
+     "b": "WR",
+     "l": [
+      1004,
+      834
+     ],
+     "swap": [
+      278304
+     ],
+     "job": [
+      "Stay 10 yards from everyone.",
+      "Hit whichever target isn't shielded. DoT both from 60%."
+     ],
+     "hold": "",
+     "call": "Decurse Ruination within 15 seconds."
+    },
+    {
+     "n": "Old Gloomlurker",
+     "m": [
+      "Old Gloomlurker"
+     ],
+     "t": 195,
+     "b": "WR",
+     "l": [
+      1081,
+      854
+     ],
+     "swap": [
+      278419
+     ],
+     "job": [
+      "Stand more than 30 yards out.",
+      "A Horror spawns: find it, ping it, burn it in under 20 seconds.",
+      "Never attack the Foglurker."
+     ],
+     "hold": "",
+     "call": "Ping the Horror."
+    },
+    {
+     "n": "Gharalis",
+     "m": [
+      "Gharalis"
+     ],
+     "t": 185,
+     "b": "WR",
+     "l": [
+      901,
+      758
+     ],
+     "type": "undead",
+     "swap": [
+      19812
+     ],
+     "job": [
+      "Miasma: wash it off in calm water, never right after a Scream.",
+      "He dies: everything on Kathris for 30 seconds."
+     ],
+     "hold": "Trinket, racial and potion for Kathris.",
+     "call": "Kathris: everything!"
+    },
+    {
+     "n": "Kathris",
+     "m": [
+      "Kathris"
+     ],
+     "t": 235,
+     "b": "WR",
+     "l": [
+      969,
+      917
+     ],
+     "type": "undead",
+     "swap": [
+      19812
+     ],
+     "job": [
+      "30, 20 and 10%: AoE the souls when they group up.",
+      "Soul Rip on you: go to the agreed side, 8 yards apart."
+     ],
+     "hold": "",
+     "call": "Kick every Shriek. Decurse all five in 12 seconds."
+    },
+    {
+     "n": "Anara Chillwind",
+     "m": [
+      "Anara"
+     ],
+     "t": 170,
+     "b": "WR",
+     "l": [
+      973,
+      821
+     ],
+     "swap": [
+      278304
+     ],
+     "job": [
+      "Mark on you: walk left and wait for the dispel.",
+      "After Starfall, step right with the raid.",
+      "Singularity: get out, use your Healthstone."
+     ],
+     "hold": "",
+     "call": "Rotate after each Starfall."
+    },
+    {
+     "n": "Elder Minderel",
+     "m": [
+      "Elder Minderel"
+     ],
+     "t": 300,
+     "b": "WR",
+     "l": [
+      864,
+      747
+     ],
+     "job": [
+      "DoT both Huntresses.",
+      "Enfeeble on you: call for a decurse within 10 seconds."
+     ],
+     "hold": "Cooldowns for when Ala'ro stuns him, every 45 seconds.",
+     "call": "Don't heal Ala'ro until everyone is ready."
+    },
+    {
+     "n": "Tracker Stillwind",
+     "m": [
+      "Tracker Stillwind"
+     ],
+     "t": 230,
+     "b": "WR",
+     "l": [
+      967,
+      796
+     ],
+     "job": [
+      "Stay in the tight stack and move as one, tank first.",
+      "Howling Winds: stand on the trap ice and walk into the wind.",
+      "Refresh DoTs and Life Tap while you move."
+     ],
+     "hold": "Potion for the last 20%.",
+     "call": "Name the trap springer. Let someone else call the moves."
+    },
+    {
+     "n": "Council of Thorns",
+     "m": [
+      "Council of Thorns",
+      "Lady Starsong",
+      "Mave Whisperwind"
+     ],
+     "t": 270,
+     "b": "WR",
+     "l": [
+      1402,
+      1405
+     ],
+     "type": "humanoid",
+     "swap": [
+      278304
+     ],
+     "job": [
+      "DoTs on the three east druids. They share health.",
+      "Swap off Barkskin.",
+      "Stay 40 yards from Sendariel."
+     ],
+     "hold": "",
+     "call": "Kick every Tranquility, about every 22 seconds."
+    },
+    {
+     "n": "Nythus",
+     "m": [
+      "Nythus"
+     ],
+     "t": 270,
+     "b": "WR",
+     "l": [
+      1023,
+      950
+     ],
+     "type": "dragonkin",
+     "swap": [
+      17064,
+      278476
+     ],
+     "job": [
+      "Brambles: switch at once, the lone hunter's first. You have 25 seconds.",
+      "Stay in the pile on the east side."
+     ],
+     "hold": "Everything for the 10 second stun: he takes double damage.",
+     "call": "Brambles! Then: stun, everything!"
+    },
+    {
+     "n": "The Wild King",
+     "m": [
+      "The Wild King",
+      "Valdrus"
+     ],
+     "t": 480,
+     "b": "WR",
+     "l": [
+      966,
+      805
+     ],
+     "job": [
+      "From 65%: DoT each spirit as it spawns.",
+      "Spirit on you: walk away through the boss.",
+      "Lizard form: 22 yards back, 5 yards apart."
+     ],
+     "hold": "Hold cooldowns while he is immune.",
+     "call": "Spirits! Out of the green pools."
+    }
+   ]
+  },
+  {
+   "k": "barrow",
+   "n": "Barrow Deeps",
+   "zone": "",
+   "bosses": [
+    {
+     "n": "Chillhowl",
+     "m": [
+      "Chillhowl"
+     ],
+     "t": 150,
+     "b": "WR",
+     "l": [
+      963,
+      830
+     ],
+     "type": "beast",
+     "swap": [
+      291869
+     ],
+     "job": [
+      "Always 8 yards from the next player.",
+      "Frigid Squall: run 20 yards out for all of it."
+     ],
+     "hold": "",
+     "call": "Same drag direction every time."
+    },
+    {
+     "n": "Elder Tangleclaw",
+     "m": [
+      "Elder Tangleclaw"
+     ],
+     "t": 195,
+     "b": "WR",
+     "l": [
+      956,
+      820
+     ],
+     "job": [
+      "Totems: Shadow Bolt them, no AoE. Fire, Wind, Water, Earth.",
+      "Break the water bubble if you're the named player."
+     ],
+     "hold": "Cooldowns for all four totems.",
+     "call": "Fire first, always."
+    },
+    {
+     "n": "Khalith",
+     "m": [
+      "Khalith"
+     ],
+     "t": 150,
+     "b": "WR",
+     "l": [
+      1007,
+      862
+     ],
+     "type": "beast",
+     "swap": [
+      291869
+     ],
+     "job": [
+      "DoTs on both spiders.",
+      "Chased: walk a circle around Arrax, casting instants."
+     ],
+     "hold": "",
+     "call": "Kill both together."
+    },
+    {
+     "n": "Amethrax",
+     "m": [
+      "Amethrax"
+     ],
+     "t": 140,
+     "b": "WR",
+     "l": [
+      959,
+      831
+     ],
+     "job": [
+      "Move off each new crystal.",
+      "Ignore the adds near the end."
+     ],
+     "hold": "Use cooldowns early, not at the end.",
+     "call": "Swap after every Breaker."
+    },
+    {
+     "n": "Well of Sorrow",
+     "m": [
+      "Well of Sorrow"
+     ],
+     "t": 135,
+     "b": "SD",
+     "l": [
+      1139,
+      1360
+     ],
+     "type": "elemental",
+     "swap": [
+      278419
+     ],
+     "job": [
+      "Power Overwhelming on you: spells are free. Cast non-stop, 8 yards from everyone.",
+      "Step in a pool at about 18 stacks.",
+      "Below 30%: no more clearing. Burn."
+     ],
+     "hold": "Cooldowns for the last 30%.",
+     "call": "Kill Tears apart."
+    },
+    {
+     "n": "Del'lynar Songwood",
+     "m": [
+      "Del'lynar"
+     ],
+     "t": 190,
+     "b": "WR",
+     "l": [
+      768,
+      617
+     ],
+     "job": [
+      "Block an Orb when named, never twice in 30 seconds.",
+      "He teleports to a wall: go to the far wall.",
+      "Rune on you: stand still."
+     ],
+     "hold": "",
+     "call": "Far wall!"
+    },
+    {
+     "n": "Ravus and Darlissa",
+     "m": [
+      "Ravus",
+      "Darlissa"
+     ],
+     "t": 170,
+     "b": "WR",
+     "l": [
+      942,
+      713
+     ],
+     "type": "demon",
+     "swap": [
+      278395,
+      278964
+     ],
+     "job": [
+      "Charmed player: Shadow Bolt them until it breaks.",
+      "Bang on you: carry it to the wall.",
+      "Stay with your half of the raid."
+     ],
+     "hold": "",
+     "call": "Never let a charmed player reach their boss."
+    },
+    {
+     "n": "Sonya Darkhallow",
+     "m": [
+      "Sonya"
+     ],
+     "t": 295,
+     "b": "WR",
+     "l": [
+      698,
+      514
+     ],
+     "job": [
+      "Darkness: stack on the tank and step out for each Barrage.",
+      "Avatar up: everything on it. Sonya takes 99% less until it dies."
+     ],
+     "hold": "Cooldowns for the Avatar, then her 10 second stun.",
+     "call": "Swap on every Shadow Strike."
+    },
+    {
+     "n": "Umbrinoth",
+     "m": [
+      "Umbrinoth"
+     ],
+     "t": 0,
+     "b": "WR",
+     "l": [
+      887,
+      0
+     ],
+     "type": "demon",
+     "swap": [
+      278395,
+      278964
+     ],
+     "job": [
+      "Hidden extra boss. We have no checked tactics for him yet."
+     ],
+     "hold": "",
+     "call": "",
+     "unsure": 1
+    }
+   ]
+  },
+  {
+   "k": "onyxia",
+   "n": "Onyxia",
+   "zone": "",
+   "bosses": [
+    {
+     "n": "Onyxia",
+     "m": [
+      "Onyxia"
+     ],
+     "t": 0,
+     "b": "WR",
+     "l": [
+      919,
+      817
+     ],
+     "type": "dragonkin",
+     "swap": [
+      17064,
+      278476
+     ],
+     "job": [
+      "Stand at her side, never in front or behind.",
+      "Whelps: AoE only once the tanks have them.",
+      "When she lands, wait for the tank to get threat."
+     ],
+     "hold": "",
+     "call": ""
+    }
+   ]
+  }
+ ],
+ "rules": {
+  "open": [
+   "Curse of the Elements, if it's your job",
+   "Corruption",
+   "Amplify Curse and Agony",
+   "Siphon Life",
+   "Trinket, racial, potion",
+   "Wrack"
+  ],
+  "between": [
+   "Corruption, if it's nearly gone",
+   "Agony, once it has dropped",
+   "Siphon Life, if it's nearly gone",
+   "Free Shadow Bolt from Nightfall",
+   "Life Tap, if you're low on mana",
+   "Wrack again"
+  ],
+  "never": [
+   "Cut Wrack for Siphon Life, Nightfall or Life Tap",
+   "Refresh Agony early",
+   "Use Revelation on a Wrack weapon"
+  ]
+ },
+ "logs": {
+  "overall": [
+   981,
+   866,
+   777
+  ]
+ },
+ "rare": [
+  13937
+ ],
+ "ench": [
+  {
+   "slot": "head",
+   "id": 2543,
+   "or": [
+    2544,
+    2589
+   ],
+   "item": 18329,
+   "n": "Arcanum of Rapidity",
+   "t": "Head enchant",
+   "v": 7
+  },
+  {
+   "slot": "hands",
+   "id": 8492,
+   "or": [
+    2614
+   ],
+   "item": 252487,
+   "n": "Mystic Rugged Armor Kit",
+   "t": "For your gloves, in place of haste",
+   "v": 3
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+name: Site
+on:
+  push: { branches: [main] }
+  schedule: [{ cron: '23 5 * * *' }]
+  workflow_dispatch:
+permissions: { contents: read }
+concurrency: { group: site }
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Newest sim, only if it passes the checks
+        run: |
+          git clone --depth 1 https://github.com/XNWLK/WarlockSIM /tmp/xn
+          if node tools/update.js /tmp/xn && node tools/check.js; then exit 0; fi
+          # A daily run stops here, so the site that is live stays as it is
+          [ "${{ github.event_name }}" = schedule ] && exit 1
+          git checkout -- . && node tools/check.js
+      - run: mkdir /tmp/site && cp -r index.html *.js *.json sim LICENSE /tmp/site/
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: /tmp/site }
+  publish:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions: { pages: write, id-token: write }
+    environment: { name: github-pages, url: '${{ steps.d.outputs.page_url }}' }
+    steps:
+      - id: d
+        uses: actions/deploy-pages@v4

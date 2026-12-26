@@ -1,0 +1,3 @@
+const {Worker,isMainThread,parentPort}=require('worker_threads');
+if(!isMainThread){const {Desk}=require('./node-desk.js');parentPort.on('message',j=>{try{parentPort.postMessage({r:Desk.run(j)})}catch(e){parentPort.postMessage({e:String(e.stack)})}})}
+else exports.runAll=jobs=>new Promise((ok,no)=>{const out=Array(jobs.length);let n=0,left=jobs.length;const W=[0,1].map(()=>new Worker(__filename));const go=w=>{if(n<jobs.length){w.i=n++;w.postMessage(jobs[w.i])}};W.forEach(w=>{w.on('message',m=>{if(m.e)return no(m.e);out[w.i]=m.r;if(!--left){W.forEach(x=>x.terminate());ok(out)}else go(w)});go(w)})});

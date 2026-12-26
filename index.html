@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="desk-public" content="1">
+<title>Warlock desk</title>
+<meta name="claude:search" content="A Warlock helper for World of Warcraft: Forever, laid out like the in-game character sheet. Search an item and get a plain yes or no for your own gear, compare two gear sets or talent builds side by side, see your next upgrades, a short plan for every raid boss, and what to fix after a raid. Dark charcoal with fel green, real item icons and hover tooltips. Also: gear compare, talent compare, BiS helper, loot advisor.">
+<meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="data:,">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#14171a;--rail:#0d0f11;--pan:#1c2024;--card:#252a2f;--line:#343b42;--ink:#f1f3f4;--dim:#a3abb3;--fel:#8be05c;--gold:#ffd05e;--amb:#ff9f5f;--dis:"Barlow Condensed","Arial Narrow",sans-serif}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.45 Barlow,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.big{font-family:var(--dis);font-weight:700;line-height:1;margin:0;text-wrap:balance}p{margin:0}a{color:var(--fel)}
+button,select,input{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:4px;min-height:40px;padding:6px 13px}
+input,select{font-size:16px}button{cursor:pointer}button:hover:not(:disabled){border-color:#6b767f;background:#2d3338}button:disabled{opacity:.4;cursor:default}
+.go{background:var(--fel);color:#0f1a08;border-color:var(--fel);font-weight:600}.go:hover:not(:disabled){background:#a3ee79}
+:focus-visible{outline:2px solid var(--fel);outline-offset:2px}.dim{color:var(--dim)}.yes{color:var(--fel)}.no{color:var(--amb)}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.q2{color:#2fe01a}.q3{color:#4a9dff}.q4{color:#c77dff}.q,.q1{color:#fff}.q0{color:#7d858c}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+.app{display:grid;grid-template-columns:92px minmax(0,1fr);min-height:100vh}
+nav{background:var(--rail);border-right:1px solid #000;display:flex;flex-direction:column;gap:4px;padding:14px 8px;position:sticky;top:0;height:100vh}
+nav a{display:grid;justify-items:center;gap:6px;padding:10px 2px;border-radius:5px;color:var(--dim);text-decoration:none;font-size:14px;line-height:1.15;text-align:center}
+nav i{width:38px;height:38px;border:1px solid #000;border-radius:4px;background-size:36px;background-position:center;filter:grayscale(1) brightness(.75);box-shadow:0 0 0 1px var(--line)}
+nav a:hover i{filter:none}nav a.on{color:var(--ink);background:var(--pan)}nav a.on i{filter:none;box-shadow:0 0 0 2px var(--fel)}
+main{padding:16px clamp(14px,2.4vw,34px) 40px;max-width:1360px;width:100%;margin:0 auto}
+.top{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;margin-bottom:16px}.top h1{font-size:30px;font-weight:800}.top small{color:var(--dim);font-size:15px}
+#who{margin-top:4px}#who select{min-height:30px;padding:1px 6px;font-size:14.5px;background:none;border-color:transparent;color:var(--dim)}#who select:hover{border-color:var(--line)}.new #who,.new #strip{display:none}#itext{width:100%;height:190px;background:var(--rail);color:var(--ink);border:1px solid var(--line);border-radius:4px;padding:10px;font:13px/1.4 ui-monospace,Consolas,monospace;resize:vertical}#imp ol{margin:10px 0 12px;padding-left:20px;display:grid;gap:4px}
+.find{position:relative;flex:1 1 300px;max-width:560px;margin-left:auto}.find input{width:100%;background:var(--rail);min-height:44px}
+.drop{position:absolute;z-index:9;inset:calc(100% + 4px) 0 auto 0;background:var(--rail);border:1px solid var(--line);border-radius:5px;max-height:400px;overflow:auto;box-shadow:0 14px 34px #000a}
+.drop button,.pick button.it{width:100%;border:0;border-radius:0;background:none;padding:6px 10px}.drop button:hover,.drop button.on,.pick button.it:hover{background:var(--card)}
+section[hidden]{display:none}.pan{background:var(--pan);border:1px solid #000;box-shadow:inset 0 0 0 1px #2a3036;border-radius:6px}
+.ic{flex:none;display:inline-block;width:38px;height:38px;border:1px solid currentColor;border-radius:4px;background-color:#000;background-repeat:no-repeat;background-origin:padding-box;box-shadow:0 0 0 1px #000}
+.ic.none{border-color:#444c54;border-style:dashed;background:none;box-shadow:none}
+.it{display:flex;gap:10px;align-items:center;text-align:left}.it b{font-weight:600;line-height:1.2;display:block;overflow-wrap:anywhere}.it small{display:block;color:var(--dim);font-size:13.5px;line-height:1.25}
+/* the character sheet */
+.doll{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px 10px;padding:12px}
+.doll>button{border:1px solid transparent;background:none;padding:4px 6px;min-height:48px;border-radius:4px;position:relative}
+.doll>button:nth-child(even) .it{flex-direction:row-reverse;text-align:right}.doll>button:hover{background:var(--card)}
+.doll>.hit{background:#24351b;border-color:var(--fel)}
+.tt{position:fixed;z-index:50;width:max-content;max-width:310px;background:#070b14f5;border:1px solid #8b93a3;border-radius:4px;padding:9px 11px;font-size:14px;line-height:1.35;pointer-events:none;box-shadow:0 10px 26px #000c}
+.tt[hidden]{display:none}.tt b,.tip b{font-size:16.5px}
+.tip{background:#070b14;border:1px solid #6f7787;border-radius:4px;padding:11px 13px;font-size:14px;line-height:1.36;align-self:start}
+@media(max-width:760px){.app{grid-template-columns:minmax(0,1fr)}nav{position:fixed;z-index:20;inset:auto 0 0 0;height:auto;flex-direction:row;border:0;border-top:1px solid var(--line);padding:5px 4px calc(5px + env(safe-area-inset-bottom,0px))}nav a{flex:1;padding:5px 0;font-size:13px;gap:3px;align-content:start}nav i{width:30px;height:30px;background-size:28px}main{padding-bottom:110px}.find{margin:0;max-width:none}.doll{padding:8px 4px;gap:2px}.doll .it{gap:7px}.doll .it b{font-size:14px}.doll .it small{display:none}}
+</style>
+<div class="app"><nav id="nav" aria-label="Pages"></nav><main>
+<div class="top"><div><h1>Warlock desk</h1><div id="who" class="row"></div></div>
+<div class="find"><input id="q" type="search" autocomplete="off" placeholder="Is it worth it? Search any item" aria-label="Search any item"><div class="drop" id="drop" hidden></div></div><button id="impbtn">Import /simc</button></div>
+<style>
+.sheet{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.18fr);gap:16px;align-items:start}
+.stage{position:relative;overflow:hidden;padding:clamp(18px,2.6vw,30px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,270px);gap:22px;min-height:404px}
+.stage .bgs{position:absolute;right:-90px;bottom:-120px;width:430px;color:var(--fel);opacity:.09;pointer-events:none}
+.stage>*{position:relative}.stage .big{font-size:clamp(64px,8vw,104px);font-weight:800;margin:14px 0 8px}.stage .big.mid{font-size:clamp(44px,5vw,62px)}
+.stage p{font-size:18.5px;max-width:42ch}.swap{display:flex;align-items:center;gap:12px;font-size:15px;color:var(--dim)}.swap svg{flex:none}
+.conf{display:flex;gap:5px;align-items:center;margin-top:14px;font-size:15px;color:var(--dim)}.conf i{flex:none;width:11px;height:11px;transform:rotate(45deg);border:1px solid var(--fel);margin:0 2px}.conf i.f{background:var(--fel)}.conf span{margin-left:6px}
+details{margin-top:12px}summary{cursor:pointer;color:var(--gold);font-weight:600;min-height:30px}.why{display:grid;gap:5px;margin-top:4px;font-size:15.5px}.act{margin-top:16px}
+.strip{margin-top:22px}.strip h2{font-size:25px;margin-bottom:10px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,285px),1fr));gap:8px}
+.up{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center;background:var(--pan);border:1px solid #2a3036;border-radius:5px;padding:8px 11px;width:100%;text-align:left;color:inherit;text-decoration:none}
+.up:hover{background:var(--card)}.pip{display:flex;gap:3px;align-items:end;height:20px}.pip i{width:6px;background:#414a52;border-radius:1px}.pip i:nth-child(1){height:8px}.pip i:nth-child(2){height:14px}.pip i:nth-child(3){height:20px}.pip i.f{background:var(--fel)}
+@media(max-width:1080px){.sheet{grid-template-columns:minmax(0,1fr)}.sheet .stage{order:-1}}@media(max-width:560px){.stage{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="s-item"><div class="sheet"><div class="pan doll" id="doll"></div><div class="pan stage" id="ans" aria-live="polite"><div><div class="big mid">Loading</div><p class="dim">Getting your gear ready.</p></div></div></div><div class="strip" id="strip"></div></section>
+<style>
+.vs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr) minmax(0,1fr);gap:16px;align-items:center;padding:16px 18px;min-height:172px}
+.vs .c{text-align:center}.vs .big{font-size:clamp(34px,4.4vw,56px);font-weight:800}.vs .conf{justify-content:center}.vs .why{text-align:left;max-width:46ch;margin:4px auto 0}.vs .s{display:grid;gap:8px}.vs h2{font-size:23px}.vs select{width:100%}
+.tools{justify-content:space-between;margin:12px 0}.seg{display:flex}.seg button{border-radius:0}.seg button:first-child{border-radius:4px 0 0 4px}.seg button:last-child{border-radius:0 4px 4px 0;border-left:0}.seg .on,.seg .on:hover:not(:disabled){background:var(--ink);color:#111;font-weight:600}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.trees{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;padding:16px 14px}.tree h3{font-size:19px;margin-bottom:12px;text-align:center}.tree h3 span{color:var(--gold)}
+.tg{display:grid;grid-template-columns:repeat(4,38px);gap:9px 6px;justify-content:center}
+.tg button{position:relative;width:38px;height:38px;min-height:0;padding:0;border:1px solid #444c54;border-radius:4px;background-size:36px;background-position:center;filter:grayscale(1) brightness(.55)}
+.tg button.has{filter:none;border-color:var(--gold)}.tg button.df{outline:2px solid var(--fel);outline-offset:1px}.tg em{position:absolute;right:-5px;bottom:-6px;background:#000;border-radius:3px;font:600 12.5px/1.3 Barlow;padding:0 4px;color:var(--gold)}
+.warn{color:var(--amb);padding:0 14px 10px}
+dialog{border:1px solid var(--line);border-radius:6px;background:var(--pan);color:var(--ink);width:min(600px,94vw);max-height:86vh;padding:16px}dialog::backdrop{background:#000b}.pick{max-height:52vh;overflow:auto;margin-top:8px}#pq,#pen select{width:100%}
+@media(max-width:1080px){.trees{grid-template-columns:minmax(0,1fr)}}@media(max-width:760px){.vs{grid-template-columns:repeat(2,minmax(0,1fr))}.vs .c{grid-column:1/-1;order:-1}.two{gap:6px}.two .doll{grid-template-columns:minmax(0,1fr)}.two .doll>button:nth-child(even) .it{flex-direction:row;text-align:left}.vs select{padding:6px}.trees{padding:12px 2px}.tg{gap:9px 4px;grid-template-columns:repeat(4,36px)}}
+</style>
+<section id="s-compare" hidden>
+ <div class="pan vs"><div class="s"><h2>Left</h2><select id="b-A" data-build="A" aria-label="Left build"></select><select id="l-A" data-load="A" aria-label="Load gear on the left"></select></div><div class="c" id="cans" aria-live="polite"></div><div class="s"><h2>Right</h2><select id="b-B" data-build="B" aria-label="Right build"></select><select id="l-B" data-load="B" aria-label="Load gear on the right"></select></div></div>
+ <div class="row tools"><div class="seg" id="seg"><button data-view="gear" class="on">Gear</button><button data-view="tal">Talents</button></div><div class="row"><select id="fight" aria-label="Fight"></select><button id="swapB">Reset right side</button><button id="saveB">Save right side</button><button id="useB">I'm wearing the right side</button></div></div>
+ <div class="two"><div class="pan" id="A"></div><div class="pan" id="B"></div></div>
+</section>
+<section id="s-next" hidden><div class="row tools"><div class="seg" id="nseg"><button data-nb="a" class="on">Wrack</button><button data-nb="b">Shadow Demo</button></div><div class="row"><span class="dim" id="scanmsg"></span><button id="rescan">Check again</button></div></div>
+ <div class="strip"><h2>Get any day</h2><div class="cards" id="nfree"></div></div><div class="strip"><h2>From raids</h2><div class="cards" id="nraid"></div></div><div class="strip"><h2>In your bags on raid night</h2><div class="cards" id="bag"></div></div></section>
+<style>
+.bw{display:grid;grid-template-columns:230px minmax(0,1fr) minmax(0,310px);gap:16px;align-items:start}.bl{display:grid;padding:6px}.bl button{text-align:left;background:none;border-color:transparent;min-height:38px}.bl button.on{background:var(--card);border-color:var(--fel)}
+.bc{padding:clamp(16px,2.4vw,28px);min-height:400px}.bc h2{font-size:clamp(40px,4.6vw,60px);font-weight:800}.bc h3,.rul h3{font-size:22px;color:var(--gold);margin:20px 0 6px}.bc ul,.rul ol,.rul ul{margin:0;padding-left:20px;display:grid;gap:7px}.bc ul{font-size:19px;max-width:56ch}.spec{display:inline-block;margin-top:8px;font:700 20px/1 var(--dis);color:var(--fel)}
+.shout{font:700 27px/1.1 var(--dis)}.rul{padding:4px 18px 18px}
+.rf{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;align-items:end;padding:18px}.rf label{display:grid;gap:4px;font-size:15px}.rf input,.rf select{width:100%}.rf p{grid-column:1/-1}
+.lg{display:grid;grid-template-columns:170px 100px minmax(0,1fr) 70px;gap:14px;align-items:center;padding:9px 0;border-top:1px solid var(--line)}.hb{position:relative;display:grid;grid-template-columns:repeat(6,1fr);gap:3px;height:16px}.hb i{background:#3a4249;overflow:hidden;border-radius:1px}.hb i u{display:block;height:100%;background:var(--fel)}
+footer{margin-top:44px;font-size:13.5px;color:var(--dim)}footer a{color:inherit}
+@media(max-width:1080px){.bw{grid-template-columns:200px minmax(0,1fr)}.rul{grid-column:1/-1}}@media(max-width:760px){.bw{grid-template-columns:minmax(0,1fr)}.bl{display:flex;overflow-x:auto}.bl button{flex:none}.rf{grid-template-columns:repeat(2,minmax(0,1fr))}.lg{grid-template-columns:minmax(0,1fr) auto}.lg .hb{grid-column:1/-1}}
+</style>
+<section id="s-bosses" hidden><div class="row tools" style="margin-top:0"><div class="row" id="raids"></div></div><div class="bw"><div class="pan bl" id="bl"></div><div class="pan bc" id="bc"></div><div class="pan rul" id="rul"></div></div></section>
+<section id="s-review" hidden><form id="rform" class="pan rf"><p><b style="font:700 28px/1 var(--dis)">What should I fix?</b><br><span class="dim">From your Warcraft Logs page. Leave blank what you don't know.</span></p>
+ <label>Boss<select id="r-boss"></select></label><label>Your DPS<input id="r-dps" inputmode="decimal"></label><label>Wrack casts<input id="r-casts" inputmode="decimal"></label><label>Wrack ticks<input id="r-ticks" inputmode="decimal"></label>
+ <label>Corruption uptime %<input id="r-corr" inputmode="decimal"></label><label>Agony uptime %<input id="r-agony" inputmode="decimal"></label><label>Siphon Life uptime %<input id="r-siph" inputmode="decimal"></label><label>Did you die?<select id="r-died"><option value="">No</option><option value="1">Yes</option></select></label><button class="go">Tell me</button></form>
+ <div class="pan stage" id="rans" style="margin-top:16px;min-height:0" hidden></div><div class="strip"><h2>How long your Wracks run</h2><p class="dim" style="margin-bottom:8px">Each block is a tick. Stronger players land about 4 of 6.</p><div id="rlog"></div></div></section>
+<footer>Items, icons and tooltips from <a href="https://www.wowhead.com/forever">Wowhead</a>. Runs on <a href="https://github.com/XNWLK/WarlockSIM">Xn's Warlock Sim</a> v301, <a href="sim/LICENSE.txt">GPL-3.0</a>. <span id="savemsg"></span></footer>
+</main></div>
+<div class="tt" id="tt" hidden></div>
+<dialog id="imp"><div class="row" style="justify-content:space-between"><h2 style="font-size:30px">Import your character</h2><button id="ic">Close</button></div><ol><li>In game, type <b>/simc</b> with the <a href="https://www.curseforge.com/wow/addons/simulationcraft" target="_blank" rel="noopener">SimulationCraft addon</a>.</li><li>Press Ctrl+C.</li><li>Paste it here. Your bags come along too.</li></ol><textarea id="itext" aria-label="Your /simc text" spellcheck="false"></textarea><div class="row" style="margin-top:10px"><button class="go" id="igo">Import</button><span id="imsg" role="status"></span></div></dialog>
+<dialog id="dlg"><div class="row" style="justify-content:space-between"><h2 id="pt" style="font-size:28px"></h2><button id="pc">Close</button></div><div id="pen" style="margin:10px 0"></div><input id="pq" type="search" placeholder="Search" aria-label="Search items for this slot"><div class="pick" id="pl"></div></dialog>
+<script src="sim/data/icons.js"></script><script src="sim/data/tooltips.js"></script><script src="sim/data/talents.js"></script>
+<script src="app.js"></script>
+</body></html>
