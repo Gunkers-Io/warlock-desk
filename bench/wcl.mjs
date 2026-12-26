@@ -1,0 +1,46 @@
+// Warcraft Logs v2 with client credentials. Never prints the id, the secret or the token.
+const HOST = 'https://www.warcraftlogs.com', RATE = 'rateLimitData{limitPerHour pointsSpentThisHour pointsResetIn}';
+export class Stop extends Error {}                  // out of points: finish quietly, the next run carries on
+export class Bad extends Error {}                   // this one request is no good: skip it
+
+export function client({ id, secret, fetchFn = fetch, reserve = 150, wait = ms => new Promise(r => setTimeout(r, ms)), timeout = 90000 }) {
+  if (!id || !secret) throw new Error('WCL_ID or WCL_SECRET is missing');
+  let token = null, rate = null; const cost = {};
+  const hide = s => [id, secret, token].filter(Boolean).reduce((t, x) => t.split(x).join('***'), String(s)).slice(0, 300);
+  const post = async (path, headers, body) => {
+    let r, text;
+    try { r = await fetchFn(HOST + path, { method: 'POST', redirect: 'error', headers, body, signal: AbortSignal.timeout(timeout) }); text = await r.text(); }
+    catch (e) { return { status: 0, json: null, why: hide(e.message) }; }
+    let json = null; try { json = JSON.parse(text); } catch { /* an html error page */ }
+    return { status: r.status, json, why: 'HTTP ' + r.status };
+  };
+  async function login() {
+    for (let go = 0; go < 3; go++) {
+      const r = await post('/oauth/token', { 'Content-Type': 'application/x-www-form-urlencoded', Authorization: 'Basic ' + Buffer.from(id + ':' + secret).toString('base64') }, 'grant_type=client_credentials');
+      if (r.status === 200 && r.json && r.json.access_token) { token = r.json.access_token; return; }
+      if (r.status === 400 || r.status === 401) throw new Error('Warcraft Logs refused WCL_ID and WCL_SECRET (' + r.status + ')');
+      await wait(4000 * (go + 1));
+    }
+    throw new Error('Could not sign in to Warcraft Logs');
+  }
+  // kind is only a label for the price list. need: points this request may cost
+  async function ask(kind, query, need = 10) {
+    if (!token) await login();
+    if (rate && rate.limitPerHour - rate.pointsSpentThisHour - need < reserve) throw new Stop('hourly points used up');
+    for (let go = 0; ; go++) {
+      const r = await post('/api/v2/client', { 'Content-Type': 'application/json', Authorization: 'Bearer ' + token }, JSON.stringify({ query: `query{${RATE} ${query}}` }));
+      if (r.status === 429) throw new Stop('Warcraft Logs says slow down');
+      if (r.status === 401 && go < 1) { await login(); continue; }
+      if ((r.status === 0 || r.status >= 500) && go < 3) { await wait(3000 * 2 ** go); continue; }
+      if (!r.json) throw new Bad(r.why);
+      const now = r.json.data && r.json.data.rateLimitData;
+      if (now) { const spent = rate && now.pointsSpentThisHour >= rate.pointsSpentThisHour ? now.pointsSpentThisHour - rate.pointsSpentThisHour : null; rate = now; if (spent != null) { const c = cost[kind] = cost[kind] || { n: 0, points: 0 }; c.n++; c.points += spent; } }
+      if (r.json.errors && r.json.errors.length) { const m = hide(r.json.errors.map(e => e.message).join('; ')); if (/rate limit|too many/i.test(m)) throw new Stop(m); throw new Bad(m); }
+      if (!r.json.data) throw new Bad(r.why);
+      return r.json.data;
+    }
+  }
+  return { ask, rate: () => rate, cost };
+}
+export const parsed = x => typeof x === 'string' ? JSON.parse(x) : x;
+export const word = s => { if (!/^[A-Za-z0-9:]+$/.test(String(s))) throw new Bad('odd value from Warcraft Logs'); return String(s); };
