@@ -1,7 +1,7 @@
 name: Perfect play
 # Plays perfect fights for every damage spec and keeps them on the branch "perfect". Costs no Warcraft Logs points.
 on:
-  schedule: [{ cron: '17 4 * * *' }, { cron: '37 6 * * *' }]
+  schedule: [{ cron: '23 22 * * *' }, { cron: '23 3 * * *' }]
   push: { branches: [raid-ghost-benchmarks], paths: ['sims/**', '.github/workflows/sims.yml'] }
   workflow_dispatch:
 permissions: { contents: read }
@@ -31,3 +31,11 @@ jobs:
           cd perfect; git init -q -b perfect; git add -A; git -c user.name=benchmarks -c user.email=benchmarks@users.noreply.github.com commit -qm "Perfect play $(date -u +%F)"
           git -c http.extraheader="Authorization: basic $(printf 'x-access-token:%s' "$TOKEN" | base64 -w0)" push -qf "https://github.com/$GITHUB_REPOSITORY" perfect
         env: { TOKEN: '${{ github.token }}' }
+  # GitHub does start this workflow on time, but not the collecting of logs. So this one starts that, twice a day
+  collect:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'push'
+    runs-on: ubuntu-latest
+    permissions: { actions: write }
+    steps:
+      - run: gh workflow run benchmarks.yml -R "$GITHUB_REPOSITORY" --ref main -f mode=harvest
+        env: { GH_TOKEN: '${{ github.token }}' }
