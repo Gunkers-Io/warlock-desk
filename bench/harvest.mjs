@@ -5,6 +5,7 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { client, parsed, word, Stop, Bad } from './wcl.mjs';
 import { fetchKill, readKill, guildKey, VERSION } from './read.mjs';
+import { bankOf } from './bank.mjs';
 import { tally, same, full, thin, slices, pages, draw, SLICE, GOAL } from './pick.mjs';
 
 const put = (file, x) => { mkdirSync(dirname(file), { recursive: true }); writeFileSync(file + '.tmp', JSON.stringify(x)); renameSync(file + '.tmp', file); };
@@ -29,42 +30,35 @@ export const SPECS = ['Druid/Balance', 'Druid/Feral', 'Hunter/BeastMastery', 'Hu
 // the same name code as in the site (shell.js), so no names are stored
 export const nameCode = s => { let h = 2166136261; for (const c of String(s)) h = Math.imul(h ^ c.codePointAt(0), 16777619); return (h >>> 0).toString(36); };
 const log5 = q => [q.report.code, q.report.fightID, nameCode(q.name), Math.round(q.amount), Math.round(q.duration / 1000)];
-// The lower ghosts. Rankings stop at 2,000 logs, all strong. A short stretch of time holds every ranked log in it, weak ones too,
-// so the middle of such a stretch is an ordinary player. Shrink the stretch until it fits on one page; add stretches until there are enough.
-export async function ordinary(ask, now, rnd, { want = 60, most = 6 } = {}) {
-  const seen = new Map(); let len = SLICE, from = slices(now, rnd, 1)[0][0], n = 0;
-  for (; n < most && seen.size < want; n++) { const x = await ask(from, len), L = x.rankings || []; if (x.hasMorePages) { len /= 4; from += rnd() * len * 3; if (n === most - 1) break; continue; } for (const q of L) if (q.report && q.report.code && q.report.fightID) seen.set(q.report.code + q.report.fightID + q.name, q); if (!L.length && len < SLICE) len = Math.min(SLICE, len * 4); from = slices(now, rnd, 1)[0][0] + rnd() * (SLICE - len); }
-  const L = [...seen.values()].sort((a, b) => a.amount - b.amount), at = p => L[Math.min(L.length - 1, Math.floor(p * L.length))], near = p => { const i = Math.floor(p * L.length); return L.map((q, j) => [Math.abs(j - i), q]).filter(x => x[0] <= Math.max(2, L.length * .04)).sort((a, b) => a[0] - b[0]).slice(0, 5).map(x => log5(x[1])); };
-  if (L.length < 20) return { n: L.length, g: {}, b: {} };
-  const g = { 50: near(.5), 75: near(.75) }, b = { 25: Math.round(at(.25).amount), 50: Math.round(at(.5).amount), 75: Math.round(at(.75).amount) }; if (L.length >= 40) { g[95] = near(.95); b[95] = Math.round(at(.95).amount); } return { n: L.length, g, b };
-}
 export async function ghosts({ wcl, out, bosses, now = Date.now, until = Infinity, rnd = Math.random }) {
   const file = join(out, 'top.json'); let T = {}; if (existsSync(file)) try { T = JSON.parse(readFileSync(file, 'utf8')); } catch { /* made again */ }
   const get = async (...a) => { try { return parsed(((await wcl.ask('rankings', rankQuery(...a), 3)).worldData.encounter || {}).characterRankings) || {}; } catch (e) { if (e instanceof Bad) return {}; throw e; } };
-  for (const part of ['l', 'g']) for (const boss of bosses.keys()) for (const sp of SPECS) { const o = (T[boss] = T[boss] || {})[sp] = T[boss][sp] || {}, mark = part === 'l' ? 'at' : 'ag'; if (o[mark] && now() - o[mark] < 7 * 864e5) continue; if (now() > until) throw new Stop('time is up'); const [cls, spec] = sp.split('/');
-    if (part === 'l') o.l = ((await get(boss, cls, spec, 1)).rankings || []).filter(q => q.report && q.report.code && q.report.fightID).slice(0, 5).map(log5);
-    else if (o.l && o.l.length === 5) { const x = await ordinary((from, len) => get(boss, cls, spec, 1, from, len), now(), rnd); o.g = x.g; o.b = x.b; o.gn = x.n; } else o.g = {};
+  for (const boss of bosses.keys()) for (const sp of SPECS) { const o = (T[boss] = T[boss] || {})[sp] = T[boss][sp] || {}, mark = 'at'; delete o.g; delete o.b; delete o.gn; delete o.ag; if (o[mark] && now() - o[mark] < 3 * 864e5) continue; if (now() > until) throw new Stop('time is up'); const [cls, spec] = sp.split('/');
+    o.l = ((await get(boss, cls, spec, 1)).rankings || []).filter(q => q.report && q.report.code && q.report.fightID).slice(0, 5).map(log5);
     o[mark] = now(); put(file, T); }
   return T; }
 export async function harvest({ wcl, out, names, goal = GOAL, until = Infinity, now = Date.now, rnd = Math.random, log = console.log }) {
   const file = join(out, 'state.json'); let st = { v: 1, zones: null, bad: {}, plan: {}, asked: {}, runs: [] }; if (existsSync(file)) try { st = { ...st, ...JSON.parse(readFileSync(file, 'utf8')) }; } catch { log('state.json was broken, starting it again'); }
-  const kills = loadKills(out), seen = new Set([...kills.map(k => k.code + '-' + k.fight), ...Object.keys(st.bad)]); let B = tally(kills), added = 0, why = 'done', errors = 0; const save = () => put(file, st), start = now();
-  const take = async j => { const id = j.code + '-' + j.fight; if (seen.has(id) || full(B, j.boss, j.src, goal)) return; if (now() > until) throw new Stop('time is up'); let k;
+  const kills = loadKills(out), seen = new Set([...kills.map(k => k.code + '-' + k.fight), ...Object.keys(st.bad)]); let B = tally(kills), added = 0, tops = 0, T = {}, why = 'done', errors = 0; const save = () => put(file, st), start = now();
+  const bank = bankOf(out, now); const take = async j => { const id = j.code + '-' + j.fight; if (seen.has(id) || full(B, j.boss, j.src, goal)) return; if (now() > until) throw new Stop('time is up'); let k;
     // cheap checks before spending points
     const early = j.guild && ((B[j.boss] || {}).guild || {})[j.guild] >= goal.perGuild ? 'enough of this guild' : j.at && kills.some(o => o.boss === j.boss && Math.abs(o.at - j.at) <= 5 && Math.abs(o.dur - j.dur) < 1.5) ? 'same kill twice' : ''; if (early) { st.bad[id] = early; seen.add(id); save(); return; }
-    try { k = readKill(await fetchKill(wcl, j.code, j.fight), j.src); errors = 0; } catch (e) { if (e instanceof Stop) throw e; if (!(e instanceof Bad) && !(e instanceof TypeError)) throw e; st.bad[id] = String(e.message).slice(0, 80); seen.add(id); save(); if (++errors >= 15) throw new Error('15 kills in a row could not be read. Last: ' + e.message); return; }
+    try { const raw = await fetchKill(wcl, j.code, j.fight); try { k = readKill(raw, j.src); } finally { bank.add(raw, T); } errors = 0; } catch (e) { if (e instanceof Stop) throw e; if (!(e instanceof Bad) && !(e instanceof TypeError)) throw e; st.bad[id] = String(e.message).slice(0, 80); seen.add(id); save(); if (++errors >= 15) throw new Error('15 kills in a row could not be read. Last: ' + e.message); return; }
     seen.add(id); const twin = kills.find(o => same(o, k)); if (twin || (k.guild && ((B[k.boss] || {}).guild || {})[k.guild] >= goal.perGuild)) { st.bad[id] = twin ? 'same kill as ' + twin.code + '-' + twin.fight : 'enough of this guild'; save(); return; }
     put(join(out, 'kills', String(k.boss), id + '.json'), k); kills.push(k); B = tally(kills); added++; if (added % 10 === 0) log(added + ' kills added'); };
   try {
     if (!st.zones) { Object.assign(st, await findBosses(wcl, names)); save(); }
     const bosses = new Map(Object.entries(st.bosses).map(([i, n]) => [+i, n]));
-    await ghosts({ wcl, out, bosses, now, until, rnd });
+    T = await ghosts({ wcl, out, bosses, now, until, rnd });
+    // the pink ghosts, best log first on every boss, then the second best. Two of these for each random kill, so the average ghosts grow too
+    const pink = bank.wanted(T, bosses, SPECS); const topOne = async () => { for (;;) { const q = pink.shift(); if (!q) return false; const id = q.code + '-' + q.fight; if (st.bad[id] || bank.has(q)) continue; if (now() > until) throw new Stop('time is up'); try { bank.add(await fetchKill(wcl, q.code, q.fight), T); if (bank.has(q)) tops++; else { st.bad[id] = 'top log not in it'; save(); } errors = 0; } catch (e) { if (e instanceof Stop || !(e instanceof Bad || e instanceof TypeError)) throw e; st.bad[id] = String(e.message).slice(0, 80); save(); if (++errors >= 15) throw new Error('15 kills in a row could not be read. Last: ' + e.message); } return true; } };
     // 1. random kills, one page per boss in turn, so all bosses fill up together
     for (let busy = true; busy;) { busy = false; for (const boss of bosses.keys()) { if (full(B, boss, 'random', goal)) continue; if (now() > until) throw new Stop('time is up');
       let p = st.plan[boss]; if (!p || p.tries >= 60) { if (p && now() - p.made < 7 * 864e5 && p.round >= 3) continue; p = st.plan[boss] = { made: now(), round: p && now() - p.made < 7 * 864e5 ? p.round + 1 : 1, tries: 0, s: slices(now(), rnd) }; }
       busy = true; for (const s of p.s) if (s[1] == null) { s[1] = await pages(async n => (await killPage(wcl, boss, s[0], n)).length > 0); save(); }
       p.tries++; const d = draw(p.s, rnd); if (!d) { p.tries = 60; save(); continue; } const L = (await killPage(wcl, boss, d.from, d.page)).filter(j => !seen.has(j.code + '-' + j.fight)); save();
-      for (const [, j] of L.map(q => [rnd(), q]).sort((a, b) => a[0] - b[0]).slice(0, 2)) await take(j); } }
+      for (const [, j] of L.map(q => [rnd(), q]).sort((a, b) => a[0] - b[0]).slice(0, 2)) { await take(j); await topOne(); await topOne(); } } }
+    while (await topOne());
     // 2. thin specs: ask the ranking of that spec. Strong logs from page 1, others spread over all pages
     const specs = [...new Set(kills.flatMap(k => k.players.filter(p => p.role === 'dps' && p.spec).map(p => p.cls + '/' + p.spec)))];
     for (let go = true; go;) { go = false; for (const t of thin(B, bosses, specs, goal)) { const key = `${t.boss}/${t.spec}/${t.want}`, n = st.asked[key] || 0; if (n >= 2) continue; if (now() > until) throw new Stop('time is up'); const [cls, spec] = t.spec.split('/'); let L = [], page = 1; const day = () => t.want === 'top' ? 0 : slices(now(), rnd, 1)[0][0];
@@ -72,7 +66,7 @@ export async function harvest({ wcl, out, names, goal = GOAL, until = Infinity, 
         st.asked[key] = n + 1; save(); go = true; const pickd = L.map(q => [rnd(), q]).sort((a, b) => a[0] - b[0]).slice(0, 2); for (const [, q] of pickd) await take({ code: q.report.code, fight: q.report.fightID, boss: t.boss, src: t.want }); B = tally(kills); } }
   } catch (e) { if (!(e instanceof Stop)) { save(); throw e; } why = e.message; }
   const r = wcl.rate(); st.runs = [...st.runs.slice(-59), { at: new Date(start).toISOString(), added, why, spent: r && r.pointsSpentThisHour, cost: Object.fromEntries(Object.entries(wcl.cost).map(([k, c]) => [k, `${(c.points / c.n).toFixed(1)}, of which lists ${(c.lists / c.n).toFixed(1)}`])) }]; save();
-  return { added, why, total: kills.length, table: Object.entries(st.bosses || {}).map(([i, n]) => ({ boss: n, kills: (B[i] || {}).n || 0, random: (B[i] || {}).random || 0, players: kills.filter(k => k.boss === +i).reduce((s, k) => s + k.players.length, 0) })), cost: st.runs[st.runs.length - 1].cost, missing: st.missing };
+  return { added, tops, bank: bank.count(), why, total: kills.length, table: Object.entries(st.bosses || {}).map(([i, n]) => ({ boss: n, kills: (B[i] || {}).n || 0, random: (B[i] || {}).random || 0, players: kills.filter(k => k.boss === +i).reduce((s, k) => s + k.players.length, 0) })), cost: st.runs[st.runs.length - 1].cost, missing: st.missing };
 }
 
 // The site and this job share one allowance per Warcraft Logs account. By day most of the lists are left for visitors, from one to eight at night we use nearly all of it.
@@ -80,8 +74,8 @@ export const night = (h = new Date().getUTCHours()) => h >= 1 && h < 8;
 const HERE = dirname(fileURLToPath(import.meta.url));
 export const bossNames = () => JSON.parse(readFileSync(join(HERE, '../facts.json'), 'utf8')).raids.flatMap(r => r.bosses.map(b => [...new Set([b.n, ...(b.m || [])])]));
 if (import.meta.url === pathToFileURL(process.argv[1] || '').href) {
-  const arg = (n, d) => { const i = process.argv.indexOf('--' + n); return i < 0 ? d : process.argv[i + 1]; }, wcl = client({ id: process.env.WCL_ID, secret: process.env.WCL_SECRET, reserve: () => night() ? 25 : 700, lists: () => night() ? 20 : 170 });
+  const arg = (n, d) => { const i = process.argv.indexOf('--' + n); return i < 0 ? d : process.argv[i + 1]; }, wcl = client({ id: process.env.WCL_ID, secret: process.env.WCL_SECRET, reserve: () => night() ? 25 : 550, lists: () => night() ? 20 : 170 });
   const r = await harvest({ wcl, out: arg('out', 'data'), names: bossNames(), until: Date.now() + arg('minutes', 50) * 60000 });
   const q = wcl.rate(); writeFileSync(join(arg('out', 'data'), '..', 'next'), `${r.why === 'done' ? 'done' : 'stop'} ${(q ? q.pointsResetIn : 600) + 20}\n`);
-  console.log(`Added ${r.added} kills (${r.total} in all). Stopped: ${r.why}. Points per request:`, r.cost); console.table(r.table); if ((r.missing || []).length) console.log('Not found at Warcraft Logs:', r.missing.join(', '));
+  console.log(`Added ${r.added} kills (${r.total} in all) and ${r.tops} top logs. Saved ghosts: ${JSON.stringify(r.bank)}. Stopped: ${r.why}. Points per request:`, r.cost); console.table(r.table); if ((r.missing || []).length) console.log('Not found at Warcraft Logs:', r.missing.join(', '));
 }

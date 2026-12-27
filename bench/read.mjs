@@ -10,11 +10,11 @@ const who = (a) => createHash('sha256').update(`${a.name}|${a.server || ''}|${a.
 export const guildKey = g => g && g.id ? createHash('sha256').update('g' + g.id).digest('hex').slice(0, 10) : null;
 const r1 = v => Math.round(v * 10) / 10, r2 = v => Math.round(v * 100) / 100, med = a => { const s = [...a].sort((x, y) => x - y); return s.length ? s[s.length >> 1] : 0; };
 
-const PAGE = (f, from, to, type) => `events(dataType:${type},fightIDs:[${f}],startTime:${from},endTime:${to},limit:10000){data nextPageTimestamp}`;
+const PAGE = (f, from, to, type) => `events(dataType:${type},fightIDs:[${f}],startTime:${from},endTime:${to},limit:10000,includeResources:true){data nextPageTimestamp}`;
 const inReport = (code, body) => `reportData{report(code:"${word(code)}",allowUnlisted:true){${body}}}`;
 export async function fetchKill(wcl, code, fight) {
-  const f = +fight, d = await wcl.ask('kill', inReport(code, `startTime guild{id} masterData(translate:true){actors{id name server type subType petOwner} abilities{gameID name}}
-    fights(fightIDs:[${f}],translate:true){id encounterID kill startTime endTime size difficulty friendlyPlayers}
+  const f = +fight, d = await wcl.ask('kill', inReport(code, `startTime guild{id} masterData(translate:true){actors{id name server type subType petOwner} abilities{gameID name icon}}
+    fights(fightIDs:[${f}],translate:true){id encounterID kill startTime endTime size difficulty friendlyPlayers enemyNPCs{id}}
     pull:events(dataType:CombatantInfo,fightIDs:[${f}],limit:200){data}
     dead:events(dataType:Deaths,fightIDs:[${f}],limit:500){data}
     rankings(compare:Parses,fightIDs:[${f}])`), 15), rep = d.reportData && d.reportData.report;
