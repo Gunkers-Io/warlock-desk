@@ -1,0 +1,35 @@
+package cmd
+
+import (
+	"fmt"
+	"path/filepath"
+	"strings"
+	"testing"
+
+	"github.com/wowsims/forever/sim/core"
+)
+
+// Specs whose setups are text files: every preset build, else the spec's defaults.
+func TestRaidGhost(t *testing.T) {
+	if core.RaidGhostOut == "" {
+		t.Skip("only for Raid ghost")
+	}
+	for _, spec := range []string{"druid/balance", "hunter/dps", "paladin/retribution", "priest/dps", "shaman/elemental", "shaman/enhancement"} {
+		dir := filepath.Join("../../../ui/specs", spec)
+		paths, _ := filepath.Glob(filepath.Join(dir, "builds", "*.siml"))
+		if len(paths) == 0 {
+			paths = []string{filepath.Join(dir, "defaults.siml")}
+		}
+		for _, path := range paths {
+			rsr, warnings, err := readSimRequest(path)
+			if err != nil {
+				fmt.Println("RAIDGHOST skipped", path, err)
+				continue
+			}
+			fmt.Println("RAIDGHOST", path, strings.Join(warnings, " | "))
+			if dps := core.RaidGhostScore(rsr); dps > 0 {
+				core.RaidGhostWrite(strings.ReplaceAll(spec, "/", "_")+"_"+strings.TrimSuffix(filepath.Base(path), ".siml"), rsr, dps)
+			}
+		}
+	}
+}

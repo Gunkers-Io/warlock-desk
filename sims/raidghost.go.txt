@@ -1,0 +1,114 @@
+package core
+
+// Added by Raid ghost at build time (not part of WoWSims): writes whole fights, cast by cast, for the best build of every talent tree.
+
+import (
+	"encoding/json"
+	"fmt"
+	"os"
+	"path/filepath"
+	"strings"
+
+	"github.com/wowsims/forever/sim/core/proto"
+	googleProto "google.golang.org/protobuf/proto"
+)
+
+var RaidGhostOut = os.Getenv("RAIDGHOST_OUT")
+
+func raidGhostRun(rsr *proto.RaidSimRequest, dur float64, iterations int32, seed int64, log bool) *proto.RaidSimResult {
+	r := googleProto.Clone(rsr).(*proto.RaidSimRequest)
+	r.Encounter.Duration = dur
+	r.Encounter.DurationVariation = 0
+	r.SimOptions = &proto.SimOptions{Iterations: iterations, RandomSeed: seed, DebugFirstIteration: log}
+	return RunRaidSim(r)
+}
+
+func RaidGhostScore(rsr *proto.RaidSimRequest) (dps float64) {
+	defer func() {
+		if e := recover(); e != nil {
+			fmt.Println("RAIDGHOST could not run:", e)
+			dps = 0
+		}
+	}()
+	res := raidGhostRun(rsr, 180, 200, 11, false)
+	if res.Error != nil && res.Error.Message != "" {
+		fmt.Println("RAIDGHOST could not run:", strings.SplitN(res.Error.Message, "\n", 2)[0])
+		return 0
+	}
+	return res.RaidMetrics.Dps.Avg
+}
+
+func raidGhostTree(talents string) int {
+	best, most := 0, -1
+	for i, part := range strings.Split(talents, "-") {
+		n := 0
+		for _, c := range part {
+			n += int(c - '0')
+		}
+		if n > most {
+			best, most = i, n
+		}
+	}
+	return best
+}
+
+func RaidGhostWrite(name string, rsr *proto.RaidSimRequest, dps float64) {
+	p := rsr.Raid.Parties[0].Players[0]
+	class := strings.TrimPrefix(p.Class.String(), "Class")
+	dir := filepath.Join(RaidGhostOut, fmt.Sprintf("%s-%d-%s", class, raidGhostTree(p.TalentsString), strings.Map(func(r rune) rune {
+		if (r >= 'a' && r <= 'z') || (r >= 'A' && r <= 'Z') || (r >= '0' && r <= '9') || r == '_' {
+			return r
+		}
+		return '_'
+	}, name)))
+	if err := os.MkdirAll(dir, 0o755); err != nil {
+		panic(err)
+	}
+	head, _ := json.Marshal(map[string]any{"class": class, "tree": raidGhostTree(p.TalentsString), "talents": p.TalentsString, "name": name, "dps": dps})
+	_ = os.WriteFile(filepath.Join(dir, "head.json"), head, 0o644)
+	for dur := 40; dur <= 420; dur += 20 {
+		for seed := int64(1); seed <= 3; seed++ {
+			res := raidGhostRun(rsr, float64(dur), 1, seed*7919+int64(dur), true)
+			_ = os.WriteFile(filepath.Join(dir, fmt.Sprintf("%d-%d.log", dur, seed)), []byte(res.Logs), 0o644)
+		}
+	}
+	fmt.Printf("RAIDGHOST %s tree %d %.0f dps %s\n", class, raidGhostTree(p.TalentsString), dps, name)
+}
+
+// Every mix of the suite's gear, talents and rotations; the best one of each talent tree is written.
+func raidGhostSuite(configs []CharacterSuiteConfig) {
+	type found struct {
+		name string
+		rsr  *proto.RaidSimRequest
+		dps  float64
+	}
+	best := map[int]found{}
+	for _, config := range configs {
+		gears := append([]GearSetCombo{config.GearSet}, config.OtherGearSets...)
+		if config.Class == proto.Class_ClassRogue {
+			for _, g := range []string{"backstab", "hemo"} {
+				gears = append(gears, GetGearSet("../../ui/specs/rogue/dps/gear_sets/"+g, g))
+			}
+			gears = append(gears, GetGearSet("../../ui/specs/rogue/dps/gear_sets/sinister", "sinister_ar"))
+		}
+		for _, gear := range gears {
+			for _, talents := range append([]TalentsCombo{{Label: "default", Talents: config.Talents}}, config.OtherTalentSets...) {
+				for _, rotation := range append([]RotationCombo{config.Rotation}, config.OtherRotations...) {
+					c := config
+					c.GearSet, c.Talents, c.Rotation = gear, talents.Talents, rotation
+					_, raid := c.defaultPlayerAndRaid()
+					rsr := &proto.RaidSimRequest{Raid: raid, Encounter: MakeSingleTargetEncounter(0)}
+					dps, tree := RaidGhostScore(rsr), raidGhostTree(talents.Talents)
+					name := fmt.Sprintf("%s_%s_%s", gear.Label, talents.Label, rotation.Label)
+					fmt.Printf("RAIDGHOST try %s tree %d: %.0f\n", name, tree, dps)
+					if dps > best[tree].dps {
+						best[tree] = found{name, rsr, dps}
+					}
+				}
+			}
+		}
+	}
+	for _, f := range best {
+		RaidGhostWrite(f.name, f.rsr, f.dps)
+	}
+}
