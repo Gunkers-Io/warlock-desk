@@ -9,8 +9,8 @@ assert s.count(a)==1; open(p,'w').write(s.replace(a, a+'\tif RaidGhostOut != "" 
 P
 gofmt -l sim/core/raidghost.go; make sim/core/proto/api.pb.go
 go vet --tags=with_db ./sim/core 2>&1 | grep raidghost && exit 1
-one() { go test --tags=with_db -count=1 -run "^$2\$" -v "$1" 2>&1 | grep -E "RAIDGHOST|panic|^#|\.go:|FAIL.*build" | head -60 || true; }
-go test --tags=with_db -count=1 -run '^TestRaidGhost$' -v ./cmd/wowsimcli/cmd 2>&1 | grep -E "RAIDGHOST|panic|^#|\.go:|FAIL" | head -60 || true
+one() { go test --tags=with_db -count=1 -run "^$2\$" -v "$1" 2>&1 | grep -E "RAIDGHOST|panic|^#|\.go:|FAIL.*build" | grep -v " try " | head -60 || true; }
+go test --tags=with_db -count=1 -run '^TestRaidGhost$' -v ./cmd/wowsimcli/cmd 2>&1 | grep -E "RAIDGHOST|panic|^#|\.go:|FAIL" | grep -v " try " | head -60 || true
 one ./sim/druid/feralcat TestFeralCat; one ./sim/rogue TestRogue; one ./sim/warrior/dps TestDpsWarrior; one ./sim/paladin/retribution TestRetribution
 for t in TestArcane TestFFB TestFire TestFrost; do one ./sim/mage $t; done
 for t in TestDemonologyFireBrand TestDemonologyShadowBrand TestDestruction TestAfflictionWrack; do one ./sim/warlock $t; done
