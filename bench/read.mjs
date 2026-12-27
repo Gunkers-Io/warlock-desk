@@ -12,12 +12,13 @@ const r1 = v => Math.round(v * 10) / 10, r2 = v => Math.round(v * 100) / 100, me
 
 const PAGE = (f, from, to, type) => `events(dataType:${type},fightIDs:[${f}],startTime:${from},endTime:${to},limit:10000,includeResources:true){data nextPageTimestamp}`;
 const inReport = (code, body) => `reportData{report(code:"${word(code)}",allowUnlisted:true){${body}}}`;
-export async function fetchKill(wcl, code, fight) {
-  const f = +fight, d = await wcl.ask('kill', inReport(code, `startTime guild{id} masterData(translate:true){actors{id name server type subType petOwner} abilities{gameID name icon}}
+// ranks = false leaves out the parses: then it costs nothing from the small allowance for lists
+export async function fetchKill(wcl, code, fight, ranks = true) {
+  const f = +fight, d = await wcl.ask(ranks ? 'kill' : 'fight', inReport(code, `startTime guild{id} masterData(translate:true){actors{id name server type subType petOwner} abilities{gameID name icon}}
     fights(fightIDs:[${f}],translate:true){id encounterID kill startTime endTime size difficulty friendlyPlayers enemyNPCs{id}}
     pull:events(dataType:CombatantInfo,fightIDs:[${f}],limit:200){data}
     dead:events(dataType:Deaths,fightIDs:[${f}],limit:500){data}
-    rankings(compare:Parses,fightIDs:[${f}])`), 15), rep = d.reportData && d.reportData.report;
+    ${ranks ? `rankings(compare:Parses,fightIDs:[${f}])` : ''}`), 15), rep = d.reportData && d.reportData.report;
   if (!rep) throw new Bad('report is gone or private');
   const fi = (rep.fights || [])[0]; if (!fi || !fi.kill) throw new Bad('not a kill');
   const all = async type => { const out = []; let from = fi.startTime; for (let n = 0; n < 12; n++) { const p = (await wcl.ask(type, inReport(code, PAGE(f, from, fi.endTime, type)), 8)).reportData.report.events; out.push(...(parsed(p.data) || [])); if (p.nextPageTimestamp == null || p.nextPageTimestamp <= from) return out; from = p.nextPageTimestamp; } throw new Bad('fight too long to read'); };
