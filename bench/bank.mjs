@@ -6,14 +6,14 @@ import { join, dirname } from 'node:path';
 import { parsed } from './wcl.mjs';
 import { side, plain } from './side.mjs';
 import { isConsumable } from './read.mjs';
-export const BANDS = { 95: [92, 98], 75: [70, 80], 50: [44, 56] }, KEEP = 5, SHAPE = 1;
+export const BANDS = { 95: [92, 98], 75: [70, 80], 50: [44, 56] }, KEEP = 5, SHAPE = 2;
 const put = (f, x) => { mkdirSync(dirname(f), { recursive: true }); writeFileSync(f + '.tmp', JSON.stringify(x)); renameSync(f + '.tmp', f); };
 const code32 = s => { let h = 2166136261; for (const c of String(s)) h = Math.imul(h ^ c.codePointAt(0), 16777619); return (h >>> 0).toString(36); };
 const one = s => String(s || '').replace(/\s/g, '');
 // rows instead of objects: a third of the size. The site turns them back (unpack in shell.js)
 export const pack = s => ({ dur: s.dur, dps: s.dps, A: s.A, d: s.dmg.flat(), c: s.casts.map(c => [c.t, c.c, c.e, c.a, ...(c.tk ? [c.tk] : [])]), o: s.dots, p: s.pos.filter((q, i) => !i || q[0] - s.pos[i - 1][0] > 1).flat(), x: s.died });
 export function bankOf(out, now = Date.now) {
-  const root = join(out, 'ghosts'), file = join(root, 'index.json'); let I = { v: SHAPE, b: {} }; if (existsSync(file)) try { const o = JSON.parse(readFileSync(file, 'utf8')); if (o.v === SHAPE) I = o; } catch { /* made again */ }
+  const root = join(out, 'ghosts'), file = join(root, 'index.json'); let I = { v: SHAPE, b: {} }; if (existsSync(file)) try { const o = JSON.parse(readFileSync(file, 'utf8')); if (o.v === 1) { for (const b of Object.values(o.b)) for (const k in b) if (k.startsWith('Mage/')) delete b[k]; o.v = SHAPE; } /* Arcane Missiles were counted wrong */ if (o.v === SHAPE) I = o; } catch { /* made again */ }
   const cell = (boss, sp) => (I.b[boss] = I.b[boss] || {})[sp] = I.b[boss][sp] || {}, path = (boss, sp, g) => join(root, String(boss), sp.replace('/', '-') + '-' + g + '.json');
   // I.b[boss][spec][ghost] = [[code, fight, name code, dps, day], ...]
   const keep = (boss, sp, g, id, s, limit) => { const c = cell(boss, sp), had = c[g] || [], f = path(boss, sp, g); if (had.some(x => x[0] === id[0] && x[1] === id[1] && x[2] === id[2])) return; let L = []; if (existsSync(f)) try { L = JSON.parse(readFileSync(f, 'utf8')); } catch { /* made again */ } L = L.filter(x => had.some(h => h[0] === x.id[0] && h[1] === x.id[1] && h[2] === x.id[2]) && x.id[2] !== id[2]); L.push({ id, ...pack(s), pull: s.pull }); if (limit) L = L.filter(limit).sort((a, b) => b.dps - a.dps); L = L.slice(-KEEP); put(f, L); c[g] = L.map(x => [...x.id, x.dps, x === L[L.length - 1] && !limit ? Math.floor(now() / 864e5) : (had.find(h => h[0] === x.id[0] && h[2] === x.id[2]) || [])[4] || Math.floor(now() / 864e5)]); put(file, I); };

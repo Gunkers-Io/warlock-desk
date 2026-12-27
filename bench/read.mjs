@@ -5,7 +5,7 @@ export const VERSION = 1;
 export const plain = s => String(s || '').replace(/\s*\((Rank|Rang|Rango) ?\d+\)$/i, '').trim();
 export const AUTO = /^(Melee|Attack|Auto Shot|Shoot|Shoot Wand|Wand)$/;
 export const CONSUMABLE = /elixir|flask|juju|well fed|winterfall|firewater|shadow power|supreme power|fire power|frost power|greater strength|greater agility|greater arcane|mageblood|zanza|r\.o\.i\.d\.s|ground scorpok|cerebral cortex|gizzard gum|lung juice|potion|dark rune|demonic rune|healthstone|sapper|dynamite|grenade|bomb|scroll|gift of arthas|rumsey|sharpen|weightstone|brilliant .*oil|wizard oil|mana oil|thistle tea|nightfin|dragonbreath chili|bandage|mana ruby|mana citrine/i;
-export const isConsumable = n => CONSUMABLE.test(n);
+export const isConsumable = n => CONSUMABLE.test(n) && !/XP Boost/.test(n);
 const who = (a) => createHash('sha256').update(`${a.name}|${a.server || ''}|${a.subType}`).digest('hex').slice(0, 12);
 export const guildKey = g => g && g.id ? createHash('sha256').update('g' + g.id).digest('hex').slice(0, 10) : null;
 const r1 = v => Math.round(v * 10) / 10, r2 = v => Math.round(v * 100) / 100, med = a => { const s = [...a].sort((x, y) => x - y); return s.length ? s[s.length >> 1] : 0; };
