@@ -1,0 +1,33 @@
+name: Perfect play
+# Plays perfect fights for every damage spec and keeps them on the branch "perfect". Costs no Warcraft Logs points.
+on:
+  schedule: [{ cron: '17 4 * * *' }]
+  push: { branches: [raid-ghost-benchmarks], paths: ['sims/**', '.github/workflows/sims.yml'] }
+  workflow_dispatch:
+permissions: { contents: read }
+concurrency: { group: perfect, cancel-in-progress: true }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions: { contents: write }
+    steps:
+      - uses: actions/checkout@v4
+        with: { path: me }
+      - uses: actions/checkout@v4
+        with: { repository: wowsims/forever, path: ws, persist-credentials: false }
+      - uses: actions/setup-go@v5
+        with: { go-version-file: ws/go.mod, cache-dependency-path: ws/go.sum }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: cp -r ws/.github/actions/setup-protoc .protoc-action
+      - uses: ./.protoc-action
+      - run: cd ws && go install google.golang.org/protobuf/cmd/protoc-gen-go@v1.36.12
+      - run: bash me/sims/run.sh ws fights
+      - run: node me/sims/convert.mjs fights ws/assets/database/db.json perfect "$(git -C ws rev-parse --short HEAD)" ws/sim/core/spelldata/spells_auto_gen.go
+      - name: Save
+        run: |
+          mkdir -p perfect/sample; for d in fights/*/; do n=$(basename "$d"); head -c 400000 "$d/180-1.log" > "perfect/sample/$n.log" || true; done
+          cd perfect; git init -q -b perfect; git add -A; git -c user.name=benchmarks -c user.email=benchmarks@users.noreply.github.com commit -qm "Perfect play $(date -u +%F)"
+          git -c http.extraheader="Authorization: basic $(printf 'x-access-token:%s' "$TOKEN" | base64 -w0)" push -qf "https://github.com/$GITHUB_REPOSITORY" perfect
+        env: { TOKEN: '${{ github.token }}' }
