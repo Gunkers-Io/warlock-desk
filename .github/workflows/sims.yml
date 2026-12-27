@@ -1,7 +1,7 @@
 name: Perfect play
 # Plays perfect fights for every damage spec and keeps them on the branch "perfect". Costs no Warcraft Logs points.
 on:
-  schedule: [{ cron: '17 4 * * *' }]
+  schedule: [{ cron: '17 4 * * *' }, { cron: '37 6 * * *' }]
   push: { branches: [raid-ghost-benchmarks], paths: ['sims/**', '.github/workflows/sims.yml'] }
   workflow_dispatch:
 permissions: { contents: read }

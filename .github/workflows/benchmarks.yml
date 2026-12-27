@@ -1,8 +1,9 @@
 name: Benchmarks
+# GitHub starts scheduled runs late or not at all, so it is asked twice an hour and each run stays for three hours.
 # Every hour until all bosses are full, then only a weekly top-up: reads kills from Warcraft Logs and keeps them on the branch "benchmarks". It never touches the site.
 # A run that stops loses nothing: the next one carries on.
 on:
-  schedule: [{ cron: '41 * * * *' }]
+  schedule: [{ cron: '11,41 * * * *' }]
   push: { branches: [raid-ghost-benchmarks], paths: ['bench/**', '.github/workflows/benchmarks.yml'] }
   workflow_dispatch:
     inputs: { mode: { type: choice, options: [probe, harvest], default: probe } }
@@ -33,5 +34,5 @@ jobs:
           if git ls-remote --exit-code --heads "$url" benchmarks; then git clone --depth 1 --branch benchmarks "$url" ../data; else git init -b benchmarks ../data && git -C ../data remote add origin "$url"; fi
       - name: Collect and save, hour by hour
         if: env.HARVEST == 'true'
-        run: bash bench/night.sh ../data ${{ github.event_name == 'schedule' && 1 || 5 }}
+        run: bash bench/night.sh ../data ${{ github.event_name == 'schedule' && 3 || 5 }}
         env: { WCL_ID: '${{ secrets.WCL_ID }}', WCL_SECRET: '${{ secrets.WCL_SECRET }}', TOKEN: '${{ github.token }}' }
