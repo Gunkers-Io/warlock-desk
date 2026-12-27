@@ -30,14 +30,15 @@ export const SPECS = ['Druid/Balance', 'Druid/Feral', 'Hunter/BeastMastery', 'Hu
 // the same name code as in the site (shell.js), so no names are stored
 export const nameCode = s => { let h = 2166136261; for (const c of String(s)) h = Math.imul(h ^ c.codePointAt(0), 16777619); return (h >>> 0).toString(36); };
 const log5 = q => [q.report.code, q.report.fightID, nameCode(q.name), Math.round(q.amount), Math.round(q.duration / 1000)];
-export async function ghosts({ wcl, out, bosses, now = Date.now, until = Infinity, rnd = Math.random }) {
+export async function ghosts({ wcl, out, bosses, now = Date.now, until = Infinity, most = 60 }) {
+  // at most 60 lists a run: the same allowance pays for reading the kills
   const file = join(out, 'top.json'); let T = {}; if (existsSync(file)) try { T = JSON.parse(readFileSync(file, 'utf8')); } catch { /* made again */ }
-  const get = async (...a) => { try { return parsed(((await wcl.ask('rankings', rankQuery(...a), 3)).worldData.encounter || {}).characterRankings) || {}; } catch (e) { if (e instanceof Bad) return {}; throw e; } };
-  for (const boss of bosses.keys()) for (const sp of SPECS) { const o = (T[boss] = T[boss] || {})[sp] = T[boss][sp] || {}, mark = 'at'; delete o.g; delete o.b; delete o.gn; delete o.ag; if (o[mark] && now() - o[mark] < 3 * 864e5) continue; if (now() > until) throw new Stop('time is up'); const [cls, spec] = sp.split('/');
+  let asked = 0; const get = async (...a) => { try { return parsed(((await wcl.ask('rankings', rankQuery(...a), 3)).worldData.encounter || {}).characterRankings) || {}; } catch (e) { if (e instanceof Bad) return {}; throw e; } };
+  for (const boss of bosses.keys()) for (const sp of SPECS) { const o = (T[boss] = T[boss] || {})[sp] = T[boss][sp] || {}, mark = 'at'; delete o.g; delete o.b; delete o.gn; delete o.ag; if (o[mark] && now() - o[mark] < 3 * 864e5) continue; if (asked >= most) return T; asked++; if (now() > until) throw new Stop('time is up'); const [cls, spec] = sp.split('/');
     o.l = ((await get(boss, cls, spec, 1)).rankings || []).filter(q => q.report && q.report.code && q.report.fightID).slice(0, 5).map(log5);
     o[mark] = now(); put(file, T); }
   return T; }
-export async function harvest({ wcl, out, names, goal = GOAL, until = Infinity, now = Date.now, rnd = Math.random, log = console.log }) {
+export async function harvest({ wcl, out, names, goal = GOAL, until = Infinity, now = Date.now, rnd = Math.random, log = console.log, lists = 60 }) {
   const file = join(out, 'state.json'); let st = { v: 1, zones: null, bad: {}, plan: {}, asked: {}, runs: [] }; if (existsSync(file)) try { st = { ...st, ...JSON.parse(readFileSync(file, 'utf8')) }; } catch { log('state.json was broken, starting it again'); }
   const kills = loadKills(out), seen = new Set([...kills.map(k => k.code + '-' + k.fight), ...Object.keys(st.bad)]); let B = tally(kills), added = 0, tops = 0, T = {}, why = 'done', errors = 0; const save = () => put(file, st), start = now();
   const bank = bankOf(out, now); const take = async j => { const id = j.code + '-' + j.fight; if (seen.has(id) || full(B, j.boss, j.src, goal)) return; if (now() > until) throw new Stop('time is up'); let k;
@@ -49,7 +50,7 @@ export async function harvest({ wcl, out, names, goal = GOAL, until = Infinity, 
   try {
     if (!st.zones) { Object.assign(st, await findBosses(wcl, names)); save(); }
     const bosses = new Map(Object.entries(st.bosses).map(([i, n]) => [+i, n]));
-    T = await ghosts({ wcl, out, bosses, now, until, rnd });
+    T = await ghosts({ wcl, out, bosses, now, until, most: lists });
     // the pink ghosts, best log first on every boss, then the second best. Two of these for each random kill, so the average ghosts grow too
     const pink = bank.wanted(T, bosses, SPECS); const topOne = async () => { for (;;) { const q = pink.shift(); if (!q) return false; const id = q.code + '-' + q.fight; if (st.bad[id] || bank.has(q)) continue; if (now() > until) throw new Stop('time is up'); try { bank.add(await fetchKill(wcl, q.code, q.fight), T); if (bank.has(q)) tops++; else { st.bad[id] = 'top log not in it'; save(); } errors = 0; } catch (e) { if (e instanceof Stop || !(e instanceof Bad || e instanceof TypeError)) throw e; st.bad[id] = String(e.message).slice(0, 80); save(); if (++errors >= 15) throw new Error('15 kills in a row could not be read. Last: ' + e.message); } return true; } };
     // 1. random kills, one page per boss in turn, so all bosses fill up together
@@ -69,8 +70,8 @@ export async function harvest({ wcl, out, names, goal = GOAL, until = Infinity, 
   return { added, tops, bank: bank.count(), why, total: kills.length, table: Object.entries(st.bosses || {}).map(([i, n]) => ({ boss: n, kills: (B[i] || {}).n || 0, random: (B[i] || {}).random || 0, players: kills.filter(k => k.boss === +i).reduce((s, k) => s + k.players.length, 0) })), cost: st.runs[st.runs.length - 1].cost, missing: st.missing };
 }
 
-// The site and this job share one allowance per Warcraft Logs account. By day most of the lists are left for visitors, from one to eight at night we use nearly all of it.
-export const night = (h = new Date().getUTCHours()) => h >= 1 && h < 8;
+// The site and this job share one allowance per Warcraft Logs account. By day most of the lists are left for visitors, from midnight to eight we use nearly all of it.
+export const night = (h = new Date().getUTCHours()) => h < 8;
 const HERE = dirname(fileURLToPath(import.meta.url));
 export const bossNames = () => JSON.parse(readFileSync(join(HERE, '../facts.json'), 'utf8')).raids.flatMap(r => r.bosses.map(b => [...new Set([b.n, ...(b.m || [])])]));
 if (import.meta.url === pathToFileURL(process.argv[1] || '').href) {
