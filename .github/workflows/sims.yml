@@ -24,10 +24,10 @@ jobs:
       - uses: ./.protoc-action
       - run: cd ws && go install google.golang.org/protobuf/cmd/protoc-gen-go@v1.36.12
       - run: bash me/sims/run.sh ws fights
-      - run: node me/sims/convert.mjs fights ws/assets/database/db.json perfect "$(git -C ws rev-parse --short HEAD)"
+      - run: node me/sims/convert.mjs fights ws/assets/database/db.json perfect "$(git -C ws rev-parse --short HEAD)" ws/sim/core/spelldata/spells_auto_gen.go
       - name: Save
         run: |
-          mkdir -p perfect/sample; for d in fights/*/; do n=$(basename "$d"); head -c 60000 "$d/180-1.log" > "perfect/sample/$n.log" || true; done
+          mkdir -p perfect/sample; for d in fights/*/; do n=$(basename "$d"); head -c 400000 "$d/180-1.log" > "perfect/sample/$n.log" || true; done
           cd perfect; git init -q -b perfect; git add -A; git -c user.name=benchmarks -c user.email=benchmarks@users.noreply.github.com commit -qm "Perfect play $(date -u +%F)"
           git -c http.extraheader="Authorization: basic $(printf 'x-access-token:%s' "$TOKEN" | base64 -w0)" push -qf "https://github.com/$GITHUB_REPOSITORY" perfect
         env: { TOKEN: '${{ github.token }}' }

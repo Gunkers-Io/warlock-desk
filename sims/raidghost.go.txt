@@ -75,21 +75,26 @@ func RaidGhostWrite(name string, rsr *proto.RaidSimRequest, dps float64) {
 	fmt.Printf("RAIDGHOST %s tree %d %.0f dps %s\n", class, raidGhostTree(p.TalentsString), dps, name)
 }
 
-// Every mix of the suite's gear, talents and rotations; the best one of each talent tree is written.
+// Every mix of the suite's gear, talents and rotations; the best one of each talent build is written.
 func raidGhostSuite(configs []CharacterSuiteConfig) {
 	type found struct {
 		name string
 		rsr  *proto.RaidSimRequest
 		dps  float64
 	}
-	best := map[int]found{}
-	for _, config := range configs {
+	best := map[string]found{}
+	for n, config := range configs {
 		gears := append([]GearSetCombo{config.GearSet}, config.OtherGearSets...)
 		if config.Class == proto.Class_ClassRogue {
 			for _, g := range []string{"backstab", "hemo"} {
 				gears = append(gears, GetGearSet("../../ui/specs/rogue/dps/gear_sets/"+g, g))
 			}
 			gears = append(gears, GetGearSet("../../ui/specs/rogue/dps/gear_sets/sinister", "sinister_ar"))
+		}
+		if config.Class == proto.Class_ClassWarrior {
+			for _, g := range []string{"bis_fury", "bis_fury_2h", "bis_arms"} {
+				gears = append(gears, GetGearSet("../../../ui/specs/warrior/dps/gear_sets", g))
+			}
 		}
 		for _, gear := range gears {
 			for _, talents := range append([]TalentsCombo{{Label: "default", Talents: config.Talents}}, config.OtherTalentSets...) {
@@ -101,8 +106,9 @@ func raidGhostSuite(configs []CharacterSuiteConfig) {
 					dps, tree := RaidGhostScore(rsr), raidGhostTree(talents.Talents)
 					name := fmt.Sprintf("%s_%s_%s", gear.Label, talents.Label, rotation.Label)
 					fmt.Printf("RAIDGHOST try %s tree %d: %.0f\n", name, tree, dps)
-					if dps > best[tree].dps {
-						best[tree] = found{name, rsr, dps}
+					key := fmt.Sprint(n, tree, talents.Label)
+					if dps > best[key].dps {
+						best[key] = found{name, rsr, dps}
 					}
 				}
 			}
