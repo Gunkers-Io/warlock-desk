@@ -1,0 +1,20 @@
+name: Log review data
+# Reads Crude's two raids with the job's key, so the log review page has a real example and can be tested for several classes.
+on: { push: { branches: [log-review], paths: ['review/**', '.github/workflows/review.yml'] } }
+permissions: { contents: write }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: git clone -q --depth 1 https://github.com/Gunkers-Io/gunkers-io.github.io site && echo '{"type":"module"}' > site/package.json && mkdir out
+      - run: node review/fetch.mjs site out > out/log.txt 2>&1 || echo failed >> out/log.txt
+        env: { WCL_ID: '${{ secrets.WCL_ID }}', WCL_SECRET: '${{ secrets.WCL_SECRET }}' }
+      - run: |
+          cd out && git init -q -b log-review-data && git add . && git -c user.name=Claude -c user.email=noreply@anthropic.com commit -qm "Log review data"
+          git push -qf "https://x-access-token:$TOKEN@github.com/$GITHUB_REPOSITORY" log-review-data
+        env: { TOKEN: '${{ github.token }}' }
