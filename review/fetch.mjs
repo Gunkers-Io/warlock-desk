@@ -7,7 +7,7 @@ const api = makeApi({ getToken: () => tk, fetchFn: (u, o) => fetch(u.replace('/v
 let last = [0, 0]; const cost = async w => { const r = (await ask('query{rateLimitData{pointsSpentThisHour databasePointsSpentThisHour}}')).rateLimitData, n = [r.pointsSpentThisHour, r.databasePointsSpentThisHour]; console.log(`COST ${w}: ${(n[0] - last[0]).toFixed(1)} points, ${(n[1] - last[1]).toFixed(1)} list. Total ${n[0].toFixed(0)}/${n[1].toFixed(0)}`); last = n; };
 const js = x => typeof x === 'string' ? JSON.parse(x) : x;
 await cost('start');
-for (const [code, who] of [['A3npTQtxZzRm4B21', process.argv[4] ? 1 : 0], ['QP1KXLCG6ay7qNhF', 0]]) { try {
+for (const [code, who] of [['brxW91c6ZRpQaVyf', 0]]) { try {
   const rep = await loadReport(api, parseLink('https://forever.warcraftlogs.com/reports/' + code)); await cost('open'); const M = (await R.marks(api, [code]))[code] || {}; await cost('parses');
   const all = R.roster(rep), fs = rep.fights.filter(f => f.encounterID > 0 && f.kill), spec = (p, f) => ((M[f.reportFight] || {}).p || []).find(x => x.name === p.name), me = all.find(p => /^Crude Snail$/i.test(p.name)); console.log(code, fs.length, 'kills', !!me);
   const others = who ? all.filter(p => p !== me && fs.some(f => (spec(p, f) || {}).role === 'dps')) : [];
