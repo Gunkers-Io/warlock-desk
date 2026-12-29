@@ -12,7 +12,7 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - run: git clone -q --depth 1 --branch preview https://github.com/Gunkers-Io/gunkers-io.github.io site && echo '{"type":"module"}' > site/package.json && mkdir out
-      - run: node review/prepfix.mjs site > out/log.txt 2>&1 || echo failed >> out/log.txt
+      - run: node review/shape.mjs site > out/log.txt 2>&1 || echo failed >> out/log.txt
         env: { WCL_ID: '${{ secrets.WCL_ID }}', WCL_SECRET: '${{ secrets.WCL_SECRET }}' }
       - run: |
           cd out && git init -q -b log-review-data && git add . && git -c user.name=Claude -c user.email=noreply@anthropic.com commit -qm "Log review data"
