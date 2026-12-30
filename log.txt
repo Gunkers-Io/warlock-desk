@@ -1,0 +1,32 @@
+start 32.0 points, total 32
+barrow open and parses 17.0 points, total 49
+barrow night 5.0 points, total 54
+history 23.0 points, total 77
+barrow fight 12 159 s 8.0 points, total 85
+barrow fight 18 175 s 8.0 points, total 93
+barrow fight 35 177 s 8.0 points, total 101
+barrow fight 48 117 s 8.0 points, total 109
+barrow fight 60 176 s 8.0 points, total 117
+barrow fight 70 181 s 8.0 points, total 125
+barrow fight 71 218 s 8.0 points, total 133
+barrow fight 80 61 s 8.0 points, total 141
+barrow fight 81 213 s 8.0 points, total 149
+barrow fight 86 112 s 8.0 points, total 157
+barrow fight 87 281 s 8.0 points, total 165
+barrow fight 88 289 s 8.0 points, total 173
+barrow fight 89 250 s 8.0 points, total 181
+hyjal open and parses 23.0 points, total 204
+hyjal night 5.0 points, total 209
+hyjal fight 5 170 s 8.0 points, total 217
+hyjal fight 12 206 s 8.0 points, total 225
+hyjal fight 17 175 s 8.0 points, total 233
+hyjal fight 23 219 s 8.0 points, total 241
+hyjal fight 32 117 s 8.0 points, total 249
+hyjal fight 37 206 s 8.0 points, total 257
+hyjal fight 45 199 s 8.0 points, total 265
+hyjal fight 54 178 s 8.0 points, total 273
+hyjal fight 55 134 s 8.0 points, total 281
+hyjal fight 61 148 s 8.0 points, total 289
+hyjal fight 62 148 s 8.0 points, total 297
+hyjal fight 63 283 s 8.0 points, total 305
+hyjal fight 68 177 s 8.0 points, total 313
