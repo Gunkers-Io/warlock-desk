@@ -2,7 +2,7 @@ name: Good kills
 # Whole raids of good kills for the healer and tank comparison and the ghosts in the replay. Kept on the branch "models", a little more every run.
 on:
   schedule: [{ cron: '37 2-9 * * *' }]
-  push: { branches: [log-review], paths: ['review/models.mjs', '.github/workflows/models.yml'] }
+  push: { branches: [log-review], paths: ['review/models.mjs', 'review/builds.mjs', '.github/workflows/models.yml'] }
   workflow_dispatch:
     inputs: { points: { default: '300' }, zone: { default: '' } }
 permissions: { contents: write }
@@ -19,8 +19,12 @@ jobs:
       - run: |
           git clone -q --depth 1 --branch ${{ github.event_name == 'push' && 'preview' || 'main' }} https://github.com/Gunkers-Io/gunkers-io.github.io site && echo '{"type":"module"}' > site/package.json
           git clone -q --depth 1 --branch models https://github.com/$GITHUB_REPOSITORY shelf 2>/dev/null || mkdir shelf
-          rm -rf shelf/.git
-      - run: node review/models.mjs site shelf "${{ inputs.points || (github.event_name == 'push' && '620') || '250' }}" ${{ inputs.zone }} > shelf/log.txt 2>&1 || echo failed >> shelf/log.txt
+          rm -rf shelf/.git; git clone -q --depth 1 --branch benchmarks https://github.com/$GITHUB_REPOSITORY bm
+      # a push only collects the builds: the big job is for the night
+      - run: node review/builds.mjs bm shelf ${{ github.event_name == 'push' && 420 || 150 }} > shelf/builds.txt 2>&1 || echo failed >> shelf/builds.txt
+        env: { WCL_ID: '${{ secrets.WCL_ID }}', WCL_SECRET: '${{ secrets.WCL_SECRET }}' }
+      - if: github.event_name != 'push'
+        run: node review/models.mjs site shelf "${{ inputs.points || (github.event_name == 'push' && '620') || '250' }}" ${{ inputs.zone }} > shelf/log.txt 2>&1 || echo failed >> shelf/log.txt
         env: { WCL_ID: '${{ secrets.WCL_ID }}', WCL_SECRET: '${{ secrets.WCL_SECRET }}' }
       - run: |
           cd shelf && git init -q -b models && git add . && git -c user.name=Claude -c user.email=noreply@anthropic.com commit -qm "Good kills"
