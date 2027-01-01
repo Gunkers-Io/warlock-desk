@@ -9,6 +9,7 @@ Not part of the page. Runs in GitHub Actions or on a desk.
 | pick.mjs | Chooses kills: mostly drawn at random from all ranked kills, a few aimed at specs we lack |
 | harvest.mjs | The nightly job. Every kill is its own file, so a stop loses nothing |
 | probe.mjs | The tiny first run: do the secrets work, what does each request cost |
+| cheese.mjs | Marks kills and logs that say nothing about play: bugged bosses, more than one Power Infusion, Pendulum of Doom |
 | score.mjs | How much of the difference between players the rules explain, on unseen kills |
 
     node --test bench/test/*.test.mjs

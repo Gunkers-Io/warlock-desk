@@ -6,6 +6,7 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 import { client, parsed, word, Stop, NoLists, Bad } from './wcl.mjs';
 import { fetchKill, readKill, guildKey, VERSION } from './read.mjs';
 import { bankOf } from './bank.mjs';
+import { book, save as saveBook, bad, check, COUNCIL } from './cheese.mjs';
 import { tally, same, full, thin, slices, pages, draw, SLICE, GOAL } from './pick.mjs';
 
 const put = (file, x) => { mkdirSync(dirname(file), { recursive: true }); writeFileSync(file + '.tmp', JSON.stringify(x)); renameSync(file + '.tmp', file); };
@@ -33,10 +34,13 @@ const log5 = q => [q.report.code, q.report.fightID, nameCode(q.name), Math.round
 export async function ghosts({ wcl, out, bosses, now = Date.now, until = Infinity, most = 60 }) {
   // at most 60 lists a run: the same allowance pays for reading the kills
   const file = join(out, 'top.json'); let T = {}; if (existsSync(file)) try { T = JSON.parse(readFileSync(file, 'utf8')); } catch { /* made again */ }
-  let asked = 0; const get = async (...a) => { try { return parsed(((await wcl.ask('rankings', rankQuery(...a), 3)).worldData.encounter || {}).characterRankings) || {}; } catch (e) { if (e instanceof Bad) return {}; throw e; } };
+  const B = book(out); let asked = 0; const get = async (...a) => { try { return parsed(((await wcl.ask('rankings', rankQuery(...a), 3)).worldData.encounter || {}).characterRankings) || {}; } catch (e) { if (e instanceof Bad) return {}; throw e; } };
   try {
   for (const boss of bosses.keys()) for (const sp of SPECS) { const o = (T[boss] = T[boss] || {})[sp] = T[boss][sp] || {}, mark = 'at'; delete o.g; delete o.b; delete o.gn; delete o.ag; if (o[mark] && now() - o[mark] < 3 * 864e5) continue; if (asked >= most) return T; asked++; if (now() > until) throw new Stop('time is up'); const [cls, spec] = sp.split('/');
-    o.l = ((await get(boss, cls, spec, 1)).rankings || []).filter(q => q.report && q.report.code && q.report.fightID).slice(0, 5).map(log5);
+    let L = ((await get(boss, cls, spec, 1)).rankings || []).filter(q => q.report && q.report.code && q.report.fightID), ok = () => L.filter(q => !bad(B, q.report.code, q.report.fightID, nameCode(q.name)));
+    // most of the best Council logs are bugged kills: look before choosing, until five good ones are left
+    if (+boss === COUNCIL) for (let i = 0; i < Math.min(40, L.length); i += 8) { const known = L.slice(0, i).filter(q => ok().includes(q)).length; if (known >= 5) break; const need = new Map(); for (const q of L.slice(i, i + 8)) if (!(`${q.report.code}-${q.report.fightID}` in B.f)) { const r = need.get(q.report.code) || { code: q.report.code, fights: [] }; if (!r.fights.some(f => f.fight === q.report.fightID)) r.fights.push({ fight: q.report.fightID, boss }); need.set(q.report.code, r); } if (need.size) { await check(wcl, B, [...need.values()]); saveBook(out, B); } }
+    o.l = ok().slice(0, 5).map(log5);
     o[mark] = now(); put(file, T); } } catch (e) { if (!(e instanceof NoLists)) throw e; } // the lists can wait, reading goes on
   return T; }
 export async function harvest({ wcl, out, names, goal = GOAL, until = Infinity, now = Date.now, rnd = Math.random, log = console.log, lists = 60 }) {

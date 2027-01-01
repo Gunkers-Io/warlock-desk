@@ -7,7 +7,9 @@ save() { ( cd "$data" && find . -name '*.tmp' -delete; git add -A; git diff --ca
   for i in 1 2 3; do git -c http.extraheader="Authorization: basic $(printf 'x-access-token:%s' "${TOKEN:-}" | base64 -w0)" push -q origin HEAD:benchmarks && exit 0; sleep $((i * 10)); done; exit 1 ); }
 trap 'save; exit 143' TERM INT
 for ((h = 1; h <= hours; h++)); do
-  node bench/harvest.mjs --out "$data" --minutes 50 || bad=$((bad + 1)); save || echo 'Saving failed, trying again after the next hour'
+  node bench/harvest.mjs --out "$data" --minutes 50 || bad=$((bad + 1))
+  node bench/cheese.mjs --out "$data" --minutes 25 || echo 'The check for bugged kills failed, trying again after the next hour'
+  save || echo 'Saving failed, trying again after the next hour'
   [ $bad -ge 3 ] && exit 1
   read -r why pause < "$data/../next" 2>/dev/null || { why=stop; pause=600; }
   [ "$why" = done ] && exit 0
