@@ -8,6 +8,7 @@ save() { ( cd "$data" && find . -name '*.tmp' -delete; git add -A; git diff --ca
 trap 'save; exit 143' TERM INT
 for ((h = 1; h <= hours; h++)); do
   node bench/harvest.mjs --out "$data" --minutes 50 || bad=$((bad + 1))
+  node bench/names.mjs --out "$data" || echo 'Item names failed, trying again after the next hour'
   node bench/cheese.mjs --out "$data" --minutes 25 || echo 'The check for bugged kills failed, trying again after the next hour'
   save || echo 'Saving failed, trying again after the next hour'
   [ $bad -ge 3 ] && exit 1
