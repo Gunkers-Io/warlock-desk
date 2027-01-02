@@ -1,0 +1,1503 @@
+[0.00] [Target 1] Aura gained: {SpellID: 20355, Tag: -1}
+[0.00] [Target 1] Dynamic stat change: {"FireResistance": -75.000,}
+[0.00] [Target 1] Dynamic stat change: {"NatureResistance": -75.000,}
+[0.00] [Target 1] Dynamic stat change: {"FrostResistance": -75.000,}
+[0.00] [Target 1] Dynamic stat change: {"ShadowResistance": -75.000,}
+[0.00] [Target 1] Dynamic stat change: {"ArcaneResistance": -75.000,}
+[0.00] [Target 1] Aura gained: {SpellID: 1311680, Tag: -1}
+[0.00] [ (#1)] Aura gained: {SpellID: 1291061}
+[0.00] [ (#1)] Dynamic stat change: {"MP5": 25.000,}
+[0.00] [ (#1)] Aura gained: {SpellID: 10494, Tag: -1}
+[0.00] [ (#1)] Dynamic stat change: {"Intellect": 34.000,"Mana": 510.000,"SpellCritPercent": 0.568,}
+[0.00] [ (#1)] Aura gained: {SpellID: 10157, Tag: -1}
+[0.00] [ (#1)] Dynamic stat change: {"Spirit": 40.000,}
+[0.00] [ (#1)] Aura gained: {SpellID: 27681, Tag: -1}
+[0.00] [ (#1)] Dynamic stat change: {"Armor": 385.000,"ArmorNoMods": 385.000,}
+[0.00] [ (#1)] Dynamic stat change: {"Strength": 16.000,"AttackPower": 32.000,}
+[0.00] [ (#1)] Dynamic stat change: {"Agility": 16.000,"Armor": 32.000,"PhysicalCritPercent": 0.800,"DodgePercent": 0.800,}
+[0.00] [ (#1)] Dynamic stat change: {"Stamina": 16.000,"Health": 240.000,}
+[0.00] [ (#1)] Dynamic stat change: {"Intellect": 18.000,"Mana": 270.000,"SpellCritPercent": 0.301,}
+[0.00] [ (#1)] Dynamic stat change: {"Spirit": 16.000,}
+[0.00] [ (#1)] Dynamic stat change: {"FireResistance": 27.000,}
+[0.00] [ (#1)] Dynamic stat change: {"NatureResistance": 27.000,}
+[0.00] [ (#1)] Dynamic stat change: {"FrostResistance": 27.000,}
+[0.00] [ (#1)] Dynamic stat change: {"ShadowResistance": 27.000,}
+[0.00] [ (#1)] Dynamic stat change: {"ArcaneResistance": 27.000,}
+[0.00] [ (#1)] Aura gained: {SpellID: 9885, Tag: -1}
+[0.00] [ (#1)] Dynamic stat change: {"Stamina": 70.000,"Health": 1050.000,}
+[0.00] [ (#1)] Aura gained: {SpellID: 10938, Tag: -1}
+[0.00] [ (#1)] Dynamic stat change: {"PhysicalCritPercent": 3.000,"SpellCritPercent": 3.000,}
+[0.00] [ (#1)] Aura gained: {SpellID: 24907, Tag: -1}
+[0.00] [ (#1)] Dynamic dep enabled (Strength *= 1.10): {"Strength": 7.000,"AttackPower": 14.000,}
+[0.00] [ (#1)] Dynamic dep enabled (Agility *= 1.10): {"Agility": 7.000,"Armor": 14.000,"PhysicalCritPercent": 0.350,"DodgePercent": 0.350,}
+[0.00] [ (#1)] Dynamic dep enabled (Stamina *= 1.10): {"Stamina": 31.000,"Health": 465.000,}
+[0.00] [ (#1)] Dynamic dep enabled (Intellect *= 1.10): {"Intellect": 31.000,"Mana": 465.000,"SpellCritPercent": 0.518,}
+[0.00] [ (#1)] Dynamic dep enabled (Spirit *= 1.10): {"Spirit": 18.000,}
+[0.00] [ (#1)] Aura gained: {SpellID: 25898, Tag: -1}
+[0.00] [ (#1)] Dynamic stat change: {"MP5": 36.000,}
+[0.00] [ (#1)] Aura gained: {SpellID: 25894, Tag: -1}
+[0.00] [ (#1)] Aura gained: {ItemID: 13512}
+[0.00] [ (#1)] Dynamic stat change: {"SpellDamage": 150.000,}
+[0.00] [ (#1)] Dynamic stat change: {"SpellDamage": 35.000,}
+[0.00] [ (#1)] Aura gained: {ItemID: 13454}
+[0.00] [ (#1)] Dynamic stat change: {"NatureDamage": 40.000,}
+[0.00] [ (#1)] Aura gained: {ItemID: 250343}
+[0.00] [ (#1)] Dynamic stat change: {"PhysicalCritPercent": 2.000,}
+[0.00] [ (#1)] Dynamic stat change: {"SpellCritPercent": 2.000,}
+[0.00] [ (#1)] Aura gained: {ItemID: 250337}
+[0.00] [ (#1)] Dynamic stat change: {"MP5": 20.000,}
+[0.00] [ (#1)] Aura gained: {ItemID: 250341}
+[0.00] [ (#1)] Aura gained: {ItemID: 13933}
+[0.00] [ (#1)] Dynamic stat change: {"SpellDamage": 28.000,}
+[0.00] [ (#1)] Aura gained: {ItemID: 8423}
+[0.00] [ (#1)] Dynamic stat change: {"Intellect": 30.000,"Mana": 450.000,"SpellCritPercent": 0.501,}
+[0.00] [ (#1)] Aura gained: {SpellID: 24858}
+[0.00] [ (#1)] Dynamic stat change: {"Armor": 3783.600,}
+[0.00] [ (#1)] Dynamic stat change: {"Armor": 288.000,"BonusArmor": 288.000,}
+[-2.41] [ (#1)] Casting {SpellID: 9912} (Cost = 45.000, Cast Time = 1.427s, GCD = 1.427s, Effective Time = 1.427s) APL: prepull 3 > group 1.2
+[-0.98] [ (#1)] Completed cast {SpellID: 9912}
+[-0.98] [ (#1)] Gained 44.380 mana from {OtherID: 2, Tag: 1}, 17.080 of it from regen buffs (6514.000 --> 6514.000) of 6514 total, regenerating from -2.406028s to -1.006028s in 14 ticks from -2.306028s.
+[-0.98] [ (#1)] Spent 45.000 mana from {SpellID: 9912} (6514.000 --> 6469.000) of 6514 total.
+[-0.98] [ (#1)] [Target 1] {SpellID: 9912} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:546.7, AfterAttackerMods:661.5, AfterResistances:661.5, AfterTargetMods:727.7, AfterOutcome:727.7, AfterPostOutcome:727.7
+[-0.98] [ (#1)] Aura gained: {SpellID: 408255}
+[-0.98] [ (#1)] {SpellID: 408255} stacks: 0 --> 2
+[-0.95] [ (#1)] Casting {SpellID: 9912} (Cost = 45.000, Cast Time = 1.427s, GCD = 1.427s, Effective Time = 1.427s) APL: prepull 4 > group 1.2
+[0.02] [ (#1)] [Target 1] {SpellID: 9912} Hit for 727.657 damage (SpellSchool: 8). (Threat: 727.657)
+[0.48] [ (#1)] Gained 44.380 mana from {OtherID: 2, Tag: 1}, 17.080 of it from regen buffs (6469.000 --> 6513.380) of 6514 total, regenerating from -1.006028s to 0.393972s in 14 ticks from -0.906028s.
+[0.48] [ (#1)] Queueing up {SpellID: 9835} to cast at 477.000001ms.
+[0.48] [ (#1)] Completed cast {SpellID: 9912}
+[0.48] [ (#1)] Spent 45.000 mana from {SpellID: 9912} (6513.380 --> 6468.380) of 6514 total.
+[0.48] [ (#1)] [Target 1] {SpellID: 9912} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:517.1, AfterAttackerMods:625.7, AfterResistances:625.7, AfterTargetMods:688.3, AfterOutcome:688.3, AfterPostOutcome:688.3
+[0.48] [ (#1)] Aura refreshed: {SpellID: 408255}
+[0.48] [ (#1)] {SpellID: 408255} stacks: 2 --> 4
+[0.48] [ (#1)] Casting {ItemID: 250937} (Cost = 0.000, Cast Time = 0s, GCD = 0s, Effective Time = 0s) APL: priority 2
+[0.48] [ (#1)] Completed cast {ItemID: 250937}
+[0.48] [ (#1)] Aura gained: {SpellID: 1251932}
+[0.48] [ (#1)] Dynamic stat change: {"SpellDamage": 47.000,}
+[0.48] [ (#1)] Casting {ItemID: 272438} (Cost = 0.000, Cast Time = 0s, GCD = 0s, Effective Time = 0s) APL: priority 5
+[0.48] [ (#1)] Completed cast {ItemID: 272438}
+[0.48] [ (#1)] Aura gained: {SpellID: 1291101}
+[0.48] [ (#1)] Dynamic stat change: {"PhysicalCritPercent": 5.000,"SpellCritPercent": 5.000,}
+[0.48] [ (#1)] {SpellID: 1291101} stacks: 0 --> 1
+[0.48] [ (#1)] Major cooldown used: {ItemID: 272438}
+[0.48] [ (#1)] Casting {SpellID: 9835} (Cost = 281.250, Cast Time = 0s, GCD = 1.427s, Effective Time = 1.427s) APL: priority 9
+[0.48] [ (#1)] Completed cast {SpellID: 9835}
+[0.48] [ (#1)] Spent 281.250 mana from {SpellID: 9835} (6468.380 --> 6187.130) of 6514 total.
+[0.48] [ (#1)] [Target 1] {SpellID: 9835} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 794.0, BaseDamage:252.5, AfterAttackerMods:336.0, AfterResistances:336.0, AfterTargetMods:369.7, AfterOutcome:739.3, AfterPostOutcome:739.3
+[0.48] [Target 1] Aura gained: {SpellID: 9835}
+[0.48] [ (#1)] [Target 1] {SpellID: 9835} Crit for 739.304 damage (SpellSchool: 64). (Threat: 739.304)
+[0.48] [ (#1)] Casting {ItemID: 260814} (Cost = 0.000, Cast Time = 952ms, GCD = 0s, Effective Time = 952ms) APL: priority 5
+[0.48] [ (#1)] Major cooldown used: {ItemID: 260814}
+[0.49] [ (#1)] Aura gained: {SpellID: 16886}
+[0.49] [ (#1)] {SpellID: 1291101} stacks: 1 --> 0
+[0.49] [ (#1)] Aura faded: {SpellID: 1291101}
+[0.49] [ (#1)] Dynamic stat change: {"PhysicalCritPercent": -5.000,"SpellCritPercent": -5.000,}
+[1.43] [ (#1)] Completed cast {ItemID: 260814}
+[1.43] [ (#1)] [Target 1] {ItemID: 260814} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 774.0, BaseDamage:419.0, AfterAttackerMods:460.9, AfterResistances:460.9, AfterTargetMods:507.0, AfterOutcome:507.0, AfterPostOutcome:507.0
+[1.48] [ (#1)] [Target 1] {SpellID: 9912} Hit for 688.294 damage (SpellSchool: 8). (Threat: 688.294)
+[1.49] [ (#1)] Aura gained: {SpellID: 16870}
+[1.49] [ (#1)] Gained 31.700 mana from {OtherID: 2, Tag: 1}, 12.200 of it from regen buffs (6187.130 --> 6218.830) of 6514 total, regenerating from 0.393972s to 1.393972s in 10 ticks from 0.493972s.
+[1.49] [ (#1)] Gained 59.000 mana from {SpellID: 20355} (6218.830 --> 6277.830) of 6514 total.
+[1.90] [ (#1)] Gained 15.850 mana from {OtherID: 2, Tag: 1}, 6.100 of it from regen buffs (6277.830 --> 6293.680) of 6514 total, regenerating from 1.393972s to 1.893972s in 5 ticks from 1.493972s.
+[1.90] [ (#1)] Casting {SpellID: 24977} (Cost = 0.000, Cast Time = 0s, GCD = 1.168s, Effective Time = 1.168s) APL: priority 10
+[1.90] [ (#1)] Completed cast {SpellID: 24977}
+[1.90] [Target 1] Aura gained: {SpellID: 24977}
+[1.90] [Target 1] Dynamic stat change: {"PhysicalHitPercent": -2.000,}
+[1.90] [Target 1] Aura gained: {SpellID: 24977}
+[1.90] [ (#1)] [Target 1] {SpellID: 24977} Hit for 0.000 damage (SpellSchool: 8). (Threat: 0.000)
+[1.90] [ (#1)] Aura faded: {SpellID: 16870}
+[2.86] [ (#1)] [Target 1] {ItemID: 260814} Hit for 506.990 damage (SpellSchool: 4). (Threat: 506.990)
+[3.07] [ (#1)] Gained 34.870 mana from {OtherID: 2, Tag: 1}, 13.420 of it from regen buffs (6293.680 --> 6328.550) of 6514 total, regenerating from 1.893972s to 2.993972s in 11 ticks from 1.993972s.
+[3.07] [ (#1)] Casting {SpellID: 9876} (Cost = 236.250, Cast Time = 2.163s, GCD = 1.168s, Effective Time = 2.163s) APL: priority 11
+[3.48] [ (#1)] [Target 1] {SpellID: 9835} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 794.0, BaseDamage:163.2, AfterAttackerMods:239.0, AfterResistances:239.0, AfterTargetMods:262.9, AfterOutcome:525.7, AfterPostOutcome:525.7
+[3.48] [ (#1)] [Target 1] {SpellID: 9835} tick Crit for 525.735 damage (SpellSchool: 64). (Threat: 525.735)
+[3.49] [ (#1)] Aura faded: {SpellID: 16886}
+[3.90] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 814.0, BaseDamage:159.6, AfterAttackerMods:212.4, AfterResistances:212.4, AfterTargetMods:233.7, AfterOutcome:233.7, AfterPostOutcome:233.7
+[3.90] [ (#1)] [Target 1] {SpellID: 24977} tick Hit for 233.688 damage (SpellSchool: 8). (Threat: 233.688)
+[5.24] [ (#1)] Gained 69.740 mana from {OtherID: 2, Tag: 1}, 26.840 of it from regen buffs (6328.550 --> 6398.290) of 6514 total, regenerating from 2.993972s to 5.193972s in 22 ticks from 3.093972s.
+[5.24] [ (#1)] Queueing up {SpellID: 9876} to cast at 5.235000001s.
+[5.24] [ (#1)] Completed cast {SpellID: 9876}
+[5.24] [ (#1)] Spent 236.250 mana from {SpellID: 9876} (6398.290 --> 6162.040) of 6514 total.
+[5.24] [ (#1)] [Target 1] {SpellID: 9876} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 794.0, BaseDamage:1314.5, AfterAttackerMods:1590.5, AfterResistances:1908.6, AfterTargetMods:2099.5, AfterOutcome:2099.5, AfterPostOutcome:2099.5
+[5.24] [ (#1)] [Target 1] {SpellID: 9876} Hit (20% Pierced) for 2099.479 damage (SpellSchool: 64). (Threat: 2099.479)
+[5.24] [ (#1)] {SpellID: 408255} stacks: 4 --> 3
+[5.24] [ (#1)] Casting {SpellID: 9876} (Cost = 236.250, Cast Time = 2.379s, GCD = 1.427s, Effective Time = 2.379s) APL: priority 11
+[5.25] [ (#1)] Gained 59.000 mana from {SpellID: 20355} (6162.040 --> 6221.040) of 6514 total.
+[5.90] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 814.0, BaseDamage:159.6, AfterAttackerMods:212.4, AfterResistances:254.9, AfterTargetMods:280.4, AfterOutcome:280.4, AfterPostOutcome:280.4
+[5.90] [ (#1)] [Target 1] {SpellID: 24977} tick Hit (20% Pierced) for 280.426 damage (SpellSchool: 8). (Threat: 280.426)
+[6.48] [ (#1)] [Target 1] {SpellID: 9835} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 794.0, BaseDamage:163.2, AfterAttackerMods:239.0, AfterResistances:239.0, AfterTargetMods:262.9, AfterOutcome:262.9, AfterPostOutcome:262.9
+[6.48] [ (#1)] [Target 1] {SpellID: 9835} tick Hit for 262.867 damage (SpellSchool: 64). (Threat: 262.867)
+[7.61] [ (#1)] Gained 76.080 mana from {OtherID: 2, Tag: 1}, 29.280 of it from regen buffs (6221.040 --> 6297.120) of 6514 total, regenerating from 5.193972s to 7.593972s in 24 ticks from 5.293972s.
+[7.61] [ (#1)] Queueing up {SpellID: 9876} to cast at 7.614000001s.
+[7.61] [ (#1)] Completed cast {SpellID: 9876}
+[7.61] [ (#1)] Spent 236.250 mana from {SpellID: 9876} (6297.120 --> 6060.870) of 6514 total.
+[7.61] [ (#1)] [Target 1] {SpellID: 9876} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 794.0, BaseDamage:1226.2, AfterAttackerMods:1483.7, AfterResistances:1483.7, AfterTargetMods:1632.1, AfterOutcome:0.0, AfterPostOutcome:0.0
+[7.61] [ (#1)] [Target 1] {SpellID: 9876} Miss (SpellSchool: 64). (Threat: 0.000)
+[7.61] [ (#1)] {SpellID: 408255} stacks: 3 --> 2
+[7.61] [ (#1)] Casting {SpellID: 9876} (Cost = 236.250, Cast Time = 2.379s, GCD = 1.427s, Effective Time = 2.379s) APL: priority 11
+[7.90] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 814.0, BaseDamage:159.6, AfterAttackerMods:212.4, AfterResistances:254.9, AfterTargetMods:280.4, AfterOutcome:280.4, AfterPostOutcome:280.4
+[7.90] [ (#1)] [Target 1] {SpellID: 24977} tick Hit (20% Pierced) for 280.426 damage (SpellSchool: 8). (Threat: 280.426)
+[9.48] [ (#1)] [Target 1] {SpellID: 9835} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 794.0, BaseDamage:163.2, AfterAttackerMods:239.0, AfterResistances:239.0, AfterTargetMods:262.9, AfterOutcome:262.9, AfterPostOutcome:262.9
+[9.48] [ (#1)] [Target 1] {SpellID: 9835} tick Hit for 262.867 damage (SpellSchool: 64). (Threat: 262.867)
+[9.90] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 814.0, BaseDamage:159.6, AfterAttackerMods:212.4, AfterResistances:233.7, AfterTargetMods:257.1, AfterOutcome:257.1, AfterPostOutcome:257.1
+[9.90] [ (#1)] [Target 1] {SpellID: 24977} tick Hit (10% Pierced) for 257.057 damage (SpellSchool: 8). (Threat: 257.057)
+[9.99] [ (#1)] Gained 72.910 mana from {OtherID: 2, Tag: 1}, 28.060 of it from regen buffs (6060.870 --> 6133.780) of 6514 total, regenerating from 7.593972s to 9.893972s in 23 ticks from 7.693972s.
+[9.99] [ (#1)] Queueing up {SpellID: 9876} to cast at 9.993000001s.
+[9.99] [ (#1)] Completed cast {SpellID: 9876}
+[9.99] [ (#1)] Spent 236.250 mana from {SpellID: 9876} (6133.780 --> 5897.530) of 6514 total.
+[9.99] [ (#1)] [Target 1] {SpellID: 9876} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 794.0, BaseDamage:1332.0, AfterAttackerMods:1611.7, AfterResistances:1611.7, AfterTargetMods:1772.9, AfterOutcome:1772.9, AfterPostOutcome:1772.9
+[9.99] [ (#1)] [Target 1] {SpellID: 9876} Hit for 1772.879 damage (SpellSchool: 64). (Threat: 1772.879)
+[9.99] [ (#1)] {SpellID: 408255} stacks: 2 --> 1
+[9.99] [ (#1)] Casting {SpellID: 9876} (Cost = 236.250, Cast Time = 2.379s, GCD = 1.427s, Effective Time = 2.379s) APL: priority 11
+[11.90] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 814.0, BaseDamage:159.6, AfterAttackerMods:212.4, AfterResistances:212.4, AfterTargetMods:233.7, AfterOutcome:233.7, AfterPostOutcome:233.7
+[11.90] [ (#1)] [Target 1] {SpellID: 24977} tick Hit for 233.688 damage (SpellSchool: 8). (Threat: 233.688)
+[12.37] [ (#1)] Gained 76.080 mana from {OtherID: 2, Tag: 1}, 29.280 of it from regen buffs (5897.530 --> 5973.610) of 6514 total, regenerating from 9.893972s to 12.293972s in 24 ticks from 9.993972s.
+[12.37] [ (#1)] Queueing up {SpellID: 9912} to cast at 12.372000001s.
+[12.37] [ (#1)] Completed cast {SpellID: 9876}
+[12.37] [ (#1)] Spent 236.250 mana from {SpellID: 9876} (5973.610 --> 5737.360) of 6514 total.
+[12.37] [ (#1)] [Target 1] {SpellID: 9876} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 794.0, BaseDamage:1291.4, AfterAttackerMods:1562.7, AfterResistances:1718.9, AfterTargetMods:1890.8, AfterOutcome:1890.8, AfterPostOutcome:1890.8
+[12.37] [ (#1)] [Target 1] {SpellID: 9876} Hit (10% Pierced) for 1890.808 damage (SpellSchool: 64). (Threat: 1890.808)
+[12.37] [ (#1)] {SpellID: 408255} stacks: 1 --> 0
+[12.37] [ (#1)] Aura faded: {SpellID: 408255}
+[12.37] [ (#1)] Casting {SpellID: 9912} (Cost = 45.000, Cast Time = 1.427s, GCD = 1.427s, Effective Time = 1.427s) APL: priority 12
+[12.38] [ (#1)] Gained 59.000 mana from {SpellID: 20355} (5737.360 --> 5796.360) of 6514 total.
+[12.48] [ (#1)] [Target 1] {SpellID: 9835} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 794.0, BaseDamage:163.2, AfterAttackerMods:239.0, AfterResistances:239.0, AfterTargetMods:262.9, AfterOutcome:525.7, AfterPostOutcome:525.7
+[12.48] [ (#1)] [Target 1] {SpellID: 9835} tick Crit for 525.735 damage (SpellSchool: 64). (Threat: 525.735)
+[13.80] [ (#1)] Gained 47.550 mana from {OtherID: 2, Tag: 1}, 18.300 of it from regen buffs (5796.360 --> 5843.910) of 6514 total, regenerating from 12.293972s to 13.793972s in 15 ticks from 12.393972s.
+[13.80] [ (#1)] Queueing up {SpellID: 9912} to cast at 13.799000001s.
+[13.80] [ (#1)] Completed cast {SpellID: 9912}
+[13.80] [ (#1)] Spent 45.000 mana from {SpellID: 9912} (5843.910 --> 5798.910) of 6514 total.
+[13.80] [ (#1)] [Target 1] {SpellID: 9912} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 814.0, BaseDamage:583.1, AfterAttackerMods:705.5, AfterResistances:705.5, AfterTargetMods:776.1, AfterOutcome:1552.2, AfterPostOutcome:1552.2
+[13.80] [ (#1)] Aura gained: {SpellID: 408255}
+[13.80] [ (#1)] {SpellID: 408255} stacks: 0 --> 2
+[13.80] [ (#1)] Casting {SpellID: 9912} (Cost = 45.000, Cast Time = 1.427s, GCD = 1.427s, Effective Time = 1.427s) APL: priority 12
+[13.90] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 814.0, BaseDamage:159.6, AfterAttackerMods:212.4, AfterResistances:212.4, AfterTargetMods:233.7, AfterOutcome:233.7, AfterPostOutcome:233.7
+[13.90] [ (#1)] [Target 1] {SpellID: 24977} tick Hit for 233.688 damage (SpellSchool: 8). (Threat: 233.688)
+[14.80] [ (#1)] [Target 1] {SpellID: 9912} Crit for 1552.152 damage (SpellSchool: 8). (Threat: 1552.152)
+[14.81] [ (#1)] Aura gained: {SpellID: 16886}
+[15.23] [ (#1)] Gained 44.380 mana from {OtherID: 2, Tag: 1}, 17.080 of it from regen buffs (5798.910 --> 5843.290) of 6514 total, regenerating from 13.793972s to 15.193972s in 14 ticks from 13.893972s.
+[15.23] [ (#1)] Queueing up {SpellID: 9876} to cast at 15.226000001s.
+[15.23] [ (#1)] Completed cast {SpellID: 9912}
+[15.23] [ (#1)] Spent 45.000 mana from {SpellID: 9912} (5843.290 --> 5798.290) of 6514 total.
+[15.23] [ (#1)] [Target 1] {SpellID: 9912} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 814.0, BaseDamage:568.1, AfterAttackerMods:687.5, AfterResistances:687.5, AfterTargetMods:756.2, AfterOutcome:756.2, AfterPostOutcome:756.2
+[15.23] [ (#1)] Aura refreshed: {SpellID: 408255}
+[15.23] [ (#1)] {SpellID: 408255} stacks: 2 --> 4
+[15.23] [ (#1)] Casting {SpellID: 9876} (Cost = 236.250, Cast Time = 2.163s, GCD = 1.168s, Effective Time = 2.163s) APL: priority 11
+[15.48] [Target 1] Aura faded: {SpellID: 9835}
+[15.48] [ (#1)] [Target 1] {SpellID: 9835} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 794.0, BaseDamage:163.2, AfterAttackerMods:239.0, AfterResistances:239.0, AfterTargetMods:262.9, AfterOutcome:525.7, AfterPostOutcome:525.7
+[15.48] [ (#1)] [Target 1] {SpellID: 9835} tick Crit for 525.735 damage (SpellSchool: 64). (Threat: 525.735)
+[15.90] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 814.0, BaseDamage:159.6, AfterAttackerMods:212.4, AfterResistances:212.4, AfterTargetMods:233.7, AfterOutcome:233.7, AfterPostOutcome:233.7
+[15.90] [ (#1)] [Target 1] {SpellID: 24977} tick Hit for 233.688 damage (SpellSchool: 8). (Threat: 233.688)
+[16.23] [ (#1)] [Target 1] {SpellID: 9912} Hit for 756.202 damage (SpellSchool: 8). (Threat: 756.202)
+[16.24] [ (#1)] Gained 31.700 mana from {OtherID: 2, Tag: 1}, 12.200 of it from regen buffs (5798.290 --> 5829.990) of 6514 total, regenerating from 15.193972s to 16.193972s in 10 ticks from 15.293972s.
+[16.24] [ (#1)] Gained 59.000 mana from {SpellID: 20355} (5829.990 --> 5888.990) of 6514 total.
+[17.39] [ (#1)] Gained 34.870 mana from {OtherID: 2, Tag: 1}, 13.420 of it from regen buffs (5888.990 --> 5923.860) of 6514 total, regenerating from 16.193972s to 17.293972s in 11 ticks from 16.293972s.
+[17.39] [ (#1)] Queueing up {SpellID: 9835} to cast at 17.389000001s.
+[17.39] [ (#1)] Completed cast {SpellID: 9876}
+[17.39] [ (#1)] Spent 236.250 mana from {SpellID: 9876} (5923.860 --> 5687.610) of 6514 total.
+[17.39] [ (#1)] [Target 1] {SpellID: 9876} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 794.0, BaseDamage:1241.4, AfterAttackerMods:1502.1, AfterResistances:1502.1, AfterTargetMods:1652.3, AfterOutcome:1652.3, AfterPostOutcome:1652.3
+[17.39] [ (#1)] [Target 1] {SpellID: 9876} Hit for 1652.283 damage (SpellSchool: 64). (Threat: 1652.283)
+[17.39] [ (#1)] {SpellID: 408255} stacks: 4 --> 3
+[17.39] [ (#1)] Casting {SpellID: 9835} (Cost = 281.250, Cast Time = 0s, GCD = 1.168s, Effective Time = 1.168s) APL: priority 9
+[17.39] [ (#1)] Completed cast {SpellID: 9835}
+[17.39] [ (#1)] Spent 281.250 mana from {SpellID: 9835} (5687.610 --> 5406.360) of 6514 total.
+[17.39] [ (#1)] [Target 1] {SpellID: 9835} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 794.0, BaseDamage:247.3, AfterAttackerMods:329.1, AfterResistances:329.1, AfterTargetMods:362.0, AfterOutcome:362.0, AfterPostOutcome:362.0
+[17.39] [Target 1] Aura gained: {SpellID: 9835}
+[17.39] [ (#1)] [Target 1] {SpellID: 9835} Hit for 362.003 damage (SpellSchool: 64). (Threat: 362.003)
+[17.40] [ (#1)] Aura gained: {SpellID: 16870}
+[17.40] [ (#1)] Gained 3.170 mana from {OtherID: 2, Tag: 1}, 1.220 of it from regen buffs (5406.360 --> 5409.530) of 6514 total, regenerating from 17.293972s to 17.393972s in 1 ticks from 17.393972s.
+[17.40] [ (#1)] Gained 59.000 mana from {SpellID: 20355} (5409.530 --> 5468.530) of 6514 total.
+[17.81] [ (#1)] Aura faded: {SpellID: 16886}
+[17.90] [Target 1] Aura faded: {SpellID: 24977}
+[17.90] [Target 1] Dynamic stat change: {"PhysicalHitPercent": 2.000,}
+[17.90] [Target 1] Aura faded: {SpellID: 24977}
+[17.90] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 814.0, BaseDamage:159.6, AfterAttackerMods:212.4, AfterResistances:212.4, AfterTargetMods:233.7, AfterOutcome:233.7, AfterPostOutcome:233.7
+[17.90] [ (#1)] [Target 1] {SpellID: 24977} tick Hit for 233.688 damage (SpellSchool: 8). (Threat: 233.688)
+[18.56] [ (#1)] Gained 34.870 mana from {OtherID: 2, Tag: 1}, 13.420 of it from regen buffs (5468.530 --> 5503.400) of 6514 total, regenerating from 17.393972s to 18.493972s in 11 ticks from 17.493972s.
+[18.56] [ (#1)] Casting {SpellID: 24977} (Cost = 0.000, Cast Time = 0s, GCD = 1.427s, Effective Time = 1.427s) APL: priority 10
+[18.56] [ (#1)] Completed cast {SpellID: 24977}
+[18.56] [Target 1] Aura gained: {SpellID: 24977}
+[18.56] [Target 1] Dynamic stat change: {"PhysicalHitPercent": -2.000,}
+[18.56] [Target 1] Aura gained: {SpellID: 24977}
+[18.56] [ (#1)] [Target 1] {SpellID: 24977} Hit for 0.000 damage (SpellSchool: 8). (Threat: 0.000)
+[18.56] [ (#1)] Aura faded: {SpellID: 16870}
+[18.57] [ (#1)] Gained 59.000 mana from {SpellID: 20355} (5503.400 --> 5562.400) of 6514 total.
+[19.98] [ (#1)] Gained 44.380 mana from {OtherID: 2, Tag: 1}, 17.080 of it from regen buffs (5562.400 --> 5606.780) of 6514 total, regenerating from 18.493972s to 19.893972s in 14 ticks from 18.593972s.
+[19.98] [ (#1)] Casting {SpellID: 9876} (Cost = 236.250, Cast Time = 2.379s, GCD = 1.427s, Effective Time = 2.379s) APL: priority 11
+[20.39] [ (#1)] [Target 1] {SpellID: 9835} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 794.0, BaseDamage:163.2, AfterAttackerMods:239.0, AfterResistances:239.0, AfterTargetMods:262.9, AfterOutcome:262.9, AfterPostOutcome:262.9
+[20.39] [ (#1)] [Target 1] {SpellID: 9835} tick Hit for 262.867 damage (SpellSchool: 64). (Threat: 262.867)
+[20.56] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 814.0, BaseDamage:159.6, AfterAttackerMods:212.4, AfterResistances:212.4, AfterTargetMods:233.7, AfterOutcome:233.7, AfterPostOutcome:233.7
+[20.56] [ (#1)] [Target 1] {SpellID: 24977} tick Hit for 233.688 damage (SpellSchool: 8). (Threat: 233.688)
+[22.36] [ (#1)] Gained 76.080 mana from {OtherID: 2, Tag: 1}, 29.280 of it from regen buffs (5606.780 --> 5682.860) of 6514 total, regenerating from 19.893972s to 22.293972s in 24 ticks from 19.993972s.
+[22.36] [ (#1)] Queueing up {SpellID: 9876} to cast at 22.363000001s.
+[22.36] [ (#1)] Completed cast {SpellID: 9876}
+[22.36] [ (#1)] Spent 236.250 mana from {SpellID: 9876} (5682.860 --> 5446.610) of 6514 total.
+[22.36] [ (#1)] [Target 1] {SpellID: 9876} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 794.0, BaseDamage:1262.3, AfterAttackerMods:1527.4, AfterResistances:1527.4, AfterTargetMods:1680.1, AfterOutcome:1680.1, AfterPostOutcome:1680.1
+[22.36] [ (#1)] [Target 1] {SpellID: 9876} Hit for 1680.118 damage (SpellSchool: 64). (Threat: 1680.118)
+[22.36] [ (#1)] {SpellID: 408255} stacks: 3 --> 2
+[22.36] [ (#1)] Casting {SpellID: 9876} (Cost = 236.250, Cast Time = 2.379s, GCD = 1.427s, Effective Time = 2.379s) APL: priority 11
+[22.56] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 814.0, BaseDamage:159.6, AfterAttackerMods:212.4, AfterResistances:254.9, AfterTargetMods:280.4, AfterOutcome:280.4, AfterPostOutcome:280.4
+[22.56] [ (#1)] [Target 1] {SpellID: 24977} tick Hit (20% Pierced) for 280.426 damage (SpellSchool: 8). (Threat: 280.426)
+[23.39] [ (#1)] [Target 1] {SpellID: 9835} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 794.0, BaseDamage:163.2, AfterAttackerMods:239.0, AfterResistances:239.0, AfterTargetMods:262.9, AfterOutcome:525.7, AfterPostOutcome:525.7
+[23.39] [ (#1)] [Target 1] {SpellID: 9835} tick Crit for 525.735 damage (SpellSchool: 64). (Threat: 525.735)
+[24.56] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 814.0, BaseDamage:159.6, AfterAttackerMods:212.4, AfterResistances:212.4, AfterTargetMods:233.7, AfterOutcome:467.4, AfterPostOutcome:467.4
+[24.56] [ (#1)] [Target 1] {SpellID: 24977} tick Crit for 467.376 damage (SpellSchool: 8). (Threat: 467.376)
+[24.74] [ (#1)] Gained 76.080 mana from {OtherID: 2, Tag: 1}, 29.280 of it from regen buffs (5446.610 --> 5522.690) of 6514 total, regenerating from 22.293972s to 24.693972s in 24 ticks from 22.393972s.
+[24.74] [ (#1)] Queueing up {SpellID: 9876} to cast at 24.742000001s.
+[24.74] [ (#1)] Completed cast {SpellID: 9876}
+[24.74] [ (#1)] Spent 236.250 mana from {SpellID: 9876} (5522.690 --> 5286.440) of 6514 total.
+[24.74] [ (#1)] [Target 1] {SpellID: 9876} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 794.0, BaseDamage:1282.6, AfterAttackerMods:1551.9, AfterResistances:1551.9, AfterTargetMods:1707.1, AfterOutcome:3414.3, AfterPostOutcome:3414.3
+[24.74] [ (#1)] [Target 1] {SpellID: 9876} Crit for 3414.281 damage (SpellSchool: 64). (Threat: 3414.281)
+[24.74] [ (#1)] {SpellID: 408255} stacks: 2 --> 1
+[24.74] [ (#1)] Casting {SpellID: 9876} (Cost = 236.250, Cast Time = 2.379s, GCD = 1.427s, Effective Time = 2.379s) APL: priority 11
+[24.75] [ (#1)] Aura gained: {SpellID: 16886}
+[24.75] [ (#1)] Aura gained: {SpellID: 16870}
+[26.39] [ (#1)] [Target 1] {SpellID: 9835} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 794.0, BaseDamage:163.2, AfterAttackerMods:239.0, AfterResistances:239.0, AfterTargetMods:262.9, AfterOutcome:262.9, AfterPostOutcome:262.9
+[26.39] [ (#1)] [Target 1] {SpellID: 9835} tick Hit for 262.867 damage (SpellSchool: 64). (Threat: 262.867)
+[26.56] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 814.0, BaseDamage:159.6, AfterAttackerMods:212.4, AfterResistances:212.4, AfterTargetMods:233.7, AfterOutcome:233.7, AfterPostOutcome:233.7
+[26.56] [ (#1)] [Target 1] {SpellID: 24977} tick Hit for 233.688 damage (SpellSchool: 8). (Threat: 233.688)
+[27.12] [ (#1)] Gained 76.080 mana from {OtherID: 2, Tag: 1}, 29.280 of it from regen buffs (5286.440 --> 5362.520) of 6514 total, regenerating from 24.693972s to 27.093972s in 24 ticks from 24.793972s.
+[27.12] [ (#1)] Queueing up {SpellID: 9912} to cast at 27.121000001s.
+[27.12] [ (#1)] Completed cast {SpellID: 9876}
+[27.12] [ (#1)] [Target 1] {SpellID: 9876} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 794.0, BaseDamage:1215.4, AfterAttackerMods:1470.6, AfterResistances:1470.6, AfterTargetMods:1617.6, AfterOutcome:3235.3, AfterPostOutcome:3235.3
+[27.12] [ (#1)] [Target 1] {SpellID: 9876} Crit for 3235.294 damage (SpellSchool: 64). (Threat: 3235.294)
+[27.12] [ (#1)] Casting {SpellID: 1308132} (Cost = 0.000, Cast Time = 0s, GCD = 0s, Effective Time = 0s)
+[27.12] [ (#1)] Completed cast {SpellID: 1308132}
+[27.12] [ (#1)] [Target 1] {SpellID: 1308132} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 794.0, BaseDamage:148.0, AfterAttackerMods:179.1, AfterResistances:179.1, AfterTargetMods:197.0, AfterOutcome:197.0, AfterPostOutcome:197.0
+[27.12] [ (#1)] {SpellID: 408255} stacks: 1 --> 0
+[27.12] [ (#1)] Aura faded: {SpellID: 408255}
+[27.12] [ (#1)] Aura faded: {SpellID: 16870}
+[27.12] [ (#1)] Casting {SpellID: 9912} (Cost = 45.000, Cast Time = 1.298s, GCD = 1.168s, Effective Time = 1.298s) APL: priority 12
+[27.12] [ (#1)] [Target 1] {SpellID: 1308132} Hit for 196.988 damage (SpellSchool: 64). (Threat: 196.988)
+[27.13] [ (#1)] Aura refreshed: {SpellID: 16886}
+[27.13] [ (#1)] Gained 59.000 mana from {SpellID: 20355} (5362.520 --> 5421.520) of 6514 total.
+[28.42] [ (#1)] Gained 41.210 mana from {OtherID: 2, Tag: 1}, 15.860 of it from regen buffs (5421.520 --> 5462.730) of 6514 total, regenerating from 27.093972s to 28.393972s in 13 ticks from 27.193972s.
+[28.42] [ (#1)] Queueing up {SpellID: 9912} to cast at 28.419000001s.
+[28.42] [ (#1)] Completed cast {SpellID: 9912}
+[28.42] [ (#1)] Spent 45.000 mana from {SpellID: 9912} (5462.730 --> 5417.730) of 6514 total.
+[28.42] [ (#1)] [Target 1] {SpellID: 9912} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 814.0, BaseDamage:555.8, AfterAttackerMods:672.5, AfterResistances:672.5, AfterTargetMods:739.7, AfterOutcome:739.7, AfterPostOutcome:739.7
+[28.42] [ (#1)] Aura gained: {SpellID: 408255}
+[28.42] [ (#1)] {SpellID: 408255} stacks: 0 --> 2
+[28.42] [ (#1)] Casting {SpellID: 9912} (Cost = 45.000, Cast Time = 1.298s, GCD = 1.168s, Effective Time = 1.298s) APL: priority 12
+[28.56] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 814.0, BaseDamage:159.6, AfterAttackerMods:212.4, AfterResistances:212.4, AfterTargetMods:233.7, AfterOutcome:467.4, AfterPostOutcome:467.4
+[28.56] [ (#1)] [Target 1] {SpellID: 24977} tick Crit for 467.376 damage (SpellSchool: 8). (Threat: 467.376)
+[29.39] [ (#1)] [Target 1] {SpellID: 9835} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 794.0, BaseDamage:163.2, AfterAttackerMods:239.0, AfterResistances:239.0, AfterTargetMods:262.9, AfterOutcome:262.9, AfterPostOutcome:262.9
+[29.39] [ (#1)] [Target 1] {SpellID: 9835} tick Hit for 262.867 damage (SpellSchool: 64). (Threat: 262.867)
+[29.42] [ (#1)] [Target 1] {SpellID: 9912} Hit for 739.718 damage (SpellSchool: 8). (Threat: 739.718)
+[29.72] [ (#1)] Gained 41.210 mana from {OtherID: 2, Tag: 1}, 15.860 of it from regen buffs (5417.730 --> 5458.940) of 6514 total, regenerating from 28.393972s to 29.693972s in 13 ticks from 28.493972s.
+[29.72] [ (#1)] Queueing up {SpellID: 9876} to cast at 29.717000001s.
+[29.72] [ (#1)] Completed cast {SpellID: 9912}
+[29.72] [ (#1)] Spent 45.000 mana from {SpellID: 9912} (5458.940 --> 5413.940) of 6514 total.
+[29.72] [ (#1)] [Target 1] {SpellID: 9912} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 814.0, BaseDamage:556.6, AfterAttackerMods:673.5, AfterResistances:673.5, AfterTargetMods:740.9, AfterOutcome:740.9, AfterPostOutcome:740.9
+[29.72] [ (#1)] Aura refreshed: {SpellID: 408255}
+[29.72] [ (#1)] {SpellID: 408255} stacks: 2 --> 4
+[29.72] [ (#1)] Casting {SpellID: 9876} (Cost = 236.250, Cast Time = 2.163s, GCD = 1.168s, Effective Time = 2.163s) APL: priority 11
+[30.13] [ (#1)] Aura faded: {SpellID: 16886}
+[30.48] [ (#1)] Aura faded: {SpellID: 1251932}
+[30.48] [ (#1)] Dynamic stat change: {"SpellDamage": -47.000,}
+[30.56] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:152.2, AfterAttackerMods:202.6, AfterResistances:202.6, AfterTargetMods:222.8, AfterOutcome:222.8, AfterPostOutcome:222.8
+[30.56] [ (#1)] [Target 1] {SpellID: 24977} tick Hit for 222.816 damage (SpellSchool: 8). (Threat: 222.816)
+[30.72] [ (#1)] [Target 1] {SpellID: 9912} Hit for 740.877 damage (SpellSchool: 8). (Threat: 740.877)
+[31.88] [ (#1)] Gained 66.570 mana from {OtherID: 2, Tag: 1}, 25.620 of it from regen buffs (5413.940 --> 5480.510) of 6514 total, regenerating from 29.693972s to 31.793972s in 21 ticks from 29.793972s.
+[31.88] [ (#1)] Queueing up {SpellID: 9876} to cast at 31.880000001s.
+[31.88] [ (#1)] Completed cast {SpellID: 9876}
+[31.88] [ (#1)] Spent 236.250 mana from {SpellID: 9876} (5480.510 --> 5244.260) of 6514 total.
+[31.88] [ (#1)] [Target 1] {SpellID: 9876} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:1262.9, AfterAttackerMods:1528.1, AfterResistances:1528.1, AfterTargetMods:1681.0, AfterOutcome:1681.0, AfterPostOutcome:1681.0
+[31.88] [ (#1)] [Target 1] {SpellID: 9876} Hit for 1680.951 damage (SpellSchool: 64). (Threat: 1680.951)
+[31.88] [ (#1)] {SpellID: 408255} stacks: 4 --> 3
+[31.88] [ (#1)] Casting {SpellID: 9876} (Cost = 236.250, Cast Time = 2.379s, GCD = 1.427s, Effective Time = 2.379s) APL: priority 11
+[31.89] [ (#1)] Gained 59.000 mana from {SpellID: 20355} (5244.260 --> 5303.260) of 6514 total.
+[32.39] [Target 1] Aura faded: {SpellID: 9835}
+[32.39] [ (#1)] [Target 1] {SpellID: 9835} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:157.1, AfterAttackerMods:230.0, AfterResistances:230.0, AfterTargetMods:253.0, AfterOutcome:253.0, AfterPostOutcome:253.0
+[32.39] [ (#1)] [Target 1] {SpellID: 9835} tick Hit for 253.027 damage (SpellSchool: 64). (Threat: 253.027)
+[32.56] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:152.2, AfterAttackerMods:202.6, AfterResistances:202.6, AfterTargetMods:222.8, AfterOutcome:222.8, AfterPostOutcome:222.8
+[32.56] [ (#1)] [Target 1] {SpellID: 24977} tick Hit for 222.816 damage (SpellSchool: 8). (Threat: 222.816)
+[34.26] [ (#1)] Gained 76.080 mana from {OtherID: 2, Tag: 1}, 29.280 of it from regen buffs (5303.260 --> 5379.340) of 6514 total, regenerating from 31.793972s to 34.193972s in 24 ticks from 31.893972s.
+[34.26] [ (#1)] Queueing up {SpellID: 9835} to cast at 34.259000001s.
+[34.26] [ (#1)] Completed cast {SpellID: 9876}
+[34.26] [ (#1)] Spent 236.250 mana from {SpellID: 9876} (5379.340 --> 5143.090) of 6514 total.
+[34.26] [ (#1)] [Target 1] {SpellID: 9876} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:1221.2, AfterAttackerMods:1477.7, AfterResistances:1477.7, AfterTargetMods:1625.5, AfterOutcome:1625.5, AfterPostOutcome:1625.5
+[34.26] [ (#1)] [Target 1] {SpellID: 9876} Hit for 1625.454 damage (SpellSchool: 64). (Threat: 1625.454)
+[34.26] [ (#1)] Casting {SpellID: 1308132} (Cost = 0.000, Cast Time = 0s, GCD = 0s, Effective Time = 0s)
+[34.26] [ (#1)] Completed cast {SpellID: 1308132}
+[34.26] [ (#1)] [Target 1] {SpellID: 1308132} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:160.0, AfterAttackerMods:193.6, AfterResistances:193.6, AfterTargetMods:213.0, AfterOutcome:213.0, AfterPostOutcome:213.0
+[34.26] [ (#1)] {SpellID: 408255} stacks: 3 --> 2
+[34.26] [ (#1)] Casting {SpellID: 9835} (Cost = 281.250, Cast Time = 0s, GCD = 1.427s, Effective Time = 1.427s) APL: priority 9
+[34.26] [ (#1)] Completed cast {SpellID: 9835}
+[34.26] [ (#1)] Spent 281.250 mana from {SpellID: 9835} (5143.090 --> 4861.840) of 6514 total.
+[34.26] [ (#1)] [Target 1] {SpellID: 9835} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:236.5, AfterAttackerMods:314.8, AfterResistances:314.8, AfterTargetMods:346.3, AfterOutcome:346.3, AfterPostOutcome:346.3
+[34.26] [Target 1] Aura gained: {SpellID: 9835}
+[34.26] [ (#1)] [Target 1] {SpellID: 9835} Hit for 346.261 damage (SpellSchool: 64). (Threat: 346.261)
+[34.26] [ (#1)] [Target 1] {SpellID: 1308132} Hit for 212.960 damage (SpellSchool: 64). (Threat: 212.960)
+[34.27] [ (#1)] Gained 59.000 mana from {SpellID: 20355} (4861.840 --> 4920.840) of 6514 total.
+[34.56] [Target 1] Aura faded: {SpellID: 24977}
+[34.56] [Target 1] Dynamic stat change: {"PhysicalHitPercent": 2.000,}
+[34.56] [Target 1] Aura faded: {SpellID: 24977}
+[34.56] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:152.2, AfterAttackerMods:202.6, AfterResistances:202.6, AfterTargetMods:222.8, AfterOutcome:222.8, AfterPostOutcome:222.8
+[34.56] [ (#1)] [Target 1] {SpellID: 24977} tick Hit for 222.816 damage (SpellSchool: 8). (Threat: 222.816)
+[35.69] [ (#1)] Gained 44.380 mana from {OtherID: 2, Tag: 1}, 17.080 of it from regen buffs (4920.840 --> 4965.220) of 6514 total, regenerating from 34.193972s to 35.593972s in 14 ticks from 34.293972s.
+[35.69] [ (#1)] Casting {SpellID: 24977} (Cost = 120.000, Cast Time = 0s, GCD = 1.427s, Effective Time = 1.427s) APL: priority 10
+[35.69] [ (#1)] Completed cast {SpellID: 24977}
+[35.69] [ (#1)] Spent 120.000 mana from {SpellID: 24977} (4965.220 --> 4845.220) of 6514 total.
+[35.69] [Target 1] Aura gained: {SpellID: 24977}
+[35.69] [Target 1] Dynamic stat change: {"PhysicalHitPercent": -2.000,}
+[35.69] [Target 1] Aura gained: {SpellID: 24977}
+[35.69] [ (#1)] [Target 1] {SpellID: 24977} Hit for 0.000 damage (SpellSchool: 8). (Threat: 0.000)
+[37.11] [ (#1)] Gained 47.550 mana from {OtherID: 2, Tag: 1}, 18.300 of it from regen buffs (4845.220 --> 4892.770) of 6514 total, regenerating from 35.593972s to 37.093972s in 15 ticks from 35.693972s.
+[37.11] [ (#1)] Casting {SpellID: 9876} (Cost = 236.250, Cast Time = 2.379s, GCD = 1.427s, Effective Time = 2.379s) APL: priority 11
+[37.26] [ (#1)] [Target 1] {SpellID: 9835} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:157.1, AfterAttackerMods:230.0, AfterResistances:230.0, AfterTargetMods:253.0, AfterOutcome:506.1, AfterPostOutcome:506.1
+[37.26] [ (#1)] [Target 1] {SpellID: 9835} tick Crit for 506.054 damage (SpellSchool: 64). (Threat: 506.054)
+[37.69] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:152.2, AfterAttackerMods:202.6, AfterResistances:202.6, AfterTargetMods:222.8, AfterOutcome:222.8, AfterPostOutcome:222.8
+[37.69] [ (#1)] [Target 1] {SpellID: 24977} tick Hit for 222.816 damage (SpellSchool: 8). (Threat: 222.816)
+[39.49] [ (#1)] Gained 72.910 mana from {OtherID: 2, Tag: 1}, 28.060 of it from regen buffs (4892.770 --> 4965.680) of 6514 total, regenerating from 37.093972s to 39.393972s in 23 ticks from 37.193972s.
+[39.49] [ (#1)] Queueing up {SpellID: 9876} to cast at 39.492000001s.
+[39.49] [ (#1)] Completed cast {SpellID: 9876}
+[39.49] [ (#1)] Spent 236.250 mana from {SpellID: 9876} (4965.680 --> 4729.430) of 6514 total.
+[39.49] [ (#1)] [Target 1] {SpellID: 9876} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:1205.1, AfterAttackerMods:1458.2, AfterResistances:1749.8, AfterTargetMods:1924.8, AfterOutcome:3849.7, AfterPostOutcome:3849.7
+[39.49] [ (#1)] [Target 1] {SpellID: 9876} Crit (20% Pierced) for 3849.658 damage (SpellSchool: 64). (Threat: 3849.658)
+[39.49] [ (#1)] Casting {SpellID: 1307288} (Cost = 0.000, Cast Time = 0s, GCD = 0s, Effective Time = 0s)
+[39.49] [ (#1)] Completed cast {SpellID: 1307288}
+[39.49] [ (#1)] [Target 1] {SpellID: 1307288} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 727.0, BaseDamage:101.0, AfterAttackerMods:111.1, AfterResistances:111.1, AfterTargetMods:122.2, AfterOutcome:122.2, AfterPostOutcome:122.2
+[39.49] [ (#1)] {SpellID: 408255} stacks: 2 --> 1
+[39.49] [ (#1)] Casting {SpellID: 9876} (Cost = 236.250, Cast Time = 2.379s, GCD = 1.427s, Effective Time = 2.379s) APL: priority 11
+[39.50] [ (#1)] Aura gained: {SpellID: 16886}
+[39.69] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:152.2, AfterAttackerMods:202.6, AfterResistances:202.6, AfterTargetMods:222.8, AfterOutcome:445.6, AfterPostOutcome:445.6
+[39.69] [ (#1)] [Target 1] {SpellID: 24977} tick Crit for 445.631 damage (SpellSchool: 8). (Threat: 445.631)
+[40.06] [ (#1)] [Target 1] {SpellID: 1307288} Hit for 122.210 damage (SpellSchool: 32). (Threat: 122.210)
+[40.26] [ (#1)] [Target 1] {SpellID: 9835} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:157.1, AfterAttackerMods:230.0, AfterResistances:230.0, AfterTargetMods:253.0, AfterOutcome:253.0, AfterPostOutcome:253.0
+[40.26] [ (#1)] [Target 1] {SpellID: 9835} tick Hit for 253.027 damage (SpellSchool: 64). (Threat: 253.027)
+[41.69] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:152.2, AfterAttackerMods:202.6, AfterResistances:202.6, AfterTargetMods:222.8, AfterOutcome:222.8, AfterPostOutcome:222.8
+[41.69] [ (#1)] [Target 1] {SpellID: 24977} tick Hit for 222.816 damage (SpellSchool: 8). (Threat: 222.816)
+[41.87] [ (#1)] Gained 76.080 mana from {OtherID: 2, Tag: 1}, 29.280 of it from regen buffs (4729.430 --> 4805.510) of 6514 total, regenerating from 39.393972s to 41.793972s in 24 ticks from 39.493972s.
+[41.87] [ (#1)] Queueing up {SpellID: 9912} to cast at 41.871000001s.
+[41.87] [ (#1)] Completed cast {SpellID: 9876}
+[41.87] [ (#1)] Spent 236.250 mana from {SpellID: 9876} (4805.510 --> 4569.260) of 6514 total.
+[41.87] [ (#1)] [Target 1] {SpellID: 9876} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:1253.3, AfterAttackerMods:1516.5, AfterResistances:1819.7, AfterTargetMods:2001.7, AfterOutcome:2001.7, AfterPostOutcome:2001.7
+[41.87] [ (#1)] [Target 1] {SpellID: 9876} Hit (20% Pierced) for 2001.721 damage (SpellSchool: 64). (Threat: 2001.721)
+[41.87] [ (#1)] Casting {SpellID: 1308132} (Cost = 0.000, Cast Time = 0s, GCD = 0s, Effective Time = 0s)
+[41.87] [ (#1)] Completed cast {SpellID: 1308132}
+[41.87] [ (#1)] [Target 1] {SpellID: 1308132} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:147.0, AfterAttackerMods:177.9, AfterResistances:195.7, AfterTargetMods:215.2, AfterOutcome:215.2, AfterPostOutcome:215.2
+[41.87] [ (#1)] {SpellID: 408255} stacks: 1 --> 0
+[41.87] [ (#1)] Aura faded: {SpellID: 408255}
+[41.87] [ (#1)] Casting {SpellID: 9912} (Cost = 45.000, Cast Time = 1.298s, GCD = 1.168s, Effective Time = 1.298s) APL: priority 12
+[41.87] [ (#1)] [Target 1] {SpellID: 1308132} Hit (10% Pierced) for 215.223 damage (SpellSchool: 64). (Threat: 215.223)
+[41.88] [ (#1)] Aura gained: {SpellID: 16870}
+[41.88] [ (#1)] Gained 59.000 mana from {SpellID: 20355} (4569.260 --> 4628.260) of 6514 total.
+[42.50] [ (#1)] Aura faded: {SpellID: 16886}
+[43.17] [ (#1)] Gained 41.210 mana from {OtherID: 2, Tag: 1}, 15.860 of it from regen buffs (4628.260 --> 4669.470) of 6514 total, regenerating from 41.793972s to 43.093972s in 13 ticks from 41.893972s.
+[43.17] [ (#1)] Queueing up {SpellID: 9912} to cast at 43.169000001s.
+[43.17] [ (#1)] Completed cast {SpellID: 9912}
+[43.17] [ (#1)] Spent 45.000 mana from {SpellID: 9912} (4669.470 --> 4624.470) of 6514 total.
+[43.17] [ (#1)] [Target 1] {SpellID: 9912} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:536.7, AfterAttackerMods:649.3, AfterResistances:649.3, AfterTargetMods:714.3, AfterOutcome:714.3, AfterPostOutcome:714.3
+[43.17] [ (#1)] Aura gained: {SpellID: 408255}
+[43.17] [ (#1)] {SpellID: 408255} stacks: 0 --> 2
+[43.17] [ (#1)] Casting {SpellID: 9912} (Cost = 45.000, Cast Time = 1.427s, GCD = 1.427s, Effective Time = 1.427s) APL: priority 12
+[43.26] [ (#1)] [Target 1] {SpellID: 9835} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:157.1, AfterAttackerMods:230.0, AfterResistances:230.0, AfterTargetMods:253.0, AfterOutcome:253.0, AfterPostOutcome:253.0
+[43.26] [ (#1)] [Target 1] {SpellID: 9835} tick Hit for 253.027 damage (SpellSchool: 64). (Threat: 253.027)
+[43.69] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:152.2, AfterAttackerMods:202.6, AfterResistances:202.6, AfterTargetMods:222.8, AfterOutcome:445.6, AfterPostOutcome:445.6
+[43.69] [ (#1)] [Target 1] {SpellID: 24977} tick Crit for 445.631 damage (SpellSchool: 8). (Threat: 445.631)
+[44.17] [ (#1)] [Target 1] {SpellID: 9912} Hit for 714.283 damage (SpellSchool: 8). (Threat: 714.283)
+[44.60] [ (#1)] Gained 47.550 mana from {OtherID: 2, Tag: 1}, 18.300 of it from regen buffs (4624.470 --> 4672.020) of 6514 total, regenerating from 43.093972s to 44.593972s in 15 ticks from 43.193972s.
+[44.60] [ (#1)] Queueing up {SpellID: 9876} to cast at 44.596000001s.
+[44.60] [ (#1)] Completed cast {SpellID: 9912}
+[44.60] [ (#1)] Spent 45.000 mana from {SpellID: 9912} (4672.020 --> 4627.020) of 6514 total.
+[44.60] [ (#1)] [Target 1] {SpellID: 9912} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:526.4, AfterAttackerMods:637.0, AfterResistances:637.0, AfterTargetMods:700.7, AfterOutcome:700.7, AfterPostOutcome:700.7
+[44.60] [ (#1)] Aura refreshed: {SpellID: 408255}
+[44.60] [ (#1)] {SpellID: 408255} stacks: 2 --> 4
+[44.60] [ (#1)] Casting {SpellID: 9876} (Cost = 0.000, Cast Time = 2.379s, GCD = 1.427s, Effective Time = 2.379s) APL: priority 11
+[45.60] [ (#1)] [Target 1] {SpellID: 9912} Hit for 700.683 damage (SpellSchool: 8). (Threat: 700.683)
+[45.61] [ (#1)] Gained 31.700 mana from {OtherID: 2, Tag: 1}, 12.200 of it from regen buffs (4627.020 --> 4658.720) of 6514 total, regenerating from 44.593972s to 45.593972s in 10 ticks from 44.693972s.
+[45.61] [ (#1)] Gained 59.000 mana from {SpellID: 20355} (4658.720 --> 4717.720) of 6514 total.
+[45.69] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:152.2, AfterAttackerMods:202.6, AfterResistances:202.6, AfterTargetMods:222.8, AfterOutcome:222.8, AfterPostOutcome:222.8
+[45.69] [ (#1)] [Target 1] {SpellID: 24977} tick Hit for 222.816 damage (SpellSchool: 8). (Threat: 222.816)
+[46.26] [ (#1)] [Target 1] {SpellID: 9835} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:157.1, AfterAttackerMods:230.0, AfterResistances:230.0, AfterTargetMods:253.0, AfterOutcome:506.1, AfterPostOutcome:506.1
+[46.26] [ (#1)] [Target 1] {SpellID: 9835} tick Crit for 506.054 damage (SpellSchool: 64). (Threat: 506.054)
+[46.98] [ (#1)] Gained 41.210 mana from {OtherID: 2, Tag: 1}, 15.860 of it from regen buffs (4717.720 --> 4758.930) of 6514 total, regenerating from 45.593972s to 46.893972s in 13 ticks from 45.693972s.
+[46.98] [ (#1)] Queueing up {SpellID: 9876} to cast at 46.975000001s.
+[46.98] [ (#1)] Completed cast {SpellID: 9876}
+[46.98] [ (#1)] [Target 1] {SpellID: 9876} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:1217.2, AfterAttackerMods:1472.8, AfterResistances:1620.1, AfterTargetMods:1782.1, AfterOutcome:1782.1, AfterPostOutcome:1782.1
+[46.98] [ (#1)] [Target 1] {SpellID: 9876} Hit (10% Pierced) for 1782.055 damage (SpellSchool: 64). (Threat: 1782.055)
+[46.98] [ (#1)] Aura faded: {SpellID: 16870}
+[46.98] [ (#1)] {SpellID: 408255} stacks: 4 --> 3
+[46.98] [ (#1)] Casting {SpellID: 9876} (Cost = 236.250, Cast Time = 2.379s, GCD = 1.427s, Effective Time = 2.379s) APL: priority 11
+[46.98] [ (#1)] Gained 59.000 mana from {SpellID: 20355} (4758.930 --> 4817.930) of 6514 total.
+[47.69] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:152.2, AfterAttackerMods:202.6, AfterResistances:202.6, AfterTargetMods:222.8, AfterOutcome:222.8, AfterPostOutcome:222.8
+[47.69] [ (#1)] [Target 1] {SpellID: 24977} tick Hit for 222.816 damage (SpellSchool: 8). (Threat: 222.816)
+[49.26] [Target 1] Aura faded: {SpellID: 9835}
+[49.26] [ (#1)] [Target 1] {SpellID: 9835} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:157.1, AfterAttackerMods:230.0, AfterResistances:230.0, AfterTargetMods:253.0, AfterOutcome:506.1, AfterPostOutcome:506.1
+[49.26] [ (#1)] [Target 1] {SpellID: 9835} tick Crit for 506.054 damage (SpellSchool: 64). (Threat: 506.054)
+[49.35] [ (#1)] Gained 76.080 mana from {OtherID: 2, Tag: 1}, 29.280 of it from regen buffs (4817.930 --> 4894.010) of 6514 total, regenerating from 46.893972s to 49.293972s in 24 ticks from 46.993972s.
+[49.35] [ (#1)] Queueing up {SpellID: 9835} to cast at 49.354000001s.
+[49.35] [ (#1)] Completed cast {SpellID: 9876}
+[49.35] [ (#1)] Spent 236.250 mana from {SpellID: 9876} (4894.010 --> 4657.760) of 6514 total.
+[49.35] [ (#1)] [Target 1] {SpellID: 9876} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:1149.0, AfterAttackerMods:1390.3, AfterResistances:1390.3, AfterTargetMods:1529.4, AfterOutcome:3058.8, AfterPostOutcome:3058.8
+[49.35] [ (#1)] [Target 1] {SpellID: 9876} Crit for 3058.753 damage (SpellSchool: 64). (Threat: 3058.753)
+[49.35] [ (#1)] Casting {SpellID: 1308132} (Cost = 0.000, Cast Time = 0s, GCD = 0s, Effective Time = 0s)
+[49.35] [ (#1)] Completed cast {SpellID: 1308132}
+[49.35] [ (#1)] [Target 1] {SpellID: 1308132} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:133.0, AfterAttackerMods:160.9, AfterResistances:160.9, AfterTargetMods:177.0, AfterOutcome:265.5, AfterPostOutcome:265.5
+[49.35] [ (#1)] {SpellID: 408255} stacks: 3 --> 2
+[49.35] [ (#1)] Casting {SpellID: 9835} (Cost = 281.250, Cast Time = 0s, GCD = 1.427s, Effective Time = 1.427s) APL: priority 9
+[49.35] [ (#1)] Completed cast {SpellID: 9835}
+[49.35] [ (#1)] Spent 281.250 mana from {SpellID: 9835} (4657.760 --> 4376.510) of 6514 total.
+[49.35] [ (#1)] [Target 1] {SpellID: 9835} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:247.2, AfterAttackerMods:329.1, AfterResistances:329.1, AfterTargetMods:362.0, AfterOutcome:362.0, AfterPostOutcome:362.0
+[49.35] [Target 1] Aura gained: {SpellID: 9835}
+[49.35] [ (#1)] [Target 1] {SpellID: 9835} Hit for 361.993 damage (SpellSchool: 64). (Threat: 361.993)
+[49.35] [ (#1)] Casting {SpellID: 1307288} (Cost = 0.000, Cast Time = 0s, GCD = 0s, Effective Time = 0s)
+[49.35] [ (#1)] Completed cast {SpellID: 1307288}
+[49.35] [ (#1)] [Target 1] {SpellID: 1307288} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 727.0, BaseDamage:110.0, AfterAttackerMods:121.0, AfterResistances:121.0, AfterTargetMods:133.1, AfterOutcome:133.1, AfterPostOutcome:133.1
+[49.35] [ (#1)] [Target 1] {SpellID: 1308132} Crit for 265.535 damage (SpellSchool: 64). (Threat: 265.535)
+[49.36] [ (#1)] Aura gained: {SpellID: 16886}
+[49.36] [ (#1)] Gained 59.000 mana from {SpellID: 20355} (4376.510 --> 4435.510) of 6514 total.
+[49.36] [ (#1)] Gained 59.000 mana from {SpellID: 20355} (4435.510 --> 4494.510) of 6514 total.
+[49.69] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:152.2, AfterAttackerMods:202.6, AfterResistances:202.6, AfterTargetMods:222.8, AfterOutcome:222.8, AfterPostOutcome:222.8
+[49.69] [ (#1)] [Target 1] {SpellID: 24977} tick Hit for 222.816 damage (SpellSchool: 8). (Threat: 222.816)
+[49.93] [ (#1)] [Target 1] {SpellID: 1307288} Hit for 133.100 damage (SpellSchool: 32). (Threat: 133.100)
+[50.78] [ (#1)] Gained 44.380 mana from {OtherID: 2, Tag: 1}, 17.080 of it from regen buffs (4494.510 --> 4538.890) of 6514 total, regenerating from 49.293972s to 50.693972s in 14 ticks from 49.393972s.
+[50.78] [ (#1)] Casting {ItemID: 12662} (Cost = 0.000, Cast Time = 0s, GCD = 0s, Effective Time = 0s) APL: priority 4
+[50.78] [ (#1)] Completed cast {ItemID: 12662}
+[50.78] [ (#1)] Gained 1395.000 mana from {ItemID: 12662} (4538.890 --> 5933.890) of 6514 total.
+[50.78] [ (#1)] [ (#1)] {ItemID: 12662, Tag: 1} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 727.0, BaseDamage:631.0, AfterAttackerMods:694.1, AfterResistances:694.1, AfterTargetMods:694.1, AfterOutcome:694.1, AfterPostOutcome:694.1
+[50.78] [ (#1)] [ (#1)] {ItemID: 12662, Tag: 1} Hit for 694.100 damage (SpellSchool: 32). (Threat: 694.100)
+[50.78] [ (#1)] Spent 694.100 health from {OtherID: 9} (6378.000 --> 5683.900) of 6378 total.
+[50.78] [ (#1)] Casting {SpellID: 9876} (Cost = 236.250, Cast Time = 2.163s, GCD = 1.168s, Effective Time = 2.163s) APL: priority 11
+[51.69] [Target 1] Aura faded: {SpellID: 24977}
+[51.69] [Target 1] Dynamic stat change: {"PhysicalHitPercent": 2.000,}
+[51.69] [Target 1] Aura faded: {SpellID: 24977}
+[51.69] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:152.2, AfterAttackerMods:202.6, AfterResistances:202.6, AfterTargetMods:222.8, AfterOutcome:222.8, AfterPostOutcome:222.8
+[51.69] [ (#1)] [Target 1] {SpellID: 24977} tick Hit for 222.816 damage (SpellSchool: 8). (Threat: 222.816)
+[52.35] [ (#1)] [Target 1] {SpellID: 9835} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:157.1, AfterAttackerMods:230.0, AfterResistances:230.0, AfterTargetMods:253.0, AfterOutcome:506.1, AfterPostOutcome:506.1
+[52.35] [ (#1)] [Target 1] {SpellID: 9835} tick Crit for 506.054 damage (SpellSchool: 64). (Threat: 506.054)
+[52.36] [ (#1)] Aura faded: {SpellID: 16886}
+[52.94] [ (#1)] Gained 69.740 mana from {OtherID: 2, Tag: 1}, 26.840 of it from regen buffs (5933.890 --> 6003.630) of 6514 total, regenerating from 50.693972s to 52.893972s in 22 ticks from 50.793972s.
+[52.94] [ (#1)] Queueing up {SpellID: 24977} to cast at 52.944000001s.
+[52.94] [ (#1)] Completed cast {SpellID: 9876}
+[52.94] [ (#1)] Spent 236.250 mana from {SpellID: 9876} (6003.630 --> 5767.380) of 6514 total.
+[52.94] [ (#1)] [Target 1] {SpellID: 9876} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:1259.4, AfterAttackerMods:1523.8, AfterResistances:1523.8, AfterTargetMods:1676.2, AfterOutcome:3352.4, AfterPostOutcome:3352.4
+[52.94] [ (#1)] [Target 1] {SpellID: 9876} Crit for 3352.445 damage (SpellSchool: 64). (Threat: 3352.445)
+[52.94] [ (#1)] {SpellID: 408255} stacks: 2 --> 1
+[52.94] [ (#1)] Casting {SpellID: 24977} (Cost = 120.000, Cast Time = 0s, GCD = 1.427s, Effective Time = 1.427s) APL: priority 10
+[52.94] [ (#1)] Completed cast {SpellID: 24977}
+[52.94] [ (#1)] Spent 120.000 mana from {SpellID: 24977} (5767.380 --> 5647.380) of 6514 total.
+[52.94] [Target 1] Aura gained: {SpellID: 24977}
+[52.94] [Target 1] Dynamic stat change: {"PhysicalHitPercent": -2.000,}
+[52.94] [Target 1] Aura gained: {SpellID: 24977}
+[52.94] [ (#1)] [Target 1] {SpellID: 24977} Hit for 0.000 damage (SpellSchool: 8). (Threat: 0.000)
+[52.95] [ (#1)] Aura gained: {SpellID: 16886}
+[52.95] [ (#1)] Gained 59.000 mana from {SpellID: 20355} (5647.380 --> 5706.380) of 6514 total.
+[52.95] [ (#1)] Gained 59.000 mana from {SpellID: 20355} (5706.380 --> 5765.380) of 6514 total.
+[54.37] [ (#1)] Gained 44.380 mana from {OtherID: 2, Tag: 1}, 17.080 of it from regen buffs (5765.380 --> 5809.760) of 6514 total, regenerating from 52.893972s to 54.293972s in 14 ticks from 52.993972s.
+[54.37] [ (#1)] Casting {SpellID: 9876} (Cost = 236.250, Cast Time = 2.163s, GCD = 1.168s, Effective Time = 2.163s) APL: priority 11
+[54.94] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:152.2, AfterAttackerMods:202.6, AfterResistances:202.6, AfterTargetMods:222.8, AfterOutcome:222.8, AfterPostOutcome:222.8
+[54.94] [ (#1)] [Target 1] {SpellID: 24977} tick Hit for 222.816 damage (SpellSchool: 8). (Threat: 222.816)
+[55.35] [ (#1)] [Target 1] {SpellID: 9835} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:157.1, AfterAttackerMods:230.0, AfterResistances:230.0, AfterTargetMods:253.0, AfterOutcome:253.0, AfterPostOutcome:253.0
+[55.35] [ (#1)] [Target 1] {SpellID: 9835} tick Hit for 253.027 damage (SpellSchool: 64). (Threat: 253.027)
+[55.95] [ (#1)] Aura faded: {SpellID: 16886}
+[56.53] [ (#1)] Gained 69.740 mana from {OtherID: 2, Tag: 1}, 26.840 of it from regen buffs (5809.760 --> 5879.500) of 6514 total, regenerating from 54.293972s to 56.493972s in 22 ticks from 54.393972s.
+[56.53] [ (#1)] Queueing up {SpellID: 9912} to cast at 56.534000001s.
+[56.53] [ (#1)] Completed cast {SpellID: 9876}
+[56.53] [ (#1)] Spent 236.250 mana from {SpellID: 9876} (5879.500 --> 5643.250) of 6514 total.
+[56.53] [ (#1)] [Target 1] {SpellID: 9876} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:1298.8, AfterAttackerMods:1571.6, AfterResistances:1571.6, AfterTargetMods:1728.7, AfterOutcome:3457.5, AfterPostOutcome:3457.5
+[56.53] [ (#1)] [Target 1] {SpellID: 9876} Crit for 3457.478 damage (SpellSchool: 64). (Threat: 3457.478)
+[56.53] [ (#1)] {SpellID: 408255} stacks: 1 --> 0
+[56.53] [ (#1)] Aura faded: {SpellID: 408255}
+[56.53] [ (#1)] Casting {SpellID: 9912} (Cost = 45.000, Cast Time = 1.427s, GCD = 1.427s, Effective Time = 1.427s) APL: priority 12
+[56.54] [ (#1)] Aura gained: {SpellID: 16886}
+[56.94] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:152.2, AfterAttackerMods:202.6, AfterResistances:202.6, AfterTargetMods:222.8, AfterOutcome:222.8, AfterPostOutcome:222.8
+[56.94] [ (#1)] [Target 1] {SpellID: 24977} tick Hit for 222.816 damage (SpellSchool: 8). (Threat: 222.816)
+[57.96] [ (#1)] Gained 44.380 mana from {OtherID: 2, Tag: 1}, 17.080 of it from regen buffs (5643.250 --> 5687.630) of 6514 total, regenerating from 56.493972s to 57.893972s in 14 ticks from 56.593972s.
+[57.96] [ (#1)] Queueing up {SpellID: 9912} to cast at 57.961000001s.
+[57.96] [ (#1)] Completed cast {SpellID: 9912}
+[57.96] [ (#1)] Spent 45.000 mana from {SpellID: 9912} (5687.630 --> 5642.630) of 6514 total.
+[57.96] [ (#1)] [Target 1] {SpellID: 9912} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:550.2, AfterAttackerMods:665.7, AfterResistances:665.7, AfterTargetMods:732.3, AfterOutcome:732.3, AfterPostOutcome:732.3
+[57.96] [ (#1)] Aura gained: {SpellID: 408255}
+[57.96] [ (#1)] {SpellID: 408255} stacks: 0 --> 2
+[57.96] [ (#1)] Casting {SpellID: 9912} (Cost = 45.000, Cast Time = 1.298s, GCD = 1.168s, Effective Time = 1.298s) APL: priority 12
+[58.35] [ (#1)] [Target 1] {SpellID: 9835} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:157.1, AfterAttackerMods:230.0, AfterResistances:230.0, AfterTargetMods:253.0, AfterOutcome:253.0, AfterPostOutcome:253.0
+[58.35] [ (#1)] [Target 1] {SpellID: 9835} tick Hit for 253.027 damage (SpellSchool: 64). (Threat: 253.027)
+[58.94] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:152.2, AfterAttackerMods:202.6, AfterResistances:222.8, AfterTargetMods:245.1, AfterOutcome:490.2, AfterPostOutcome:490.2
+[58.94] [ (#1)] [Target 1] {SpellID: 24977} tick Crit (10% Pierced) for 490.194 damage (SpellSchool: 8). (Threat: 490.194)
+[58.96] [ (#1)] [Target 1] {SpellID: 9912} Hit for 732.309 damage (SpellSchool: 8). (Threat: 732.309)
+[59.26] [ (#1)] Gained 41.210 mana from {OtherID: 2, Tag: 1}, 15.860 of it from regen buffs (5642.630 --> 5683.840) of 6514 total, regenerating from 57.893972s to 59.193972s in 13 ticks from 57.993972s.
+[59.26] [ (#1)] Queueing up {SpellID: 9876} to cast at 59.259000001s.
+[59.26] [ (#1)] Completed cast {SpellID: 9912}
+[59.26] [ (#1)] Spent 45.000 mana from {SpellID: 9912} (5683.840 --> 5638.840) of 6514 total.
+[59.26] [ (#1)] [Target 1] {SpellID: 9912} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:515.9, AfterAttackerMods:624.3, AfterResistances:624.3, AfterTargetMods:686.7, AfterOutcome:1373.4, AfterPostOutcome:1373.4
+[59.26] [ (#1)] Aura refreshed: {SpellID: 408255}
+[59.26] [ (#1)] {SpellID: 408255} stacks: 2 --> 4
+[59.26] [ (#1)] Casting {SpellID: 9876} (Cost = 236.250, Cast Time = 2.163s, GCD = 1.168s, Effective Time = 2.163s) APL: priority 11
+[59.54] [ (#1)] Aura faded: {SpellID: 16886}
+[60.26] [ (#1)] [Target 1] {SpellID: 9912} Crit for 1373.359 damage (SpellSchool: 8). (Threat: 1373.359)
+[60.27] [ (#1)] Aura gained: {SpellID: 16886}
+[60.94] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:152.2, AfterAttackerMods:202.6, AfterResistances:202.6, AfterTargetMods:222.8, AfterOutcome:222.8, AfterPostOutcome:222.8
+[60.94] [ (#1)] [Target 1] {SpellID: 24977} tick Hit for 222.816 damage (SpellSchool: 8). (Threat: 222.816)
+[61.35] [ (#1)] [Target 1] {SpellID: 9835} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:157.1, AfterAttackerMods:230.0, AfterResistances:230.0, AfterTargetMods:253.0, AfterOutcome:253.0, AfterPostOutcome:253.0
+[61.35] [ (#1)] [Target 1] {SpellID: 9835} tick Hit for 253.027 damage (SpellSchool: 64). (Threat: 253.027)
+[61.42] [ (#1)] Gained 69.740 mana from {OtherID: 2, Tag: 1}, 26.840 of it from regen buffs (5638.840 --> 5708.580) of 6514 total, regenerating from 59.193972s to 61.393972s in 22 ticks from 59.293972s.
+[61.42] [ (#1)] Queueing up {SpellID: 9876} to cast at 1m1.422000001s.
+[61.42] [ (#1)] Completed cast {SpellID: 9876}
+[61.42] [ (#1)] Spent 236.250 mana from {SpellID: 9876} (5708.580 --> 5472.330) of 6514 total.
+[61.42] [ (#1)] [Target 1] {SpellID: 9876} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:1247.1, AfterAttackerMods:1509.0, AfterResistances:1659.9, AfterTargetMods:1825.9, AfterOutcome:1825.9, AfterPostOutcome:1825.9
+[61.42] [ (#1)] [Target 1] {SpellID: 9876} Hit (10% Pierced) for 1825.877 damage (SpellSchool: 64). (Threat: 1825.877)
+[61.42] [ (#1)] {SpellID: 408255} stacks: 4 --> 3
+[61.42] [ (#1)] Casting {SpellID: 9876} (Cost = 236.250, Cast Time = 2.163s, GCD = 1.168s, Effective Time = 2.163s) APL: priority 11
+[61.43] [ (#1)] Gained 59.000 mana from {SpellID: 20355} (5472.330 --> 5531.330) of 6514 total.
+[62.94] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:152.2, AfterAttackerMods:202.6, AfterResistances:202.6, AfterTargetMods:222.8, AfterOutcome:222.8, AfterPostOutcome:222.8
+[62.94] [ (#1)] [Target 1] {SpellID: 24977} tick Hit for 222.816 damage (SpellSchool: 8). (Threat: 222.816)
+[63.27] [ (#1)] Aura faded: {SpellID: 16886}
+[63.59] [ (#1)] Gained 66.570 mana from {OtherID: 2, Tag: 1}, 25.620 of it from regen buffs (5531.330 --> 5597.900) of 6514 total, regenerating from 61.393972s to 63.493972s in 21 ticks from 61.493972s.
+[63.59] [ (#1)] Queueing up {SpellID: 9876} to cast at 1m3.585000001s.
+[63.59] [ (#1)] Completed cast {SpellID: 9876}
+[63.59] [ (#1)] Spent 236.250 mana from {SpellID: 9876} (5597.900 --> 5361.650) of 6514 total.
+[63.59] [ (#1)] [Target 1] {SpellID: 9876} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:1259.4, AfterAttackerMods:1523.9, AfterResistances:1523.9, AfterTargetMods:1676.3, AfterOutcome:1676.3, AfterPostOutcome:1676.3
+[63.59] [ (#1)] [Target 1] {SpellID: 9876} Hit for 1676.319 damage (SpellSchool: 64). (Threat: 1676.319)
+[63.59] [ (#1)] {SpellID: 408255} stacks: 3 --> 2
+[63.59] [ (#1)] Casting {SpellID: 9876} (Cost = 236.250, Cast Time = 2.379s, GCD = 1.427s, Effective Time = 2.379s) APL: priority 11
+[63.59] [ (#1)] Aura gained: {SpellID: 16870}
+[64.35] [Target 1] Aura faded: {SpellID: 9835}
+[64.35] [ (#1)] [Target 1] {SpellID: 9835} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:157.1, AfterAttackerMods:230.0, AfterResistances:230.0, AfterTargetMods:253.0, AfterOutcome:253.0, AfterPostOutcome:253.0
+[64.35] [ (#1)] [Target 1] {SpellID: 9835} tick Hit for 253.027 damage (SpellSchool: 64). (Threat: 253.027)
+[64.94] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:152.2, AfterAttackerMods:202.6, AfterResistances:202.6, AfterTargetMods:222.8, AfterOutcome:222.8, AfterPostOutcome:222.8
+[64.94] [ (#1)] [Target 1] {SpellID: 24977} tick Hit for 222.816 damage (SpellSchool: 8). (Threat: 222.816)
+[65.96] [ (#1)] Gained 76.080 mana from {OtherID: 2, Tag: 1}, 29.280 of it from regen buffs (5361.650 --> 5437.730) of 6514 total, regenerating from 63.493972s to 65.893972s in 24 ticks from 63.593972s.
+[65.96] [ (#1)] Queueing up {SpellID: 9835} to cast at 1m5.964000001s.
+[65.96] [ (#1)] Completed cast {SpellID: 9876}
+[65.96] [ (#1)] [Target 1] {SpellID: 9876} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:1184.3, AfterAttackerMods:1433.0, AfterResistances:1719.6, AfterTargetMods:1891.5, AfterOutcome:1891.5, AfterPostOutcome:1891.5
+[65.96] [ (#1)] [Target 1] {SpellID: 9876} Hit (20% Pierced) for 1891.509 damage (SpellSchool: 64). (Threat: 1891.509)
+[65.96] [ (#1)] {SpellID: 408255} stacks: 2 --> 1
+[65.96] [ (#1)] Aura faded: {SpellID: 16870}
+[65.96] [ (#1)] Casting {SpellID: 9835} (Cost = 281.250, Cast Time = 0s, GCD = 1.427s, Effective Time = 1.427s) APL: priority 9
+[65.96] [ (#1)] Completed cast {SpellID: 9835}
+[65.96] [ (#1)] Spent 281.250 mana from {SpellID: 9835} (5437.730 --> 5156.480) of 6514 total.
+[65.96] [ (#1)] [Target 1] {SpellID: 9835} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:254.5, AfterAttackerMods:338.7, AfterResistances:338.7, AfterTargetMods:372.6, AfterOutcome:372.6, AfterPostOutcome:372.6
+[65.96] [Target 1] Aura gained: {SpellID: 9835}
+[65.96] [ (#1)] [Target 1] {SpellID: 9835} Hit for 372.604 damage (SpellSchool: 64). (Threat: 372.604)
+[65.96] [ (#1)] Casting {ItemID: 260814} (Cost = 0.000, Cast Time = 952ms, GCD = 0s, Effective Time = 952ms) APL: priority 5
+[65.96] [ (#1)] Major cooldown used: {ItemID: 260814}
+[65.97] [ (#1)] Gained 59.000 mana from {SpellID: 20355} (5156.480 --> 5215.480) of 6514 total.
+[66.92] [ (#1)] Completed cast {ItemID: 260814}
+[66.92] [ (#1)] [Target 1] {ItemID: 260814} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 727.0, BaseDamage:401.0, AfterAttackerMods:441.1, AfterResistances:441.1, AfterTargetMods:485.2, AfterOutcome:485.2, AfterPostOutcome:485.2
+[66.94] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:152.2, AfterAttackerMods:202.6, AfterResistances:222.8, AfterTargetMods:245.1, AfterOutcome:245.1, AfterPostOutcome:245.1
+[66.94] [ (#1)] [Target 1] {SpellID: 24977} tick Hit (10% Pierced) for 245.097 damage (SpellSchool: 8). (Threat: 245.097)
+[67.39] [ (#1)] Gained 44.380 mana from {OtherID: 2, Tag: 1}, 17.080 of it from regen buffs (5215.480 --> 5259.860) of 6514 total, regenerating from 65.893972s to 67.293972s in 14 ticks from 65.993972s.
+[67.39] [ (#1)] Casting {SpellID: 9876} (Cost = 236.250, Cast Time = 2.379s, GCD = 1.427s, Effective Time = 2.379s) APL: priority 11
+[68.34] [ (#1)] [Target 1] {ItemID: 260814} Hit for 485.210 damage (SpellSchool: 4). (Threat: 485.210)
+[68.94] [Target 1] Aura faded: {SpellID: 24977}
+[68.94] [Target 1] Dynamic stat change: {"PhysicalHitPercent": 2.000,}
+[68.94] [Target 1] Aura faded: {SpellID: 24977}
+[68.94] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:152.2, AfterAttackerMods:202.6, AfterResistances:222.8, AfterTargetMods:245.1, AfterOutcome:490.2, AfterPostOutcome:490.2
+[68.94] [ (#1)] [Target 1] {SpellID: 24977} tick Crit (10% Pierced) for 490.194 damage (SpellSchool: 8). (Threat: 490.194)
+[68.96] [ (#1)] [Target 1] {SpellID: 9835} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:157.1, AfterAttackerMods:230.0, AfterResistances:230.0, AfterTargetMods:253.0, AfterOutcome:506.1, AfterPostOutcome:506.1
+[68.96] [ (#1)] [Target 1] {SpellID: 9835} tick Crit for 506.054 damage (SpellSchool: 64). (Threat: 506.054)
+[69.77] [ (#1)] Gained 76.080 mana from {OtherID: 2, Tag: 1}, 29.280 of it from regen buffs (5259.860 --> 5335.940) of 6514 total, regenerating from 67.293972s to 69.693972s in 24 ticks from 67.393972s.
+[69.77] [ (#1)] Queueing up {SpellID: 24977} to cast at 1m9.770000001s.
+[69.77] [ (#1)] Completed cast {SpellID: 9876}
+[69.77] [ (#1)] Spent 236.250 mana from {SpellID: 9876} (5335.940 --> 5099.690) of 6514 total.
+[69.77] [ (#1)] [Target 1] {SpellID: 9876} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:1268.6, AfterAttackerMods:1535.0, AfterResistances:1535.0, AfterTargetMods:1688.5, AfterOutcome:1688.5, AfterPostOutcome:1688.5
+[69.77] [ (#1)] [Target 1] {SpellID: 9876} Hit for 1688.509 damage (SpellSchool: 64). (Threat: 1688.509)
+[69.77] [ (#1)] {SpellID: 408255} stacks: 1 --> 0
+[69.77] [ (#1)] Aura faded: {SpellID: 408255}
+[69.77] [ (#1)] Casting {SpellID: 24977} (Cost = 120.000, Cast Time = 0s, GCD = 1.427s, Effective Time = 1.427s) APL: priority 10
+[69.77] [ (#1)] Completed cast {SpellID: 24977}
+[69.77] [ (#1)] Spent 120.000 mana from {SpellID: 24977} (5099.690 --> 4979.690) of 6514 total.
+[69.77] [Target 1] Aura gained: {SpellID: 24977}
+[69.77] [Target 1] Dynamic stat change: {"PhysicalHitPercent": -2.000,}
+[69.77] [Target 1] Aura gained: {SpellID: 24977}
+[69.77] [ (#1)] [Target 1] {SpellID: 24977} Hit for 0.000 damage (SpellSchool: 8). (Threat: 0.000)
+[69.77] [ (#1)] Casting {SpellID: 1307288} (Cost = 0.000, Cast Time = 0s, GCD = 0s, Effective Time = 0s)
+[69.77] [ (#1)] Completed cast {SpellID: 1307288}
+[69.77] [ (#1)] [Target 1] {SpellID: 1307288} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 727.0, BaseDamage:89.0, AfterAttackerMods:97.9, AfterResistances:97.9, AfterTargetMods:107.7, AfterOutcome:107.7, AfterPostOutcome:107.7
+[69.78] [ (#1)] Gained 59.000 mana from {SpellID: 20355} (4979.690 --> 5038.690) of 6514 total.
+[69.78] [ (#1)] Gained 59.000 mana from {SpellID: 20355} (5038.690 --> 5097.690) of 6514 total.
+[70.34] [ (#1)] [Target 1] {SpellID: 1307288} Hit for 107.690 damage (SpellSchool: 32). (Threat: 107.690)
+[71.20] [ (#1)] Gained 47.550 mana from {OtherID: 2, Tag: 1}, 18.300 of it from regen buffs (5097.690 --> 5145.240) of 6514 total, regenerating from 69.693972s to 71.193972s in 15 ticks from 69.793972s.
+[71.20] [ (#1)] Casting {SpellID: 9912} (Cost = 45.000, Cast Time = 1.427s, GCD = 1.427s, Effective Time = 1.427s) APL: priority 12
+[71.77] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:152.2, AfterAttackerMods:202.6, AfterResistances:202.6, AfterTargetMods:222.8, AfterOutcome:222.8, AfterPostOutcome:222.8
+[71.77] [ (#1)] [Target 1] {SpellID: 24977} tick Hit for 222.816 damage (SpellSchool: 8). (Threat: 222.816)
+[71.96] [ (#1)] [Target 1] {SpellID: 9835} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:157.1, AfterAttackerMods:230.0, AfterResistances:230.0, AfterTargetMods:253.0, AfterOutcome:253.0, AfterPostOutcome:253.0
+[71.96] [ (#1)] [Target 1] {SpellID: 9835} tick Hit for 253.027 damage (SpellSchool: 64). (Threat: 253.027)
+[72.62] [ (#1)] Gained 44.380 mana from {OtherID: 2, Tag: 1}, 17.080 of it from regen buffs (5145.240 --> 5189.620) of 6514 total, regenerating from 71.193972s to 72.593972s in 14 ticks from 71.293972s.
+[72.62] [ (#1)] Queueing up {SpellID: 9912} to cast at 1m12.624000001s.
+[72.62] [ (#1)] Completed cast {SpellID: 9912}
+[72.62] [ (#1)] Spent 45.000 mana from {SpellID: 9912} (5189.620 --> 5144.620) of 6514 total.
+[72.62] [ (#1)] [Target 1] {SpellID: 9912} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:553.3, AfterAttackerMods:669.5, AfterResistances:803.4, AfterTargetMods:883.8, AfterOutcome:1767.6, AfterPostOutcome:1767.6
+[72.62] [ (#1)] Aura gained: {SpellID: 408255}
+[72.62] [ (#1)] {SpellID: 408255} stacks: 0 --> 2
+[72.62] [ (#1)] Casting {SpellID: 9912} (Cost = 45.000, Cast Time = 1.427s, GCD = 1.427s, Effective Time = 1.427s) APL: priority 12
+[73.62] [ (#1)] [Target 1] {SpellID: 9912} Crit (20% Pierced) for 1767.582 damage (SpellSchool: 8). (Threat: 1767.582)
+[73.63] [ (#1)] Aura gained: {SpellID: 16886}
+[73.77] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:152.2, AfterAttackerMods:202.6, AfterResistances:202.6, AfterTargetMods:222.8, AfterOutcome:445.6, AfterPostOutcome:445.6
+[73.77] [ (#1)] [Target 1] {SpellID: 24977} tick Crit for 445.631 damage (SpellSchool: 8). (Threat: 445.631)
+[74.05] [ (#1)] Gained 44.380 mana from {OtherID: 2, Tag: 1}, 17.080 of it from regen buffs (5144.620 --> 5189.000) of 6514 total, regenerating from 72.593972s to 73.993972s in 14 ticks from 72.693972s.
+[74.05] [ (#1)] Queueing up {SpellID: 9876} to cast at 1m14.051000001s.
+[74.05] [ (#1)] Completed cast {SpellID: 9912}
+[74.05] [ (#1)] Spent 45.000 mana from {SpellID: 9912} (5189.000 --> 5144.000) of 6514 total.
+[74.05] [ (#1)] [Target 1] {SpellID: 9912} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:528.7, AfterAttackerMods:639.7, AfterResistances:639.7, AfterTargetMods:703.6, AfterOutcome:703.6, AfterPostOutcome:703.6
+[74.05] [ (#1)] Aura refreshed: {SpellID: 408255}
+[74.05] [ (#1)] {SpellID: 408255} stacks: 2 --> 4
+[74.05] [ (#1)] Casting {SpellID: 9876} (Cost = 236.250, Cast Time = 2.163s, GCD = 1.168s, Effective Time = 2.163s) APL: priority 11
+[74.96] [ (#1)] [Target 1] {SpellID: 9835} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:157.1, AfterAttackerMods:230.0, AfterResistances:230.0, AfterTargetMods:253.0, AfterOutcome:506.1, AfterPostOutcome:506.1
+[74.96] [ (#1)] [Target 1] {SpellID: 9835} tick Crit for 506.054 damage (SpellSchool: 64). (Threat: 506.054)
+[75.05] [ (#1)] [Target 1] {SpellID: 9912} Hit for 703.645 damage (SpellSchool: 8). (Threat: 703.645)
+[75.77] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:152.2, AfterAttackerMods:202.6, AfterResistances:222.8, AfterTargetMods:245.1, AfterOutcome:245.1, AfterPostOutcome:245.1
+[75.77] [ (#1)] [Target 1] {SpellID: 24977} tick Hit (10% Pierced) for 245.097 damage (SpellSchool: 8). (Threat: 245.097)
+[76.21] [ (#1)] Gained 69.740 mana from {OtherID: 2, Tag: 1}, 26.840 of it from regen buffs (5144.000 --> 5213.740) of 6514 total, regenerating from 73.993972s to 76.193972s in 22 ticks from 74.093972s.
+[76.21] [ (#1)] Queueing up {SpellID: 9876} to cast at 1m16.214000001s.
+[76.21] [ (#1)] Completed cast {SpellID: 9876}
+[76.21] [ (#1)] Spent 236.250 mana from {SpellID: 9876} (5213.740 --> 4977.490) of 6514 total.
+[76.21] [ (#1)] [Target 1] {SpellID: 9876} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:1228.9, AfterAttackerMods:1487.0, AfterResistances:1487.0, AfterTargetMods:1635.7, AfterOutcome:3271.4, AfterPostOutcome:3271.4
+[76.21] [ (#1)] [Target 1] {SpellID: 9876} Crit for 3271.441 damage (SpellSchool: 64). (Threat: 3271.441)
+[76.21] [ (#1)] Casting {SpellID: 1308131} (Cost = 0.000, Cast Time = 0s, GCD = 0s, Effective Time = 0s)
+[76.21] [ (#1)] Completed cast {SpellID: 1308131}
+[76.21] [ (#1)] [Target 1] {SpellID: 1308131} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:147.0, AfterAttackerMods:177.9, AfterResistances:213.4, AfterTargetMods:234.8, AfterOutcome:234.8, AfterPostOutcome:234.8
+[76.21] [ (#1)] {SpellID: 408255} stacks: 4 --> 3
+[76.21] [ (#1)] Casting {SpellID: 9876} (Cost = 236.250, Cast Time = 2.163s, GCD = 1.168s, Effective Time = 2.163s) APL: priority 11
+[76.22] [ (#1)] Aura refreshed: {SpellID: 16886}
+[76.22] [ (#1)] Gained 59.000 mana from {SpellID: 20355} (4977.490 --> 5036.490) of 6514 total.
+[76.79] [ (#1)] [Target 1] {SpellID: 1308131} Hit (20% Pierced) for 234.788 damage (SpellSchool: 8). (Threat: 234.788)
+[77.77] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:152.2, AfterAttackerMods:202.6, AfterResistances:202.6, AfterTargetMods:222.8, AfterOutcome:222.8, AfterPostOutcome:222.8
+[77.77] [ (#1)] [Target 1] {SpellID: 24977} tick Hit for 222.816 damage (SpellSchool: 8). (Threat: 222.816)
+[77.96] [ (#1)] [Target 1] {SpellID: 9835} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:157.1, AfterAttackerMods:230.0, AfterResistances:230.0, AfterTargetMods:253.0, AfterOutcome:253.0, AfterPostOutcome:253.0
+[77.96] [ (#1)] [Target 1] {SpellID: 9835} tick Hit for 253.027 damage (SpellSchool: 64). (Threat: 253.027)
+[78.38] [ (#1)] Gained 66.570 mana from {OtherID: 2, Tag: 1}, 25.620 of it from regen buffs (5036.490 --> 5103.060) of 6514 total, regenerating from 76.193972s to 78.293972s in 21 ticks from 76.293972s.
+[78.38] [ (#1)] Queueing up {SpellID: 9876} to cast at 1m18.377000001s.
+[78.38] [ (#1)] Completed cast {SpellID: 9876}
+[78.38] [ (#1)] Spent 236.250 mana from {SpellID: 9876} (5103.060 --> 4866.810) of 6514 total.
+[78.38] [ (#1)] [Target 1] {SpellID: 9876} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:1237.5, AfterAttackerMods:1497.3, AfterResistances:1497.3, AfterTargetMods:1647.1, AfterOutcome:1647.1, AfterPostOutcome:1647.1
+[78.38] [ (#1)] [Target 1] {SpellID: 9876} Hit for 1647.051 damage (SpellSchool: 64). (Threat: 1647.051)
+[78.38] [ (#1)] Casting {SpellID: 1308131} (Cost = 0.000, Cast Time = 0s, GCD = 0s, Effective Time = 0s)
+[78.38] [ (#1)] Completed cast {SpellID: 1308131}
+[78.38] [ (#1)] [Target 1] {SpellID: 1308131} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:163.0, AfterAttackerMods:197.2, AfterResistances:197.2, AfterTargetMods:217.0, AfterOutcome:325.4, AfterPostOutcome:325.4
+[78.38] [ (#1)] {SpellID: 408255} stacks: 3 --> 2
+[78.38] [ (#1)] Casting {SpellID: 9876} (Cost = 236.250, Cast Time = 2.163s, GCD = 1.168s, Effective Time = 2.163s) APL: priority 11
+[78.95] [ (#1)] [Target 1] {SpellID: 1308131} Crit for 325.430 damage (SpellSchool: 8). (Threat: 325.430)
+[79.22] [ (#1)] Aura faded: {SpellID: 16886}
+[79.77] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:152.2, AfterAttackerMods:202.6, AfterResistances:202.6, AfterTargetMods:222.8, AfterOutcome:445.6, AfterPostOutcome:445.6
+[79.77] [ (#1)] [Target 1] {SpellID: 24977} tick Crit for 445.631 damage (SpellSchool: 8). (Threat: 445.631)
+[80.54] [ (#1)] Gained 69.740 mana from {OtherID: 2, Tag: 1}, 26.840 of it from regen buffs (4866.810 --> 4936.550) of 6514 total, regenerating from 78.293972s to 80.493972s in 22 ticks from 78.393972s.
+[80.54] [ (#1)] Queueing up {SpellID: 9876} to cast at 1m20.540000001s.
+[80.54] [ (#1)] Completed cast {SpellID: 9876}
+[80.54] [ (#1)] Spent 236.250 mana from {SpellID: 9876} (4936.550 --> 4700.300) of 6514 total.
+[80.54] [ (#1)] [Target 1] {SpellID: 9876} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:1177.6, AfterAttackerMods:1425.0, AfterResistances:1425.0, AfterTargetMods:1567.4, AfterOutcome:1567.4, AfterPostOutcome:1567.4
+[80.54] [ (#1)] [Target 1] {SpellID: 9876} Hit for 1567.448 damage (SpellSchool: 64). (Threat: 1567.448)
+[80.54] [ (#1)] {SpellID: 408255} stacks: 2 --> 1
+[80.54] [ (#1)] Casting {SpellID: 9876} (Cost = 236.250, Cast Time = 2.379s, GCD = 1.427s, Effective Time = 2.379s) APL: priority 11
+[80.55] [ (#1)] Gained 59.000 mana from {SpellID: 20355} (4700.300 --> 4759.300) of 6514 total.
+[80.96] [Target 1] Aura faded: {SpellID: 9835}
+[80.96] [ (#1)] [Target 1] {SpellID: 9835} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:157.1, AfterAttackerMods:230.0, AfterResistances:230.0, AfterTargetMods:253.0, AfterOutcome:253.0, AfterPostOutcome:253.0
+[80.96] [ (#1)] [Target 1] {SpellID: 9835} tick Hit for 253.027 damage (SpellSchool: 64). (Threat: 253.027)
+[81.77] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:152.2, AfterAttackerMods:202.6, AfterResistances:202.6, AfterTargetMods:222.8, AfterOutcome:222.8, AfterPostOutcome:222.8
+[81.77] [ (#1)] [Target 1] {SpellID: 24977} tick Hit for 222.816 damage (SpellSchool: 8). (Threat: 222.816)
+[82.92] [ (#1)] Gained 76.080 mana from {OtherID: 2, Tag: 1}, 29.280 of it from regen buffs (4759.300 --> 4835.380) of 6514 total, regenerating from 80.493972s to 82.893972s in 24 ticks from 80.593972s.
+[82.92] [ (#1)] Queueing up {SpellID: 9835} to cast at 1m22.919000001s.
+[82.92] [ (#1)] Completed cast {SpellID: 9876}
+[82.92] [ (#1)] Spent 236.250 mana from {SpellID: 9876} (4835.380 --> 4599.130) of 6514 total.
+[82.92] [ (#1)] [Target 1] {SpellID: 9876} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:1178.3, AfterAttackerMods:1425.8, AfterResistances:1568.3, AfterTargetMods:1725.2, AfterOutcome:3450.4, AfterPostOutcome:3450.4
+[82.92] [ (#1)] [Target 1] {SpellID: 9876} Crit (10% Pierced) for 3450.369 damage (SpellSchool: 64). (Threat: 3450.369)
+[82.92] [ (#1)] Casting {SpellID: 1308131} (Cost = 0.000, Cast Time = 0s, GCD = 0s, Effective Time = 0s)
+[82.92] [ (#1)] Completed cast {SpellID: 1308131}
+[82.92] [ (#1)] [Target 1] {SpellID: 1308131} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:180.0, AfterAttackerMods:217.8, AfterResistances:217.8, AfterTargetMods:239.6, AfterOutcome:239.6, AfterPostOutcome:239.6
+[82.92] [ (#1)] {SpellID: 408255} stacks: 1 --> 0
+[82.92] [ (#1)] Aura faded: {SpellID: 408255}
+[82.92] [ (#1)] Casting {SpellID: 9835} (Cost = 281.250, Cast Time = 0s, GCD = 1.427s, Effective Time = 1.427s) APL: priority 9
+[82.92] [ (#1)] Completed cast {SpellID: 9835}
+[82.92] [ (#1)] Spent 281.250 mana from {SpellID: 9835} (4599.130 --> 4317.880) of 6514 total.
+[82.92] [ (#1)] [Target 1] {SpellID: 9835} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:243.5, AfterAttackerMods:324.1, AfterResistances:356.5, AfterTargetMods:392.1, AfterOutcome:392.1, AfterPostOutcome:392.1
+[82.92] [Target 1] Aura gained: {SpellID: 9835}
+[82.92] [ (#1)] [Target 1] {SpellID: 9835} Hit (10% Pierced) for 392.106 damage (SpellSchool: 64). (Threat: 392.106)
+[82.93] [ (#1)] Aura gained: {SpellID: 16886}
+[82.93] [ (#1)] Gained 59.000 mana from {SpellID: 20355} (4317.880 --> 4376.880) of 6514 total.
+[82.93] [ (#1)] Gained 59.000 mana from {SpellID: 20355} (4376.880 --> 4435.880) of 6514 total.
+[83.49] [ (#1)] [Target 1] {SpellID: 1308131} Hit for 239.580 damage (SpellSchool: 8). (Threat: 239.580)
+[83.77] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:152.2, AfterAttackerMods:202.6, AfterResistances:202.6, AfterTargetMods:222.8, AfterOutcome:222.8, AfterPostOutcome:222.8
+[83.77] [ (#1)] [Target 1] {SpellID: 24977} tick Hit for 222.816 damage (SpellSchool: 8). (Threat: 222.816)
+[84.35] [ (#1)] Gained 44.380 mana from {OtherID: 2, Tag: 1}, 17.080 of it from regen buffs (4435.880 --> 4480.260) of 6514 total, regenerating from 82.893972s to 84.293972s in 14 ticks from 82.993972s.
+[84.35] [ (#1)] Casting {SpellID: 9912} (Cost = 45.000, Cast Time = 1.298s, GCD = 1.168s, Effective Time = 1.298s) APL: priority 12
+[85.64] [ (#1)] Gained 41.210 mana from {OtherID: 2, Tag: 1}, 15.860 of it from regen buffs (4480.260 --> 4521.470) of 6514 total, regenerating from 84.293972s to 85.593972s in 13 ticks from 84.393972s.
+[85.64] [ (#1)] Queueing up {SpellID: 9912} to cast at 1m25.644000001s.
+[85.64] [ (#1)] Completed cast {SpellID: 9912}
+[85.64] [ (#1)] Spent 45.000 mana from {SpellID: 9912} (4521.470 --> 4476.470) of 6514 total.
+[85.64] [ (#1)] [Target 1] {SpellID: 9912} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:519.2, AfterAttackerMods:628.3, AfterResistances:628.3, AfterTargetMods:691.1, AfterOutcome:691.1, AfterPostOutcome:691.1
+[85.64] [ (#1)] Aura gained: {SpellID: 408255}
+[85.64] [ (#1)] {SpellID: 408255} stacks: 0 --> 2
+[85.64] [ (#1)] Casting {SpellID: 9912} (Cost = 45.000, Cast Time = 1.298s, GCD = 1.168s, Effective Time = 1.298s) APL: priority 12
+[85.77] [Target 1] Aura faded: {SpellID: 24977}
+[85.77] [Target 1] Dynamic stat change: {"PhysicalHitPercent": 2.000,}
+[85.77] [Target 1] Aura faded: {SpellID: 24977}
+[85.77] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:152.2, AfterAttackerMods:202.6, AfterResistances:222.8, AfterTargetMods:245.1, AfterOutcome:245.1, AfterPostOutcome:245.1
+[85.77] [ (#1)] [Target 1] {SpellID: 24977} tick Hit (10% Pierced) for 245.097 damage (SpellSchool: 8). (Threat: 245.097)
+[85.92] [ (#1)] [Target 1] {SpellID: 9835} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:157.1, AfterAttackerMods:230.0, AfterResistances:230.0, AfterTargetMods:253.0, AfterOutcome:253.0, AfterPostOutcome:253.0
+[85.92] [ (#1)] [Target 1] {SpellID: 9835} tick Hit for 253.027 damage (SpellSchool: 64). (Threat: 253.027)
+[85.93] [ (#1)] Aura faded: {SpellID: 16886}
+[86.64] [ (#1)] [Target 1] {SpellID: 9912} Hit for 691.112 damage (SpellSchool: 8). (Threat: 691.112)
+[86.94] [ (#1)] Gained 41.210 mana from {OtherID: 2, Tag: 1}, 15.860 of it from regen buffs (4476.470 --> 4517.680) of 6514 total, regenerating from 85.593972s to 86.893972s in 13 ticks from 85.693972s.
+[86.94] [ (#1)] Queueing up {SpellID: 24977} to cast at 1m26.942000001s.
+[86.94] [ (#1)] Completed cast {SpellID: 9912}
+[86.94] [ (#1)] Spent 45.000 mana from {SpellID: 9912} (4517.680 --> 4472.680) of 6514 total.
+[86.94] [ (#1)] [Target 1] {SpellID: 9912} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:520.4, AfterAttackerMods:629.7, AfterResistances:629.7, AfterTargetMods:692.6, AfterOutcome:692.6, AfterPostOutcome:692.6
+[86.94] [ (#1)] Aura refreshed: {SpellID: 408255}
+[86.94] [ (#1)] {SpellID: 408255} stacks: 2 --> 4
+[86.94] [ (#1)] Casting {SpellID: 24977} (Cost = 120.000, Cast Time = 0s, GCD = 1.427s, Effective Time = 1.427s) APL: priority 10
+[86.94] [ (#1)] Completed cast {SpellID: 24977}
+[86.94] [ (#1)] Spent 120.000 mana from {SpellID: 24977} (4472.680 --> 4352.680) of 6514 total.
+[86.94] [Target 1] Aura gained: {SpellID: 24977}
+[86.94] [Target 1] Dynamic stat change: {"PhysicalHitPercent": -2.000,}
+[86.94] [Target 1] Aura gained: {SpellID: 24977}
+[86.94] [ (#1)] [Target 1] {SpellID: 24977} Hit for 0.000 damage (SpellSchool: 8). (Threat: 0.000)
+[86.95] [ (#1)] Gained 59.000 mana from {SpellID: 20355} (4352.680 --> 4411.680) of 6514 total.
+[87.94] [ (#1)] [Target 1] {SpellID: 9912} Hit for 692.633 damage (SpellSchool: 8). (Threat: 692.633)
+[88.37] [ (#1)] Gained 44.380 mana from {OtherID: 2, Tag: 1}, 17.080 of it from regen buffs (4411.680 --> 4456.060) of 6514 total, regenerating from 86.893972s to 88.293972s in 14 ticks from 86.993972s.
+[88.37] [ (#1)] Casting {SpellID: 9876} (Cost = 236.250, Cast Time = 2.379s, GCD = 1.427s, Effective Time = 2.379s) APL: priority 11
+[88.92] [ (#1)] [Target 1] {SpellID: 9835} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:157.1, AfterAttackerMods:230.0, AfterResistances:230.0, AfterTargetMods:253.0, AfterOutcome:253.0, AfterPostOutcome:253.0
+[88.92] [ (#1)] [Target 1] {SpellID: 9835} tick Hit for 253.027 damage (SpellSchool: 64). (Threat: 253.027)
+[88.94] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:152.2, AfterAttackerMods:202.6, AfterResistances:202.6, AfterTargetMods:222.8, AfterOutcome:222.8, AfterPostOutcome:222.8
+[88.94] [ (#1)] [Target 1] {SpellID: 24977} tick Hit for 222.816 damage (SpellSchool: 8). (Threat: 222.816)
+[90.75] [ (#1)] Gained 76.080 mana from {OtherID: 2, Tag: 1}, 29.280 of it from regen buffs (4456.060 --> 4532.140) of 6514 total, regenerating from 88.293972s to 90.693972s in 24 ticks from 88.393972s.
+[90.75] [ (#1)] Queueing up {SpellID: 9876} to cast at 1m30.748000001s.
+[90.75] [ (#1)] Completed cast {SpellID: 9876}
+[90.75] [ (#1)] Spent 236.250 mana from {SpellID: 9876} (4532.140 --> 4295.890) of 6514 total.
+[90.75] [ (#1)] [Target 1] {SpellID: 9876} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:1186.0, AfterAttackerMods:1435.1, AfterResistances:1435.1, AfterTargetMods:1578.6, AfterOutcome:1578.6, AfterPostOutcome:1578.6
+[90.75] [ (#1)] [Target 1] {SpellID: 9876} Hit for 1578.607 damage (SpellSchool: 64). (Threat: 1578.607)
+[90.75] [ (#1)] {SpellID: 408255} stacks: 4 --> 3
+[90.75] [ (#1)] Casting {SpellID: 9876} (Cost = 236.250, Cast Time = 2.379s, GCD = 1.427s, Effective Time = 2.379s) APL: priority 11
+[90.76] [ (#1)] Gained 59.000 mana from {SpellID: 20355} (4295.890 --> 4354.890) of 6514 total.
+[90.94] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:152.2, AfterAttackerMods:202.6, AfterResistances:202.6, AfterTargetMods:222.8, AfterOutcome:222.8, AfterPostOutcome:222.8
+[90.94] [ (#1)] [Target 1] {SpellID: 24977} tick Hit for 222.816 damage (SpellSchool: 8). (Threat: 222.816)
+[91.92] [ (#1)] [Target 1] {SpellID: 9835} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:157.1, AfterAttackerMods:230.0, AfterResistances:230.0, AfterTargetMods:253.0, AfterOutcome:506.1, AfterPostOutcome:506.1
+[91.92] [ (#1)] [Target 1] {SpellID: 9835} tick Crit for 506.054 damage (SpellSchool: 64). (Threat: 506.054)
+[92.94] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:152.2, AfterAttackerMods:202.6, AfterResistances:202.6, AfterTargetMods:222.8, AfterOutcome:222.8, AfterPostOutcome:222.8
+[92.94] [ (#1)] [Target 1] {SpellID: 24977} tick Hit for 222.816 damage (SpellSchool: 8). (Threat: 222.816)
+[93.13] [ (#1)] Gained 76.080 mana from {OtherID: 2, Tag: 1}, 29.280 of it from regen buffs (4354.890 --> 4430.970) of 6514 total, regenerating from 90.693972s to 93.093972s in 24 ticks from 90.793972s.
+[93.13] [ (#1)] Queueing up {SpellID: 9876} to cast at 1m33.127000001s.
+[93.13] [ (#1)] Completed cast {SpellID: 9876}
+[93.13] [ (#1)] Spent 236.250 mana from {SpellID: 9876} (4430.970 --> 4194.720) of 6514 total.
+[93.13] [ (#1)] [Target 1] {SpellID: 9876} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:1260.0, AfterAttackerMods:1524.6, AfterResistances:1524.6, AfterTargetMods:1677.0, AfterOutcome:3354.1, AfterPostOutcome:3354.1
+[93.13] [ (#1)] [Target 1] {SpellID: 9876} Crit for 3354.088 damage (SpellSchool: 64). (Threat: 3354.088)
+[93.13] [ (#1)] {SpellID: 408255} stacks: 3 --> 2
+[93.13] [ (#1)] Casting {SpellID: 9876} (Cost = 236.250, Cast Time = 2.379s, GCD = 1.427s, Effective Time = 2.379s) APL: priority 11
+[93.14] [ (#1)] Aura gained: {SpellID: 16886}
+[94.92] [ (#1)] [Target 1] {SpellID: 9835} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:157.1, AfterAttackerMods:230.0, AfterResistances:230.0, AfterTargetMods:253.0, AfterOutcome:253.0, AfterPostOutcome:253.0
+[94.92] [ (#1)] [Target 1] {SpellID: 9835} tick Hit for 253.027 damage (SpellSchool: 64). (Threat: 253.027)
+[94.94] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:152.2, AfterAttackerMods:202.6, AfterResistances:202.6, AfterTargetMods:222.8, AfterOutcome:222.8, AfterPostOutcome:222.8
+[94.94] [ (#1)] [Target 1] {SpellID: 24977} tick Hit for 222.816 damage (SpellSchool: 8). (Threat: 222.816)
+[95.51] [ (#1)] Gained 76.080 mana from {OtherID: 2, Tag: 1}, 29.280 of it from regen buffs (4194.720 --> 4270.800) of 6514 total, regenerating from 93.093972s to 95.493972s in 24 ticks from 93.193972s.
+[95.51] [ (#1)] Queueing up {SpellID: 9876} to cast at 1m35.506000001s.
+[95.51] [ (#1)] Completed cast {SpellID: 9876}
+[95.51] [ (#1)] Spent 236.250 mana from {SpellID: 9876} (4270.800 --> 4034.550) of 6514 total.
+[95.51] [ (#1)] [Target 1] {SpellID: 9876} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:1172.5, AfterAttackerMods:1418.7, AfterResistances:1418.7, AfterTargetMods:1560.6, AfterOutcome:1560.6, AfterPostOutcome:1560.6
+[95.51] [ (#1)] [Target 1] {SpellID: 9876} Hit for 1560.624 damage (SpellSchool: 64). (Threat: 1560.624)
+[95.51] [ (#1)] {SpellID: 408255} stacks: 2 --> 1
+[95.51] [ (#1)] Casting {SpellID: 9876} (Cost = 236.250, Cast Time = 2.163s, GCD = 1.168s, Effective Time = 2.163s) APL: priority 11
+[96.14] [ (#1)] Aura faded: {SpellID: 16886}
+[96.94] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:152.2, AfterAttackerMods:202.6, AfterResistances:202.6, AfterTargetMods:222.8, AfterOutcome:222.8, AfterPostOutcome:222.8
+[96.94] [ (#1)] [Target 1] {SpellID: 24977} tick Hit for 222.816 damage (SpellSchool: 8). (Threat: 222.816)
+[97.67] [ (#1)] Gained 66.570 mana from {OtherID: 2, Tag: 1}, 25.620 of it from regen buffs (4034.550 --> 4101.120) of 6514 total, regenerating from 95.493972s to 97.593972s in 21 ticks from 95.593972s.
+[97.67] [ (#1)] Queueing up {SpellID: 9912} to cast at 1m37.669000001s.
+[97.67] [ (#1)] Completed cast {SpellID: 9876}
+[97.67] [ (#1)] Spent 236.250 mana from {SpellID: 9876} (4101.120 --> 3864.870) of 6514 total.
+[97.67] [ (#1)] [Target 1] {SpellID: 9876} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:1248.7, AfterAttackerMods:1510.9, AfterResistances:1510.9, AfterTargetMods:1662.0, AfterOutcome:1662.0, AfterPostOutcome:1662.0
+[97.67] [ (#1)] [Target 1] {SpellID: 9876} Hit for 1661.988 damage (SpellSchool: 64). (Threat: 1661.988)
+[97.67] [ (#1)] {SpellID: 408255} stacks: 1 --> 0
+[97.67] [ (#1)] Aura faded: {SpellID: 408255}
+[97.67] [ (#1)] Casting {SpellID: 9912} (Cost = 45.000, Cast Time = 1.427s, GCD = 1.427s, Effective Time = 1.427s) APL: priority 12
+[97.68] [ (#1)] Gained 59.000 mana from {SpellID: 20355} (3864.870 --> 3923.870) of 6514 total.
+[97.92] [Target 1] Aura faded: {SpellID: 9835}
+[97.92] [ (#1)] [Target 1] {SpellID: 9835} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:157.1, AfterAttackerMods:230.0, AfterResistances:230.0, AfterTargetMods:253.0, AfterOutcome:253.0, AfterPostOutcome:253.0
+[97.92] [ (#1)] [Target 1] {SpellID: 9835} tick Hit for 253.027 damage (SpellSchool: 64). (Threat: 253.027)
+[98.94] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:152.2, AfterAttackerMods:202.6, AfterResistances:202.6, AfterTargetMods:222.8, AfterOutcome:222.8, AfterPostOutcome:222.8
+[98.94] [ (#1)] [Target 1] {SpellID: 24977} tick Hit for 222.816 damage (SpellSchool: 8). (Threat: 222.816)
+[99.10] [ (#1)] Gained 47.550 mana from {OtherID: 2, Tag: 1}, 18.300 of it from regen buffs (3923.870 --> 3971.420) of 6514 total, regenerating from 97.593972s to 99.093972s in 15 ticks from 97.693972s.
+[99.10] [ (#1)] Queueing up {SpellID: 9835} to cast at 1m39.096000001s.
+[99.10] [ (#1)] Completed cast {SpellID: 9912}
+[99.10] [ (#1)] Spent 45.000 mana from {SpellID: 9912} (3971.420 --> 3926.420) of 6514 total.
+[99.10] [ (#1)] [Target 1] {SpellID: 9912} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:556.0, AfterAttackerMods:672.8, AfterResistances:672.8, AfterTargetMods:740.0, AfterOutcome:740.0, AfterPostOutcome:740.0
+[99.10] [ (#1)] Aura gained: {SpellID: 408255}
+[99.10] [ (#1)] {SpellID: 408255} stacks: 0 --> 2
+[99.10] [ (#1)] Casting {SpellID: 9835} (Cost = 281.250, Cast Time = 0s, GCD = 1.427s, Effective Time = 1.427s) APL: priority 9
+[99.10] [ (#1)] Completed cast {SpellID: 9835}
+[99.10] [ (#1)] Spent 281.250 mana from {SpellID: 9835} (3926.420 --> 3645.170) of 6514 total.
+[99.10] [ (#1)] [Target 1] {SpellID: 9835} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:254.3, AfterAttackerMods:338.4, AfterResistances:338.4, AfterTargetMods:372.3, AfterOutcome:372.3, AfterPostOutcome:372.3
+[99.10] [Target 1] Aura gained: {SpellID: 9835}
+[99.10] [ (#1)] [Target 1] {SpellID: 9835} Hit for 372.251 damage (SpellSchool: 64). (Threat: 372.251)
+[99.11] [ (#1)] Gained 59.000 mana from {SpellID: 20355} (3645.170 --> 3704.170) of 6514 total.
+[100.10] [ (#1)] [Target 1] {SpellID: 9912} Hit for 740.026 damage (SpellSchool: 8). (Threat: 740.026)
+[100.52] [ (#1)] Gained 44.380 mana from {OtherID: 2, Tag: 1}, 17.080 of it from regen buffs (3704.170 --> 3748.550) of 6514 total, regenerating from 99.093972s to 100.493972s in 14 ticks from 99.193972s.
+[100.52] [ (#1)] Casting {SpellID: 9876} (Cost = 236.250, Cast Time = 2.379s, GCD = 1.427s, Effective Time = 2.379s) APL: priority 11
+[100.94] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:152.2, AfterAttackerMods:202.6, AfterResistances:202.6, AfterTargetMods:222.8, AfterOutcome:222.8, AfterPostOutcome:222.8
+[100.94] [ (#1)] [Target 1] {SpellID: 24977} tick Hit for 222.816 damage (SpellSchool: 8). (Threat: 222.816)
+[102.10] [ (#1)] [Target 1] {SpellID: 9835} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:157.1, AfterAttackerMods:230.0, AfterResistances:230.0, AfterTargetMods:253.0, AfterOutcome:253.0, AfterPostOutcome:253.0
+[102.10] [ (#1)] [Target 1] {SpellID: 9835} tick Hit for 253.027 damage (SpellSchool: 64). (Threat: 253.027)
+[102.90] [ (#1)] Gained 76.080 mana from {OtherID: 2, Tag: 1}, 29.280 of it from regen buffs (3748.550 --> 3824.630) of 6514 total, regenerating from 100.493972s to 102.893972s in 24 ticks from 100.593972s.
+[102.90] [ (#1)] Queueing up {SpellID: 9876} to cast at 1m42.902000001s.
+[102.90] [ (#1)] Completed cast {SpellID: 9876}
+[102.90] [ (#1)] Spent 236.250 mana from {SpellID: 9876} (3824.630 --> 3588.380) of 6514 total.
+[102.90] [ (#1)] [Target 1] {SpellID: 9876} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:1302.9, AfterAttackerMods:1576.5, AfterResistances:1576.5, AfterTargetMods:1734.1, AfterOutcome:1734.1, AfterPostOutcome:1734.1
+[102.90] [ (#1)] [Target 1] {SpellID: 9876} Hit for 1734.107 damage (SpellSchool: 64). (Threat: 1734.107)
+[102.90] [ (#1)] {SpellID: 408255} stacks: 2 --> 1
+[102.90] [ (#1)] Casting {SpellID: 9876} (Cost = 236.250, Cast Time = 2.379s, GCD = 1.427s, Effective Time = 2.379s) APL: priority 11
+[102.91] [ (#1)] Aura gained: {SpellID: 16870}
+[102.94] [Target 1] Aura faded: {SpellID: 24977}
+[102.94] [Target 1] Dynamic stat change: {"PhysicalHitPercent": 2.000,}
+[102.94] [Target 1] Aura faded: {SpellID: 24977}
+[102.94] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:152.2, AfterAttackerMods:202.6, AfterResistances:202.6, AfterTargetMods:222.8, AfterOutcome:222.8, AfterPostOutcome:222.8
+[102.94] [ (#1)] [Target 1] {SpellID: 24977} tick Hit for 222.816 damage (SpellSchool: 8). (Threat: 222.816)
+[105.10] [ (#1)] [Target 1] {SpellID: 9835} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:157.1, AfterAttackerMods:230.0, AfterResistances:230.0, AfterTargetMods:253.0, AfterOutcome:253.0, AfterPostOutcome:253.0
+[105.10] [ (#1)] [Target 1] {SpellID: 9835} tick Hit for 253.027 damage (SpellSchool: 64). (Threat: 253.027)
+[105.28] [ (#1)] Gained 72.910 mana from {OtherID: 2, Tag: 1}, 28.060 of it from regen buffs (3588.380 --> 3661.290) of 6514 total, regenerating from 102.893972s to 105.193972s in 23 ticks from 102.993972s.
+[105.28] [ (#1)] Queueing up {SpellID: 24977} to cast at 1m45.281000001s.
+[105.28] [ (#1)] Completed cast {SpellID: 9876}
+[105.28] [ (#1)] [Target 1] {SpellID: 9876} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:1151.4, AfterAttackerMods:1393.2, AfterResistances:1393.2, AfterTargetMods:1532.5, AfterOutcome:3065.1, AfterPostOutcome:3065.1
+[105.28] [ (#1)] [Target 1] {SpellID: 9876} Crit for 3065.070 damage (SpellSchool: 64). (Threat: 3065.070)
+[105.28] [ (#1)] {SpellID: 408255} stacks: 1 --> 0
+[105.28] [ (#1)] Aura faded: {SpellID: 408255}
+[105.28] [ (#1)] Aura faded: {SpellID: 16870}
+[105.28] [ (#1)] Casting {SpellID: 24977} (Cost = 120.000, Cast Time = 0s, GCD = 1.427s, Effective Time = 1.427s) APL: priority 10
+[105.28] [ (#1)] Completed cast {SpellID: 24977}
+[105.28] [ (#1)] Spent 120.000 mana from {SpellID: 24977} (3661.290 --> 3541.290) of 6514 total.
+[105.28] [Target 1] Aura gained: {SpellID: 24977}
+[105.28] [Target 1] Dynamic stat change: {"PhysicalHitPercent": -2.000,}
+[105.28] [Target 1] Aura gained: {SpellID: 24977}
+[105.28] [ (#1)] [Target 1] {SpellID: 24977} Hit for 0.000 damage (SpellSchool: 8). (Threat: 0.000)
+[105.29] [ (#1)] Aura gained: {SpellID: 16886}
+[105.29] [ (#1)] Gained 59.000 mana from {SpellID: 20355} (3541.290 --> 3600.290) of 6514 total.
+[105.29] [ (#1)] Gained 59.000 mana from {SpellID: 20355} (3600.290 --> 3659.290) of 6514 total.
+[106.71] [ (#1)] Gained 47.550 mana from {OtherID: 2, Tag: 1}, 18.300 of it from regen buffs (3659.290 --> 3706.840) of 6514 total, regenerating from 105.193972s to 106.693972s in 15 ticks from 105.293972s.
+[106.71] [ (#1)] Casting {SpellID: 9912} (Cost = 45.000, Cast Time = 1.298s, GCD = 1.168s, Effective Time = 1.298s) APL: priority 12
+[107.28] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:152.2, AfterAttackerMods:202.6, AfterResistances:243.1, AfterTargetMods:267.4, AfterOutcome:534.8, AfterPostOutcome:534.8
+[107.28] [ (#1)] [Target 1] {SpellID: 24977} tick Crit (20% Pierced) for 534.757 damage (SpellSchool: 8). (Threat: 534.757)
+[108.01] [ (#1)] Gained 41.210 mana from {OtherID: 2, Tag: 1}, 15.860 of it from regen buffs (3706.840 --> 3748.050) of 6514 total, regenerating from 106.693972s to 107.993972s in 13 ticks from 106.793972s.
+[108.01] [ (#1)] Queueing up {SpellID: 9912} to cast at 1m48.006000001s.
+[108.01] [ (#1)] Completed cast {SpellID: 9912}
+[108.01] [ (#1)] Spent 45.000 mana from {SpellID: 9912} (3748.050 --> 3703.050) of 6514 total.
+[108.01] [ (#1)] [Target 1] {SpellID: 9912} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:549.7, AfterAttackerMods:665.1, AfterResistances:665.1, AfterTargetMods:731.6, AfterOutcome:731.6, AfterPostOutcome:731.6
+[108.01] [ (#1)] Aura gained: {SpellID: 408255}
+[108.01] [ (#1)] {SpellID: 408255} stacks: 0 --> 2
+[108.01] [ (#1)] Casting {SpellID: 9912} (Cost = 45.000, Cast Time = 1.298s, GCD = 1.168s, Effective Time = 1.298s) APL: priority 12
+[108.10] [ (#1)] [Target 1] {SpellID: 9835} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:157.1, AfterAttackerMods:230.0, AfterResistances:230.0, AfterTargetMods:253.0, AfterOutcome:253.0, AfterPostOutcome:253.0
+[108.10] [ (#1)] [Target 1] {SpellID: 9835} tick Hit for 253.027 damage (SpellSchool: 64). (Threat: 253.027)
+[108.29] [ (#1)] Aura faded: {SpellID: 16886}
+[109.01] [ (#1)] [Target 1] {SpellID: 9912} Hit for 731.617 damage (SpellSchool: 8). (Threat: 731.617)
+[109.02] [ (#1)] Gained 31.700 mana from {OtherID: 2, Tag: 1}, 12.200 of it from regen buffs (3703.050 --> 3734.750) of 6514 total, regenerating from 107.993972s to 108.993972s in 10 ticks from 108.093972s.
+[109.02] [ (#1)] Gained 59.000 mana from {SpellID: 20355} (3734.750 --> 3793.750) of 6514 total.
+[109.28] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:152.2, AfterAttackerMods:202.6, AfterResistances:202.6, AfterTargetMods:222.8, AfterOutcome:445.6, AfterPostOutcome:445.6
+[109.28] [ (#1)] [Target 1] {SpellID: 24977} tick Crit for 445.631 damage (SpellSchool: 8). (Threat: 445.631)
+[109.30] [ (#1)] Gained 9.510 mana from {OtherID: 2, Tag: 1}, 3.660 of it from regen buffs (3793.750 --> 3803.260) of 6514 total, regenerating from 108.993972s to 109.293972s in 3 ticks from 109.093972s.
+[109.30] [ (#1)] Queueing up {SpellID: 9876} to cast at 1m49.304000001s.
+[109.30] [ (#1)] Completed cast {SpellID: 9912}
+[109.30] [ (#1)] Spent 45.000 mana from {SpellID: 9912} (3803.260 --> 3758.260) of 6514 total.
+[109.30] [ (#1)] [Target 1] {SpellID: 9912} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:560.0, AfterAttackerMods:677.6, AfterResistances:677.6, AfterTargetMods:745.4, AfterOutcome:1490.7, AfterPostOutcome:1490.7
+[109.30] [ (#1)] Aura refreshed: {SpellID: 408255}
+[109.30] [ (#1)] {SpellID: 408255} stacks: 2 --> 4
+[109.30] [ (#1)] Casting {SpellID: 9876} (Cost = 236.250, Cast Time = 2.379s, GCD = 1.427s, Effective Time = 2.379s) APL: priority 11
+[110.30] [ (#1)] [Target 1] {SpellID: 9912} Crit for 1490.737 damage (SpellSchool: 8). (Threat: 1490.737)
+[110.31] [ (#1)] Aura gained: {SpellID: 16886}
+[110.31] [ (#1)] Gained 31.700 mana from {OtherID: 2, Tag: 1}, 12.200 of it from regen buffs (3758.260 --> 3789.960) of 6514 total, regenerating from 109.293972s to 110.293972s in 10 ticks from 109.393972s.
+[110.31] [ (#1)] Gained 59.000 mana from {SpellID: 20355} (3789.960 --> 3848.960) of 6514 total.
+[111.10] [ (#1)] [Target 1] {SpellID: 9835} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:157.1, AfterAttackerMods:230.0, AfterResistances:230.0, AfterTargetMods:253.0, AfterOutcome:506.1, AfterPostOutcome:506.1
+[111.10] [ (#1)] [Target 1] {SpellID: 9835} tick Crit for 506.054 damage (SpellSchool: 64). (Threat: 506.054)
+[111.28] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:152.2, AfterAttackerMods:202.6, AfterResistances:202.6, AfterTargetMods:222.8, AfterOutcome:445.6, AfterPostOutcome:445.6
+[111.28] [ (#1)] [Target 1] {SpellID: 24977} tick Crit for 445.631 damage (SpellSchool: 8). (Threat: 445.631)
+[111.68] [ (#1)] Gained 41.210 mana from {OtherID: 2, Tag: 1}, 15.860 of it from regen buffs (3848.960 --> 3890.170) of 6514 total, regenerating from 110.293972s to 111.593972s in 13 ticks from 110.393972s.
+[111.68] [ (#1)] Queueing up {SpellID: 9876} to cast at 1m51.683000001s.
+[111.68] [ (#1)] Completed cast {SpellID: 9876}
+[111.68] [ (#1)] Spent 236.250 mana from {SpellID: 9876} (3890.170 --> 3653.920) of 6514 total.
+[111.68] [ (#1)] [Target 1] {SpellID: 9876} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:1191.2, AfterAttackerMods:1441.4, AfterResistances:1441.4, AfterTargetMods:1585.5, AfterOutcome:1585.5, AfterPostOutcome:1585.5
+[111.68] [ (#1)] [Target 1] {SpellID: 9876} Hit for 1585.492 damage (SpellSchool: 64). (Threat: 1585.492)
+[111.68] [ (#1)] {SpellID: 408255} stacks: 4 --> 3
+[111.68] [ (#1)] Casting {SpellID: 9876} (Cost = 236.250, Cast Time = 2.163s, GCD = 1.168s, Effective Time = 2.163s) APL: priority 11
+[111.69] [ (#1)] Gained 59.000 mana from {SpellID: 20355} (3653.920 --> 3712.920) of 6514 total.
+[113.28] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:152.2, AfterAttackerMods:202.6, AfterResistances:243.1, AfterTargetMods:267.4, AfterOutcome:534.8, AfterPostOutcome:534.8
+[113.28] [ (#1)] [Target 1] {SpellID: 24977} tick Crit (20% Pierced) for 534.757 damage (SpellSchool: 8). (Threat: 534.757)
+[113.31] [ (#1)] Aura faded: {SpellID: 16886}
+[113.85] [ (#1)] Gained 69.740 mana from {OtherID: 2, Tag: 1}, 26.840 of it from regen buffs (3712.920 --> 3782.660) of 6514 total, regenerating from 111.593972s to 113.793972s in 22 ticks from 111.693972s.
+[113.85] [ (#1)] Queueing up {SpellID: 9876} to cast at 1m53.846000001s.
+[113.85] [ (#1)] Completed cast {SpellID: 9876}
+[113.85] [ (#1)] Spent 236.250 mana from {SpellID: 9876} (3782.660 --> 3546.410) of 6514 total.
+[113.85] [ (#1)] [Target 1] {SpellID: 9876} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:1245.5, AfterAttackerMods:1507.1, AfterResistances:1507.1, AfterTargetMods:1657.8, AfterOutcome:1657.8, AfterPostOutcome:1657.8
+[113.85] [ (#1)] [Target 1] {SpellID: 9876} Hit for 1657.785 damage (SpellSchool: 64). (Threat: 1657.785)
+[113.85] [ (#1)] {SpellID: 408255} stacks: 3 --> 2
+[113.85] [ (#1)] Casting {SpellID: 9876} (Cost = 236.250, Cast Time = 2.379s, GCD = 1.427s, Effective Time = 2.379s) APL: priority 11
+[113.86] [ (#1)] Gained 59.000 mana from {SpellID: 20355} (3546.410 --> 3605.410) of 6514 total.
+[114.10] [Target 1] Aura faded: {SpellID: 9835}
+[114.10] [ (#1)] [Target 1] {SpellID: 9835} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:157.1, AfterAttackerMods:230.0, AfterResistances:230.0, AfterTargetMods:253.0, AfterOutcome:253.0, AfterPostOutcome:253.0
+[114.10] [ (#1)] [Target 1] {SpellID: 9835} tick Hit for 253.027 damage (SpellSchool: 64). (Threat: 253.027)
+[115.28] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:152.2, AfterAttackerMods:202.6, AfterResistances:202.6, AfterTargetMods:222.8, AfterOutcome:445.6, AfterPostOutcome:445.6
+[115.28] [ (#1)] [Target 1] {SpellID: 24977} tick Crit for 445.631 damage (SpellSchool: 8). (Threat: 445.631)
+[116.22] [ (#1)] Gained 76.080 mana from {OtherID: 2, Tag: 1}, 29.280 of it from regen buffs (3605.410 --> 3681.490) of 6514 total, regenerating from 113.793972s to 116.193972s in 24 ticks from 113.893972s.
+[116.22] [ (#1)] Queueing up {SpellID: 9835} to cast at 1m56.225000001s.
+[116.22] [ (#1)] Completed cast {SpellID: 9876}
+[116.22] [ (#1)] Spent 236.250 mana from {SpellID: 9876} (3681.490 --> 3445.240) of 6514 total.
+[116.22] [ (#1)] [Target 1] {SpellID: 9876} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:1223.1, AfterAttackerMods:1479.9, AfterResistances:1479.9, AfterTargetMods:1627.9, AfterOutcome:1627.9, AfterPostOutcome:1627.9
+[116.22] [ (#1)] [Target 1] {SpellID: 9876} Hit for 1627.882 damage (SpellSchool: 64). (Threat: 1627.882)
+[116.22] [ (#1)] {SpellID: 408255} stacks: 2 --> 1
+[116.22] [ (#1)] Casting {SpellID: 9835} (Cost = 281.250, Cast Time = 0s, GCD = 1.427s, Effective Time = 1.427s) APL: priority 9
+[116.22] [ (#1)] Completed cast {SpellID: 9835}
+[116.22] [ (#1)] Spent 281.250 mana from {SpellID: 9835} (3445.240 --> 3163.990) of 6514 total.
+[116.22] [ (#1)] [Target 1] {SpellID: 9835} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:250.4, AfterAttackerMods:333.3, AfterResistances:366.6, AfterTargetMods:403.3, AfterOutcome:403.3, AfterPostOutcome:403.3
+[116.22] [Target 1] Aura gained: {SpellID: 9835}
+[116.22] [ (#1)] [Target 1] {SpellID: 9835} Hit (10% Pierced) for 403.290 damage (SpellSchool: 64). (Threat: 403.290)
+[116.23] [ (#1)] Gained 59.000 mana from {SpellID: 20355} (3163.990 --> 3222.990) of 6514 total.
+[116.23] [ (#1)] Aura gained: {SpellID: 16870}
+[117.28] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:152.2, AfterAttackerMods:202.6, AfterResistances:222.8, AfterTargetMods:245.1, AfterOutcome:245.1, AfterPostOutcome:245.1
+[117.28] [ (#1)] [Target 1] {SpellID: 24977} tick Hit (10% Pierced) for 245.097 damage (SpellSchool: 8). (Threat: 245.097)
+[117.65] [ (#1)] Gained 44.380 mana from {OtherID: 2, Tag: 1}, 17.080 of it from regen buffs (3222.990 --> 3267.370) of 6514 total, regenerating from 116.193972s to 117.593972s in 14 ticks from 116.293972s.
+[117.65] [ (#1)] Casting {SpellID: 9876} (Cost = 0.000, Cast Time = 2.379s, GCD = 1.427s, Effective Time = 2.379s) APL: priority 11
+[119.22] [ (#1)] [Target 1] {SpellID: 9835} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:157.1, AfterAttackerMods:230.0, AfterResistances:230.0, AfterTargetMods:253.0, AfterOutcome:506.1, AfterPostOutcome:506.1
+[119.22] [ (#1)] [Target 1] {SpellID: 9835} tick Crit for 506.054 damage (SpellSchool: 64). (Threat: 506.054)
+[119.28] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:152.2, AfterAttackerMods:202.6, AfterResistances:222.8, AfterTargetMods:245.1, AfterOutcome:245.1, AfterPostOutcome:245.1
+[119.28] [ (#1)] [Target 1] {SpellID: 24977} tick Hit (10% Pierced) for 245.097 damage (SpellSchool: 8). (Threat: 245.097)
+[120.03] [ (#1)] Gained 76.080 mana from {OtherID: 2, Tag: 1}, 29.280 of it from regen buffs (3267.370 --> 3343.450) of 6514 total, regenerating from 117.593972s to 119.993972s in 24 ticks from 117.693972s.
+[120.03] [ (#1)] Queueing up {SpellID: 9912} to cast at 2m0.031000001s.
+[120.03] [ (#1)] Completed cast {SpellID: 9876}
+[120.03] [ (#1)] [Target 1] {SpellID: 9876} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:1231.2, AfterAttackerMods:1489.7, AfterResistances:1489.7, AfterTargetMods:1638.7, AfterOutcome:1638.7, AfterPostOutcome:1638.7
+[120.03] [ (#1)] [Target 1] {SpellID: 9876} Hit for 1638.723 damage (SpellSchool: 64). (Threat: 1638.723)
+[120.03] [ (#1)] Casting {SpellID: 1307288} (Cost = 0.000, Cast Time = 0s, GCD = 0s, Effective Time = 0s)
+[120.03] [ (#1)] Completed cast {SpellID: 1307288}
+[120.03] [ (#1)] [Target 1] {SpellID: 1307288} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 727.0, BaseDamage:94.0, AfterAttackerMods:103.4, AfterResistances:103.4, AfterTargetMods:113.7, AfterOutcome:113.7, AfterPostOutcome:113.7
+[120.03] [ (#1)] {SpellID: 408255} stacks: 1 --> 0
+[120.03] [ (#1)] Aura faded: {SpellID: 408255}
+[120.03] [ (#1)] Aura faded: {SpellID: 16870}
+[120.03] [ (#1)] Casting {SpellID: 9912} (Cost = 45.000, Cast Time = 1.427s, GCD = 1.427s, Effective Time = 1.427s) APL: priority 12
+[120.04] [ (#1)] Gained 59.000 mana from {SpellID: 20355} (3343.450 --> 3402.450) of 6514 total.
+[120.60] [ (#1)] [Target 1] {SpellID: 1307288} Hit for 113.740 damage (SpellSchool: 32). (Threat: 113.740)
+[121.28] [Target 1] Aura faded: {SpellID: 24977}
+[121.28] [Target 1] Dynamic stat change: {"PhysicalHitPercent": 2.000,}
+[121.28] [Target 1] Aura faded: {SpellID: 24977}
+[121.28] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:152.2, AfterAttackerMods:202.6, AfterResistances:202.6, AfterTargetMods:222.8, AfterOutcome:222.8, AfterPostOutcome:222.8
+[121.28] [ (#1)] [Target 1] {SpellID: 24977} tick Hit for 222.816 damage (SpellSchool: 8). (Threat: 222.816)
+[121.46] [ (#1)] Gained 39.024 mana from {OtherID: 2, Tag: 1}, 15.019 of it from regen buffs (3402.450 --> 3441.474) of 6514 total, regenerating from 119.993972s to 121.225000s in 13 ticks from 120.093972s.
+[121.46] [ (#1)] Gained 7.975 mana from {OtherID: 2, Tag: 2}, 2.061 of it from regen buffs (3441.474 --> 3449.449) of 6514 total, regenerating from 121.225000s to 121.393972s in 2 ticks from 121.293972s.
+[121.46] [ (#1)] Queueing up {SpellID: 24977} to cast at 2m1.458000001s.
+[121.46] [ (#1)] Completed cast {SpellID: 9912}
+[121.46] [ (#1)] Gained 3.022 mana from {OtherID: 2, Tag: 2}, 0.781 of it from regen buffs (3449.449 --> 3452.471) of 6514 total, regenerating from 121.393972s to 121.458000s in 1 ticks from 121.493972s.
+[121.46] [ (#1)] Spent 45.000 mana from {SpellID: 9912} (3452.471 --> 3407.471) of 6514 total.
+[121.46] [ (#1)] [Target 1] {SpellID: 9912} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:519.3, AfterAttackerMods:628.3, AfterResistances:754.0, AfterTargetMods:829.4, AfterOutcome:1658.7, AfterPostOutcome:1658.7
+[121.46] [ (#1)] Aura gained: {SpellID: 408255}
+[121.46] [ (#1)] {SpellID: 408255} stacks: 0 --> 2
+[121.46] [ (#1)] Casting {ItemID: 13444} (Cost = 0.000, Cast Time = 0s, GCD = 0s, Effective Time = 0s) APL: priority 1
+[121.46] [ (#1)] Completed cast {ItemID: 13444}
+[121.46] [ (#1)] Gained 1668.000 mana from {ItemID: 13444} (3407.471 --> 5075.471) of 6514 total.
+[121.46] [ (#1)] Casting {SpellID: 24977} (Cost = 120.000, Cast Time = 0s, GCD = 1.427s, Effective Time = 1.427s) APL: priority 10
+[121.46] [ (#1)] Completed cast {SpellID: 24977}
+[121.46] [ (#1)] Spent 120.000 mana from {SpellID: 24977} (5075.471 --> 4955.471) of 6514 total.
+[121.46] [Target 1] Aura gained: {SpellID: 24977}
+[121.46] [Target 1] Dynamic stat change: {"PhysicalHitPercent": -2.000,}
+[121.46] [Target 1] Aura gained: {SpellID: 24977}
+[121.46] [ (#1)] [Target 1] {SpellID: 24977} Hit for 0.000 damage (SpellSchool: 8). (Threat: 0.000)
+[121.47] [ (#1)] Gained 59.000 mana from {SpellID: 20355} (4955.471 --> 5014.471) of 6514 total.
+[122.22] [ (#1)] [Target 1] {SpellID: 9835} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:157.1, AfterAttackerMods:230.0, AfterResistances:230.0, AfterTargetMods:253.0, AfterOutcome:506.1, AfterPostOutcome:506.1
+[122.22] [ (#1)] [Target 1] {SpellID: 9835} tick Crit for 506.054 damage (SpellSchool: 64). (Threat: 506.054)
+[122.46] [ (#1)] [Target 1] {SpellID: 9912} Crit (20% Pierced) for 1658.723 damage (SpellSchool: 8). (Threat: 1658.723)
+[122.47] [ (#1)] Aura gained: {SpellID: 16886}
+[122.89] [ (#1)] Gained 42.350 mana from {OtherID: 2, Tag: 1}, 16.299 of it from regen buffs (5014.471 --> 5056.821) of 6514 total, regenerating from 121.458000s to 122.793972s in 14 ticks from 121.493972s.
+[122.89] [ (#1)] Casting {SpellID: 9876} (Cost = 236.250, Cast Time = 2.163s, GCD = 1.168s, Effective Time = 2.163s) APL: priority 11
+[123.46] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:152.2, AfterAttackerMods:202.6, AfterResistances:202.6, AfterTargetMods:222.8, AfterOutcome:222.8, AfterPostOutcome:222.8
+[123.46] [ (#1)] [Target 1] {SpellID: 24977} tick Hit for 222.816 damage (SpellSchool: 8). (Threat: 222.816)
+[125.05] [ (#1)] Gained 69.740 mana from {OtherID: 2, Tag: 1}, 26.840 of it from regen buffs (5056.821 --> 5126.561) of 6514 total, regenerating from 122.793972s to 124.993972s in 22 ticks from 122.893972s.
+[125.05] [ (#1)] Queueing up {SpellID: 9876} to cast at 2m5.048000001s.
+[125.05] [ (#1)] Completed cast {SpellID: 9876}
+[125.05] [ (#1)] Spent 236.250 mana from {SpellID: 9876} (5126.561 --> 4890.311) of 6514 total.
+[125.05] [ (#1)] [Target 1] {SpellID: 9876} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:1205.9, AfterAttackerMods:1459.1, AfterResistances:1459.1, AfterTargetMods:1605.0, AfterOutcome:3210.0, AfterPostOutcome:3210.0
+[125.05] [ (#1)] [Target 1] {SpellID: 9876} Crit for 3209.974 damage (SpellSchool: 64). (Threat: 3209.974)
+[125.05] [ (#1)] {SpellID: 408255} stacks: 2 --> 1
+[125.05] [ (#1)] Casting {SpellID: 9876} (Cost = 236.250, Cast Time = 2.163s, GCD = 1.168s, Effective Time = 2.163s) APL: priority 11
+[125.06] [ (#1)] Aura refreshed: {SpellID: 16886}
+[125.06] [ (#1)] Gained 59.000 mana from {SpellID: 20355} (4890.311 --> 4949.311) of 6514 total.
+[125.22] [ (#1)] [Target 1] {SpellID: 9835} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:157.1, AfterAttackerMods:230.0, AfterResistances:230.0, AfterTargetMods:253.0, AfterOutcome:253.0, AfterPostOutcome:253.0
+[125.22] [ (#1)] [Target 1] {SpellID: 9835} tick Hit for 253.027 damage (SpellSchool: 64). (Threat: 253.027)
+[125.46] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:152.2, AfterAttackerMods:202.6, AfterResistances:202.6, AfterTargetMods:222.8, AfterOutcome:222.8, AfterPostOutcome:222.8
+[125.46] [ (#1)] [Target 1] {SpellID: 24977} tick Hit for 222.816 damage (SpellSchool: 8). (Threat: 222.816)
+[127.21] [ (#1)] Gained 69.740 mana from {OtherID: 2, Tag: 1}, 26.840 of it from regen buffs (4949.311 --> 5019.051) of 6514 total, regenerating from 124.993972s to 127.193972s in 22 ticks from 125.093972s.
+[127.21] [ (#1)] Queueing up {SpellID: 9912} to cast at 2m7.211000001s.
+[127.21] [ (#1)] Completed cast {SpellID: 9876}
+[127.21] [ (#1)] Spent 236.250 mana from {SpellID: 9876} (5019.051 --> 4782.801) of 6514 total.
+[127.21] [ (#1)] [Target 1] {SpellID: 9876} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:1285.1, AfterAttackerMods:1555.0, AfterResistances:1555.0, AfterTargetMods:1710.5, AfterOutcome:1710.5, AfterPostOutcome:1710.5
+[127.21] [ (#1)] [Target 1] {SpellID: 9876} Hit for 1710.494 damage (SpellSchool: 64). (Threat: 1710.494)
+[127.21] [ (#1)] {SpellID: 408255} stacks: 1 --> 0
+[127.21] [ (#1)] Aura faded: {SpellID: 408255}
+[127.21] [ (#1)] Casting {SpellID: 9912} (Cost = 45.000, Cast Time = 1.298s, GCD = 1.168s, Effective Time = 1.298s) APL: priority 12
+[127.46] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:152.2, AfterAttackerMods:202.6, AfterResistances:202.6, AfterTargetMods:222.8, AfterOutcome:222.8, AfterPostOutcome:222.8
+[127.46] [ (#1)] [Target 1] {SpellID: 24977} tick Hit for 222.816 damage (SpellSchool: 8). (Threat: 222.816)
+[128.06] [ (#1)] Aura faded: {SpellID: 16886}
+[128.22] [ (#1)] [Target 1] {SpellID: 9835} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:157.1, AfterAttackerMods:230.0, AfterResistances:230.0, AfterTargetMods:253.0, AfterOutcome:506.1, AfterPostOutcome:506.1
+[128.22] [ (#1)] [Target 1] {SpellID: 9835} tick Crit for 506.054 damage (SpellSchool: 64). (Threat: 506.054)
+[128.51] [ (#1)] Gained 41.210 mana from {OtherID: 2, Tag: 1}, 15.860 of it from regen buffs (4782.801 --> 4824.011) of 6514 total, regenerating from 127.193972s to 128.493972s in 13 ticks from 127.293972s.
+[128.51] [ (#1)] Queueing up {SpellID: 9912} to cast at 2m8.509000001s.
+[128.51] [ (#1)] Completed cast {SpellID: 9912}
+[128.51] [ (#1)] Spent 45.000 mana from {SpellID: 9912} (4824.011 --> 4779.011) of 6514 total.
+[128.51] [ (#1)] [Target 1] {SpellID: 9912} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:549.5, AfterAttackerMods:664.9, AfterResistances:731.3, AfterTargetMods:804.5, AfterOutcome:804.5, AfterPostOutcome:804.5
+[128.51] [ (#1)] Aura gained: {SpellID: 408255}
+[128.51] [ (#1)] {SpellID: 408255} stacks: 0 --> 2
+[128.51] [ (#1)] Casting {SpellID: 9912} (Cost = 45.000, Cast Time = 1.427s, GCD = 1.427s, Effective Time = 1.427s) APL: priority 12
+[129.46] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:152.2, AfterAttackerMods:202.6, AfterResistances:202.6, AfterTargetMods:222.8, AfterOutcome:445.6, AfterPostOutcome:445.6
+[129.46] [ (#1)] [Target 1] {SpellID: 24977} tick Crit for 445.631 damage (SpellSchool: 8). (Threat: 445.631)
+[129.51] [ (#1)] [Target 1] {SpellID: 9912} Hit (10% Pierced) for 804.476 damage (SpellSchool: 8). (Threat: 804.476)
+[129.52] [ (#1)] Gained 31.700 mana from {OtherID: 2, Tag: 1}, 12.200 of it from regen buffs (4779.011 --> 4810.711) of 6514 total, regenerating from 128.493972s to 129.493972s in 10 ticks from 128.593972s.
+[129.52] [ (#1)] Gained 59.000 mana from {SpellID: 20355} (4810.711 --> 4869.711) of 6514 total.
+[129.94] [ (#1)] Gained 12.680 mana from {OtherID: 2, Tag: 1}, 4.880 of it from regen buffs (4869.711 --> 4882.391) of 6514 total, regenerating from 129.493972s to 129.893972s in 4 ticks from 129.593972s.
+[129.94] [ (#1)] Queueing up {SpellID: 9876} to cast at 2m9.936000001s.
+[129.94] [ (#1)] Completed cast {SpellID: 9912}
+[129.94] [ (#1)] Spent 45.000 mana from {SpellID: 9912} (4882.391 --> 4837.391) of 6514 total.
+[129.94] [ (#1)] [Target 1] {SpellID: 9912} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:536.2, AfterAttackerMods:648.8, AfterResistances:648.8, AfterTargetMods:713.7, AfterOutcome:713.7, AfterPostOutcome:713.7
+[129.94] [ (#1)] Aura refreshed: {SpellID: 408255}
+[129.94] [ (#1)] {SpellID: 408255} stacks: 2 --> 4
+[129.94] [ (#1)] Casting {SpellID: 9876} (Cost = 236.250, Cast Time = 2.379s, GCD = 1.427s, Effective Time = 2.379s) APL: priority 11
+[130.94] [ (#1)] [Target 1] {SpellID: 9912} Hit for 713.686 damage (SpellSchool: 8). (Threat: 713.686)
+[130.95] [ (#1)] Gained 31.700 mana from {OtherID: 2, Tag: 1}, 12.200 of it from regen buffs (4837.391 --> 4869.091) of 6514 total, regenerating from 129.893972s to 130.893972s in 10 ticks from 129.993972s.
+[130.95] [ (#1)] Gained 59.000 mana from {SpellID: 20355} (4869.091 --> 4928.091) of 6514 total.
+[131.22] [Target 1] Aura faded: {SpellID: 9835}
+[131.22] [ (#1)] [Target 1] {SpellID: 9835} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:157.1, AfterAttackerMods:230.0, AfterResistances:230.0, AfterTargetMods:253.0, AfterOutcome:253.0, AfterPostOutcome:253.0
+[131.22] [ (#1)] [Target 1] {SpellID: 9835} tick Hit for 253.027 damage (SpellSchool: 64). (Threat: 253.027)
+[131.46] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:152.2, AfterAttackerMods:202.6, AfterResistances:202.6, AfterTargetMods:222.8, AfterOutcome:222.8, AfterPostOutcome:222.8
+[131.46] [ (#1)] [Target 1] {SpellID: 24977} tick Hit for 222.816 damage (SpellSchool: 8). (Threat: 222.816)
+[132.31] [ (#1)] Gained 44.380 mana from {OtherID: 2, Tag: 1}, 17.080 of it from regen buffs (4928.091 --> 4972.471) of 6514 total, regenerating from 130.893972s to 132.293972s in 14 ticks from 130.993972s.
+[132.31] [ (#1)] Queueing up {SpellID: 9835} to cast at 2m12.315000001s.
+[132.31] [ (#1)] Completed cast {SpellID: 9876}
+[132.31] [ (#1)] Spent 236.250 mana from {SpellID: 9876} (4972.471 --> 4736.221) of 6514 total.
+[132.31] [ (#1)] [Target 1] {SpellID: 9876} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:1187.8, AfterAttackerMods:1437.2, AfterResistances:1437.2, AfterTargetMods:1580.9, AfterOutcome:3161.9, AfterPostOutcome:3161.9
+[132.31] [ (#1)] [Target 1] {SpellID: 9876} Crit for 3161.890 damage (SpellSchool: 64). (Threat: 3161.890)
+[132.31] [ (#1)] {SpellID: 408255} stacks: 4 --> 3
+[132.31] [ (#1)] Casting {SpellID: 9835} (Cost = 281.250, Cast Time = 0s, GCD = 1.427s, Effective Time = 1.427s) APL: priority 9
+[132.31] [ (#1)] Completed cast {SpellID: 9835}
+[132.31] [ (#1)] Spent 281.250 mana from {SpellID: 9835} (4736.221 --> 4454.971) of 6514 total.
+[132.31] [ (#1)] [Target 1] {SpellID: 9835} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:255.7, AfterAttackerMods:340.3, AfterResistances:340.3, AfterTargetMods:374.4, AfterOutcome:374.4, AfterPostOutcome:374.4
+[132.31] [Target 1] Aura gained: {SpellID: 9835}
+[132.31] [ (#1)] [Target 1] {SpellID: 9835} Hit for 374.385 damage (SpellSchool: 64). (Threat: 374.385)
+[132.31] [ (#1)] Casting {ItemID: 260814} (Cost = 0.000, Cast Time = 952ms, GCD = 0s, Effective Time = 952ms) APL: priority 5
+[132.31] [ (#1)] Major cooldown used: {ItemID: 260814}
+[132.32] [ (#1)] Aura gained: {SpellID: 16886}
+[132.32] [ (#1)] Gained 59.000 mana from {SpellID: 20355} (4454.971 --> 4513.971) of 6514 total.
+[132.32] [ (#1)] Aura gained: {SpellID: 16870}
+[133.27] [ (#1)] Completed cast {ItemID: 260814}
+[133.27] [ (#1)] [Target 1] {ItemID: 260814} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 727.0, BaseDamage:372.0, AfterAttackerMods:409.2, AfterResistances:409.2, AfterTargetMods:450.1, AfterOutcome:450.1, AfterPostOutcome:450.1
+[133.46] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:152.2, AfterAttackerMods:202.6, AfterResistances:202.6, AfterTargetMods:222.8, AfterOutcome:222.8, AfterPostOutcome:222.8
+[133.46] [ (#1)] [Target 1] {SpellID: 24977} tick Hit for 222.816 damage (SpellSchool: 8). (Threat: 222.816)
+[133.74] [ (#1)] Gained 44.380 mana from {OtherID: 2, Tag: 1}, 17.080 of it from regen buffs (4513.971 --> 4558.351) of 6514 total, regenerating from 132.293972s to 133.693972s in 14 ticks from 132.393972s.
+[133.74] [ (#1)] Casting {SpellID: 9876} (Cost = 0.000, Cast Time = 2.163s, GCD = 1.168s, Effective Time = 2.163s) APL: priority 11
+[134.70] [ (#1)] [Target 1] {ItemID: 260814} Hit for 450.120 damage (SpellSchool: 4). (Threat: 450.120)
+[135.31] [ (#1)] [Target 1] {SpellID: 9835} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:157.1, AfterAttackerMods:230.0, AfterResistances:230.0, AfterTargetMods:253.0, AfterOutcome:253.0, AfterPostOutcome:253.0
+[135.31] [ (#1)] [Target 1] {SpellID: 9835} tick Hit for 253.027 damage (SpellSchool: 64). (Threat: 253.027)
+[135.32] [ (#1)] Aura faded: {SpellID: 16886}
+[135.46] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:152.2, AfterAttackerMods:202.6, AfterResistances:202.6, AfterTargetMods:222.8, AfterOutcome:222.8, AfterPostOutcome:222.8
+[135.46] [ (#1)] [Target 1] {SpellID: 24977} tick Hit for 222.816 damage (SpellSchool: 8). (Threat: 222.816)
+[135.91] [ (#1)] Gained 69.740 mana from {OtherID: 2, Tag: 1}, 26.840 of it from regen buffs (4558.351 --> 4628.091) of 6514 total, regenerating from 133.693972s to 135.893972s in 22 ticks from 133.793972s.
+[135.91] [ (#1)] Queueing up {SpellID: 9876} to cast at 2m15.905000001s.
+[135.91] [ (#1)] Completed cast {SpellID: 9876}
+[135.91] [ (#1)] [Target 1] {SpellID: 9876} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:1255.5, AfterAttackerMods:1519.1, AfterResistances:1519.1, AfterTargetMods:1671.0, AfterOutcome:1671.0, AfterPostOutcome:1671.0
+[135.91] [ (#1)] [Target 1] {SpellID: 9876} Hit for 1671.017 damage (SpellSchool: 64). (Threat: 1671.017)
+[135.91] [ (#1)] {SpellID: 408255} stacks: 3 --> 2
+[135.91] [ (#1)] Aura faded: {SpellID: 16870}
+[135.91] [ (#1)] Casting {SpellID: 9876} (Cost = 236.250, Cast Time = 2.379s, GCD = 1.427s, Effective Time = 2.379s) APL: priority 11
+[135.91] [ (#1)] Gained 59.000 mana from {SpellID: 20355} (4628.091 --> 4687.091) of 6514 total.
+[137.46] [Target 1] Aura faded: {SpellID: 24977}
+[137.46] [Target 1] Dynamic stat change: {"PhysicalHitPercent": 2.000,}
+[137.46] [Target 1] Aura faded: {SpellID: 24977}
+[137.46] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:152.2, AfterAttackerMods:202.6, AfterResistances:202.6, AfterTargetMods:222.8, AfterOutcome:222.8, AfterPostOutcome:222.8
+[137.46] [ (#1)] [Target 1] {SpellID: 24977} tick Hit for 222.816 damage (SpellSchool: 8). (Threat: 222.816)
+[138.28] [ (#1)] Gained 45.047 mana from {OtherID: 2, Tag: 1}, 17.337 of it from regen buffs (4687.091 --> 4732.138) of 6514 total, regenerating from 135.893972s to 137.315000s in 15 ticks from 135.993972s.
+[138.28] [ (#1)] Gained 41.487 mana from {OtherID: 2, Tag: 2}, 10.723 of it from regen buffs (4732.138 --> 4773.626) of 6514 total, regenerating from 137.315000s to 138.193972s in 9 ticks from 137.393972s.
+[138.28] [ (#1)] Queueing up {SpellID: 24977} to cast at 2m18.284000001s.
+[138.28] [ (#1)] Completed cast {SpellID: 9876}
+[138.28] [ (#1)] Gained 4.249 mana from {OtherID: 2, Tag: 2}, 1.098 of it from regen buffs (4773.626 --> 4777.875) of 6514 total, regenerating from 138.193972s to 138.284000s in 1 ticks from 138.293972s.
+[138.28] [ (#1)] Spent 236.250 mana from {SpellID: 9876} (4777.875 --> 4541.625) of 6514 total.
+[138.28] [ (#1)] [Target 1] {SpellID: 9876} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:1193.3, AfterAttackerMods:1443.9, AfterResistances:1443.9, AfterTargetMods:1588.2, AfterOutcome:1588.2, AfterPostOutcome:1588.2
+[138.28] [ (#1)] [Target 1] {SpellID: 9876} Hit for 1588.244 damage (SpellSchool: 64). (Threat: 1588.244)
+[138.28] [ (#1)] {SpellID: 408255} stacks: 2 --> 1
+[138.28] [ (#1)] Casting {SpellID: 24977} (Cost = 120.000, Cast Time = 0s, GCD = 1.427s, Effective Time = 1.427s) APL: priority 10
+[138.28] [ (#1)] Completed cast {SpellID: 24977}
+[138.28] [ (#1)] Spent 120.000 mana from {SpellID: 24977} (4541.625 --> 4421.625) of 6514 total.
+[138.28] [Target 1] Aura gained: {SpellID: 24977}
+[138.28] [Target 1] Dynamic stat change: {"PhysicalHitPercent": -2.000,}
+[138.28] [Target 1] Aura gained: {SpellID: 24977}
+[138.28] [ (#1)] [Target 1] {SpellID: 24977} Hit for 0.000 damage (SpellSchool: 8). (Threat: 0.000)
+[138.29] [ (#1)] Gained 0.316 mana from {OtherID: 2, Tag: 1}, 0.122 of it from regen buffs (4421.625 --> 4421.941) of 6514 total, regenerating from 138.284000s to 138.293972s in 1 ticks from 138.293972s.
+[138.29] [ (#1)] Gained 59.000 mana from {SpellID: 20355} (4421.941 --> 4480.941) of 6514 total.
+[138.29] [ (#1)] Gained 59.000 mana from {SpellID: 20355} (4480.941 --> 4539.941) of 6514 total.
+[138.31] [ (#1)] [Target 1] {SpellID: 9835} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:157.1, AfterAttackerMods:230.0, AfterResistances:230.0, AfterTargetMods:253.0, AfterOutcome:506.1, AfterPostOutcome:506.1
+[138.31] [ (#1)] [Target 1] {SpellID: 9835} tick Crit for 506.054 damage (SpellSchool: 64). (Threat: 506.054)
+[139.71] [ (#1)] Gained 44.380 mana from {OtherID: 2, Tag: 1}, 17.080 of it from regen buffs (4539.941 --> 4584.321) of 6514 total, regenerating from 138.293972s to 139.693972s in 14 ticks from 138.393972s.
+[139.71] [ (#1)] Casting {SpellID: 9876} (Cost = 236.250, Cast Time = 2.379s, GCD = 1.427s, Effective Time = 2.379s) APL: priority 11
+[140.28] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:152.2, AfterAttackerMods:202.6, AfterResistances:202.6, AfterTargetMods:222.8, AfterOutcome:445.6, AfterPostOutcome:445.6
+[140.28] [ (#1)] [Target 1] {SpellID: 24977} tick Crit for 445.631 damage (SpellSchool: 8). (Threat: 445.631)
+[141.31] [ (#1)] [Target 1] {SpellID: 9835} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:157.1, AfterAttackerMods:230.0, AfterResistances:230.0, AfterTargetMods:253.0, AfterOutcome:253.0, AfterPostOutcome:253.0
+[141.31] [ (#1)] [Target 1] {SpellID: 9835} tick Hit for 253.027 damage (SpellSchool: 64). (Threat: 253.027)
+[142.09] [ (#1)] Gained 72.910 mana from {OtherID: 2, Tag: 1}, 28.060 of it from regen buffs (4584.321 --> 4657.231) of 6514 total, regenerating from 139.693972s to 141.993972s in 23 ticks from 139.793972s.
+[142.09] [ (#1)] Queueing up {SpellID: 9912} to cast at 2m22.090000001s.
+[142.09] [ (#1)] Completed cast {SpellID: 9876}
+[142.09] [ (#1)] Spent 236.250 mana from {SpellID: 9876} (4657.231 --> 4420.981) of 6514 total.
+[142.09] [ (#1)] [Target 1] {SpellID: 9876} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:1261.2, AfterAttackerMods:1526.1, AfterResistances:1526.1, AfterTargetMods:1678.7, AfterOutcome:3357.4, AfterPostOutcome:3357.4
+[142.09] [ (#1)] [Target 1] {SpellID: 9876} Crit for 3357.444 damage (SpellSchool: 64). (Threat: 3357.444)
+[142.09] [ (#1)] Casting {SpellID: 1307288} (Cost = 0.000, Cast Time = 0s, GCD = 0s, Effective Time = 0s)
+[142.09] [ (#1)] Completed cast {SpellID: 1307288}
+[142.09] [ (#1)] [Target 1] {SpellID: 1307288} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 727.0, BaseDamage:111.0, AfterAttackerMods:122.1, AfterResistances:134.3, AfterTargetMods:147.7, AfterOutcome:221.6, AfterPostOutcome:221.6
+[142.09] [ (#1)] {SpellID: 408255} stacks: 1 --> 0
+[142.09] [ (#1)] Aura faded: {SpellID: 408255}
+[142.09] [ (#1)] Casting {SpellID: 9912} (Cost = 45.000, Cast Time = 1.427s, GCD = 1.427s, Effective Time = 1.427s) APL: priority 12
+[142.10] [ (#1)] Aura gained: {SpellID: 16886}
+[142.10] [ (#1)] Gained 3.170 mana from {OtherID: 2, Tag: 1}, 1.220 of it from regen buffs (4420.981 --> 4424.151) of 6514 total, regenerating from 141.993972s to 142.093972s in 1 ticks from 142.093972s.
+[142.10] [ (#1)] Gained 59.000 mana from {SpellID: 20355} (4424.151 --> 4483.151) of 6514 total.
+[142.28] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:152.2, AfterAttackerMods:202.6, AfterResistances:202.6, AfterTargetMods:222.8, AfterOutcome:222.8, AfterPostOutcome:222.8
+[142.28] [ (#1)] [Target 1] {SpellID: 24977} tick Hit for 222.816 damage (SpellSchool: 8). (Threat: 222.816)
+[142.66] [ (#1)] [Target 1] {SpellID: 1307288} Crit (10% Pierced) for 221.612 damage (SpellSchool: 32). (Threat: 221.612)
+[143.52] [ (#1)] Gained 44.380 mana from {OtherID: 2, Tag: 1}, 17.080 of it from regen buffs (4483.151 --> 4527.531) of 6514 total, regenerating from 142.093972s to 143.493972s in 14 ticks from 142.193972s.
+[143.52] [ (#1)] Queueing up {SpellID: 9912} to cast at 2m23.517000001s.
+[143.52] [ (#1)] Completed cast {SpellID: 9912}
+[143.52] [ (#1)] Spent 45.000 mana from {SpellID: 9912} (4527.531 --> 4482.531) of 6514 total.
+[143.52] [ (#1)] [Target 1] {SpellID: 9912} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:514.8, AfterAttackerMods:622.9, AfterResistances:747.5, AfterTargetMods:822.2, AfterOutcome:822.2, AfterPostOutcome:822.2
+[143.52] [ (#1)] Aura gained: {SpellID: 408255}
+[143.52] [ (#1)] {SpellID: 408255} stacks: 0 --> 2
+[143.52] [ (#1)] Casting {SpellID: 9912} (Cost = 45.000, Cast Time = 1.298s, GCD = 1.168s, Effective Time = 1.298s) APL: priority 12
+[144.28] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:152.2, AfterAttackerMods:202.6, AfterResistances:202.6, AfterTargetMods:222.8, AfterOutcome:222.8, AfterPostOutcome:222.8
+[144.28] [ (#1)] [Target 1] {SpellID: 24977} tick Hit for 222.816 damage (SpellSchool: 8). (Threat: 222.816)
+[144.31] [ (#1)] [Target 1] {SpellID: 9835} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:157.1, AfterAttackerMods:230.0, AfterResistances:230.0, AfterTargetMods:253.0, AfterOutcome:253.0, AfterPostOutcome:253.0
+[144.31] [ (#1)] [Target 1] {SpellID: 9835} tick Hit for 253.027 damage (SpellSchool: 64). (Threat: 253.027)
+[144.52] [ (#1)] [Target 1] {SpellID: 9912} Hit (20% Pierced) for 822.228 damage (SpellSchool: 8). (Threat: 822.228)
+[144.81] [ (#1)] Gained 41.210 mana from {OtherID: 2, Tag: 1}, 15.860 of it from regen buffs (4482.531 --> 4523.741) of 6514 total, regenerating from 143.493972s to 144.793972s in 13 ticks from 143.593972s.
+[144.81] [ (#1)] Queueing up {SpellID: 9876} to cast at 2m24.815000001s.
+[144.81] [ (#1)] Completed cast {SpellID: 9912}
+[144.81] [ (#1)] Spent 45.000 mana from {SpellID: 9912} (4523.741 --> 4478.741) of 6514 total.
+[144.81] [ (#1)] [Target 1] {SpellID: 9912} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:519.6, AfterAttackerMods:628.7, AfterResistances:754.4, AfterTargetMods:829.9, AfterOutcome:1659.7, AfterPostOutcome:1659.7
+[144.81] [ (#1)] Aura refreshed: {SpellID: 408255}
+[144.81] [ (#1)] {SpellID: 408255} stacks: 2 --> 4
+[144.81] [ (#1)] Casting {SpellID: 9876} (Cost = 236.250, Cast Time = 2.163s, GCD = 1.168s, Effective Time = 2.163s) APL: priority 11
+[145.10] [ (#1)] Aura faded: {SpellID: 16886}
+[145.81] [ (#1)] [Target 1] {SpellID: 9912} Crit (20% Pierced) for 1659.749 damage (SpellSchool: 8). (Threat: 1659.749)
+[145.82] [ (#1)] Aura gained: {SpellID: 16886}
+[145.82] [ (#1)] Gained 31.700 mana from {OtherID: 2, Tag: 1}, 12.200 of it from regen buffs (4478.741 --> 4510.441) of 6514 total, regenerating from 144.793972s to 145.793972s in 10 ticks from 144.893972s.
+[145.82] [ (#1)] Gained 59.000 mana from {SpellID: 20355} (4510.441 --> 4569.441) of 6514 total.
+[146.28] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:152.2, AfterAttackerMods:202.6, AfterResistances:202.6, AfterTargetMods:222.8, AfterOutcome:222.8, AfterPostOutcome:222.8
+[146.28] [ (#1)] [Target 1] {SpellID: 24977} tick Hit for 222.816 damage (SpellSchool: 8). (Threat: 222.816)
+[146.98] [ (#1)] Gained 34.870 mana from {OtherID: 2, Tag: 1}, 13.420 of it from regen buffs (4569.441 --> 4604.311) of 6514 total, regenerating from 145.793972s to 146.893972s in 11 ticks from 145.893972s.
+[146.98] [ (#1)] Queueing up {SpellID: 9876} to cast at 2m26.978000001s.
+[146.98] [ (#1)] Completed cast {SpellID: 9876}
+[146.98] [ (#1)] Spent 236.250 mana from {SpellID: 9876} (4604.311 --> 4368.061) of 6514 total.
+[146.98] [ (#1)] [Target 1] {SpellID: 9876} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:1136.8, AfterAttackerMods:1375.6, AfterResistances:1375.6, AfterTargetMods:1513.1, AfterOutcome:3026.3, AfterPostOutcome:3026.3
+[146.98] [ (#1)] [Target 1] {SpellID: 9876} Crit for 3026.265 damage (SpellSchool: 64). (Threat: 3026.265)
+[146.98] [ (#1)] {SpellID: 408255} stacks: 4 --> 3
+[146.98] [ (#1)] Casting {SpellID: 9876} (Cost = 236.250, Cast Time = 2.163s, GCD = 1.168s, Effective Time = 2.163s) APL: priority 11
+[146.99] [ (#1)] Aura refreshed: {SpellID: 16886}
+[146.99] [ (#1)] Gained 59.000 mana from {SpellID: 20355} (4368.061 --> 4427.061) of 6514 total.
+[147.31] [Target 1] Aura faded: {SpellID: 9835}
+[147.31] [ (#1)] [Target 1] {SpellID: 9835} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:157.1, AfterAttackerMods:230.0, AfterResistances:230.0, AfterTargetMods:253.0, AfterOutcome:253.0, AfterPostOutcome:253.0
+[147.31] [ (#1)] [Target 1] {SpellID: 9835} tick Hit for 253.027 damage (SpellSchool: 64). (Threat: 253.027)
+[148.28] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:152.2, AfterAttackerMods:202.6, AfterResistances:202.6, AfterTargetMods:222.8, AfterOutcome:222.8, AfterPostOutcome:222.8
+[148.28] [ (#1)] [Target 1] {SpellID: 24977} tick Hit for 222.816 damage (SpellSchool: 8). (Threat: 222.816)
+[149.14] [ (#1)] Gained 69.740 mana from {OtherID: 2, Tag: 1}, 26.840 of it from regen buffs (4427.061 --> 4496.801) of 6514 total, regenerating from 146.893972s to 149.093972s in 22 ticks from 146.993972s.
+[149.14] [ (#1)] Queueing up {SpellID: 9835} to cast at 2m29.141000001s.
+[149.14] [ (#1)] Completed cast {SpellID: 9876}
+[149.14] [ (#1)] Spent 236.250 mana from {SpellID: 9876} (4496.801 --> 4260.551) of 6514 total.
+[149.14] [ (#1)] [Target 1] {SpellID: 9876} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:1258.9, AfterAttackerMods:1523.3, AfterResistances:1523.3, AfterTargetMods:1675.6, AfterOutcome:1675.6, AfterPostOutcome:1675.6
+[149.14] [ (#1)] [Target 1] {SpellID: 9876} Hit for 1675.602 damage (SpellSchool: 64). (Threat: 1675.602)
+[149.14] [ (#1)] {SpellID: 408255} stacks: 3 --> 2
+[149.14] [ (#1)] Casting {SpellID: 9835} (Cost = 281.250, Cast Time = 0s, GCD = 1.168s, Effective Time = 1.168s) APL: priority 9
+[149.14] [ (#1)] Completed cast {SpellID: 9835}
+[149.14] [ (#1)] Spent 281.250 mana from {SpellID: 9835} (4260.551 --> 3979.301) of 6514 total.
+[149.14] [ (#1)] [Target 1] {SpellID: 9835} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:244.2, AfterAttackerMods:325.0, AfterResistances:357.5, AfterTargetMods:393.3, AfterOutcome:786.5, AfterPostOutcome:786.5
+[149.14] [Target 1] Aura gained: {SpellID: 9835}
+[149.14] [ (#1)] [Target 1] {SpellID: 9835} Crit (10% Pierced) for 786.545 damage (SpellSchool: 64). (Threat: 786.545)
+[149.15] [ (#1)] Gained 59.000 mana from {SpellID: 20355} (3979.301 --> 4038.301) of 6514 total.
+[149.15] [ (#1)] Aura refreshed: {SpellID: 16886}
+[149.15] [ (#1)] Gained 59.000 mana from {SpellID: 20355} (4038.301 --> 4097.301) of 6514 total.
+[150.28] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:152.2, AfterAttackerMods:202.6, AfterResistances:202.6, AfterTargetMods:222.8, AfterOutcome:445.6, AfterPostOutcome:445.6
+[150.28] [ (#1)] [Target 1] {SpellID: 24977} tick Crit for 445.631 damage (SpellSchool: 8). (Threat: 445.631)
+[150.31] [ (#1)] Gained 38.040 mana from {OtherID: 2, Tag: 1}, 14.640 of it from regen buffs (4097.301 --> 4135.341) of 6514 total, regenerating from 149.093972s to 150.293972s in 12 ticks from 149.193972s.
+[150.31] [ (#1)] Casting {SpellID: 9876} (Cost = 236.250, Cast Time = 2.163s, GCD = 1.168s, Effective Time = 2.163s) APL: priority 11
+[152.14] [ (#1)] [Target 1] {SpellID: 9835} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:157.1, AfterAttackerMods:230.0, AfterResistances:230.0, AfterTargetMods:253.0, AfterOutcome:506.1, AfterPostOutcome:506.1
+[152.14] [ (#1)] [Target 1] {SpellID: 9835} tick Crit for 506.054 damage (SpellSchool: 64). (Threat: 506.054)
+[152.15] [ (#1)] Aura faded: {SpellID: 16886}
+[152.28] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:152.2, AfterAttackerMods:202.6, AfterResistances:202.6, AfterTargetMods:222.8, AfterOutcome:445.6, AfterPostOutcome:445.6
+[152.28] [ (#1)] [Target 1] {SpellID: 24977} tick Crit for 445.631 damage (SpellSchool: 8). (Threat: 445.631)
+[152.47] [ (#1)] Gained 66.570 mana from {OtherID: 2, Tag: 1}, 25.620 of it from regen buffs (4135.341 --> 4201.911) of 6514 total, regenerating from 150.293972s to 152.393972s in 21 ticks from 150.393972s.
+[152.47] [ (#1)] Queueing up {SpellID: 9876} to cast at 2m32.472000001s.
+[152.47] [ (#1)] Completed cast {SpellID: 9876}
+[152.47] [ (#1)] Spent 236.250 mana from {SpellID: 9876} (4201.911 --> 3965.661) of 6514 total.
+[152.47] [ (#1)] [Target 1] {SpellID: 9876} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:1236.9, AfterAttackerMods:1496.6, AfterResistances:1496.6, AfterTargetMods:1646.2, AfterOutcome:1646.2, AfterPostOutcome:1646.2
+[152.47] [ (#1)] [Target 1] {SpellID: 9876} Hit for 1646.249 damage (SpellSchool: 64). (Threat: 1646.249)
+[152.47] [ (#1)] {SpellID: 408255} stacks: 2 --> 1
+[152.47] [ (#1)] Casting {SpellID: 9876} (Cost = 236.250, Cast Time = 2.379s, GCD = 1.427s, Effective Time = 2.379s) APL: priority 11
+[152.48] [ (#1)] Gained 59.000 mana from {SpellID: 20355} (3965.661 --> 4024.661) of 6514 total.
+[154.28] [Target 1] Aura faded: {SpellID: 24977}
+[154.28] [Target 1] Dynamic stat change: {"PhysicalHitPercent": 2.000,}
+[154.28] [Target 1] Aura faded: {SpellID: 24977}
+[154.28] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:152.2, AfterAttackerMods:202.6, AfterResistances:202.6, AfterTargetMods:222.8, AfterOutcome:222.8, AfterPostOutcome:222.8
+[154.28] [ (#1)] [Target 1] {SpellID: 24977} tick Hit for 222.816 damage (SpellSchool: 8). (Threat: 222.816)
+[154.85] [ (#1)] Gained 76.080 mana from {OtherID: 2, Tag: 1}, 29.280 of it from regen buffs (4024.661 --> 4100.741) of 6514 total, regenerating from 152.393972s to 154.793972s in 24 ticks from 152.493972s.
+[154.85] [ (#1)] Queueing up {SpellID: 24977} to cast at 2m34.851000001s.
+[154.85] [ (#1)] Completed cast {SpellID: 9876}
+[154.85] [ (#1)] Spent 236.250 mana from {SpellID: 9876} (4100.741 --> 3864.491) of 6514 total.
+[154.85] [ (#1)] [Target 1] {SpellID: 9876} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:1306.8, AfterAttackerMods:1581.3, AfterResistances:1581.3, AfterTargetMods:1739.4, AfterOutcome:1739.4, AfterPostOutcome:1739.4
+[154.85] [ (#1)] [Target 1] {SpellID: 9876} Hit for 1739.401 damage (SpellSchool: 64). (Threat: 1739.401)
+[154.85] [ (#1)] {SpellID: 408255} stacks: 1 --> 0
+[154.85] [ (#1)] Aura faded: {SpellID: 408255}
+[154.85] [ (#1)] Casting {SpellID: 24977} (Cost = 120.000, Cast Time = 0s, GCD = 1.427s, Effective Time = 1.427s) APL: priority 10
+[154.85] [ (#1)] Completed cast {SpellID: 24977}
+[154.85] [ (#1)] Spent 120.000 mana from {SpellID: 24977} (3864.491 --> 3744.491) of 6514 total.
+[154.85] [Target 1] Aura gained: {SpellID: 24977}
+[154.85] [Target 1] Dynamic stat change: {"PhysicalHitPercent": -2.000,}
+[154.85] [Target 1] Aura gained: {SpellID: 24977}
+[154.85] [ (#1)] [Target 1] {SpellID: 24977} Hit for 0.000 damage (SpellSchool: 8). (Threat: 0.000)
+[154.86] [ (#1)] Aura gained: {SpellID: 16870}
+[154.86] [ (#1)] Gained 59.000 mana from {SpellID: 20355} (3744.491 --> 3803.491) of 6514 total.
+[155.14] [ (#1)] [Target 1] {SpellID: 9835} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:157.1, AfterAttackerMods:230.0, AfterResistances:230.0, AfterTargetMods:253.0, AfterOutcome:506.1, AfterPostOutcome:506.1
+[155.14] [ (#1)] [Target 1] {SpellID: 9835} tick Crit for 506.054 damage (SpellSchool: 64). (Threat: 506.054)
+[156.28] [ (#1)] Gained 44.380 mana from {OtherID: 2, Tag: 1}, 17.080 of it from regen buffs (3803.491 --> 3847.871) of 6514 total, regenerating from 154.793972s to 156.193972s in 14 ticks from 154.893972s.
+[156.28] [ (#1)] Casting {SpellID: 9912} (Cost = 45.000, Cast Time = 1.427s, GCD = 1.427s, Effective Time = 1.427s) APL: priority 12
+[156.85] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:152.2, AfterAttackerMods:202.6, AfterResistances:202.6, AfterTargetMods:222.8, AfterOutcome:222.8, AfterPostOutcome:222.8
+[156.85] [ (#1)] [Target 1] {SpellID: 24977} tick Hit for 222.816 damage (SpellSchool: 8). (Threat: 222.816)
+[157.71] [ (#1)] Gained 47.550 mana from {OtherID: 2, Tag: 1}, 18.300 of it from regen buffs (3847.871 --> 3895.421) of 6514 total, regenerating from 156.193972s to 157.693972s in 15 ticks from 156.293972s.
+[157.71] [ (#1)] Queueing up {SpellID: 9912} to cast at 2m37.705000001s.
+[157.71] [ (#1)] Completed cast {SpellID: 9912}
+[157.71] [ (#1)] Spent 45.000 mana from {SpellID: 9912} (3895.421 --> 3850.421) of 6514 total.
+[157.71] [ (#1)] [Target 1] {SpellID: 9912} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:529.1, AfterAttackerMods:640.2, AfterResistances:640.2, AfterTargetMods:704.2, AfterOutcome:704.2, AfterPostOutcome:704.2
+[157.71] [ (#1)] Aura gained: {SpellID: 408255}
+[157.71] [ (#1)] {SpellID: 408255} stacks: 0 --> 2
+[157.71] [ (#1)] Casting {SpellID: 9912} (Cost = 45.000, Cast Time = 1.427s, GCD = 1.427s, Effective Time = 1.427s) APL: priority 12
+[158.14] [ (#1)] [Target 1] {SpellID: 9835} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:157.1, AfterAttackerMods:230.0, AfterResistances:230.0, AfterTargetMods:253.0, AfterOutcome:253.0, AfterPostOutcome:253.0
+[158.14] [ (#1)] [Target 1] {SpellID: 9835} tick Hit for 253.027 damage (SpellSchool: 64). (Threat: 253.027)
+[158.71] [ (#1)] [Target 1] {SpellID: 9912} Hit for 704.200 damage (SpellSchool: 8). (Threat: 704.200)
+[158.72] [ (#1)] Gained 31.700 mana from {OtherID: 2, Tag: 1}, 12.200 of it from regen buffs (3850.421 --> 3882.121) of 6514 total, regenerating from 157.693972s to 158.693972s in 10 ticks from 157.793972s.
+[158.72] [ (#1)] Gained 59.000 mana from {SpellID: 20355} (3882.121 --> 3941.121) of 6514 total.
+[158.85] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:152.2, AfterAttackerMods:202.6, AfterResistances:202.6, AfterTargetMods:222.8, AfterOutcome:222.8, AfterPostOutcome:222.8
+[158.85] [ (#1)] [Target 1] {SpellID: 24977} tick Hit for 222.816 damage (SpellSchool: 8). (Threat: 222.816)
+[159.13] [ (#1)] Gained 12.680 mana from {OtherID: 2, Tag: 1}, 4.880 of it from regen buffs (3941.121 --> 3953.801) of 6514 total, regenerating from 158.693972s to 159.093972s in 4 ticks from 158.793972s.
+[159.13] [ (#1)] Queueing up {SpellID: 9876} to cast at 2m39.132000001s.
+[159.13] [ (#1)] Completed cast {SpellID: 9912}
+[159.13] [ (#1)] Spent 45.000 mana from {SpellID: 9912} (3953.801 --> 3908.801) of 6514 total.
+[159.13] [ (#1)] [Target 1] {SpellID: 9912} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:519.0, AfterAttackerMods:628.0, AfterResistances:753.6, AfterTargetMods:829.0, AfterOutcome:829.0, AfterPostOutcome:829.0
+[159.13] [ (#1)] Aura refreshed: {SpellID: 408255}
+[159.13] [ (#1)] {SpellID: 408255} stacks: 2 --> 4
+[159.13] [ (#1)] Casting {SpellID: 9876} (Cost = 0.000, Cast Time = 2.379s, GCD = 1.427s, Effective Time = 2.379s) APL: priority 11
+[160.13] [ (#1)] [Target 1] {SpellID: 9912} Hit (20% Pierced) for 828.950 damage (SpellSchool: 8). (Threat: 828.950)
+[160.13] [ (#1)] Casting {SpellID: 1308132} (Cost = 0.000, Cast Time = 0s, GCD = 0s, Effective Time = 0s)
+[160.13] [ (#1)] Completed cast {SpellID: 1308132}
+[160.13] [ (#1)] [Target 1] {SpellID: 1308132} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:147.0, AfterAttackerMods:177.9, AfterResistances:177.9, AfterTargetMods:195.7, AfterOutcome:195.7, AfterPostOutcome:195.7
+[160.13] [ (#1)] [Target 1] {SpellID: 1308132} Hit for 195.657 damage (SpellSchool: 64). (Threat: 195.657)
+[160.85] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:152.2, AfterAttackerMods:202.6, AfterResistances:202.6, AfterTargetMods:222.8, AfterOutcome:222.8, AfterPostOutcome:222.8
+[160.85] [ (#1)] [Target 1] {SpellID: 24977} tick Hit for 222.816 damage (SpellSchool: 8). (Threat: 222.816)
+[161.14] [ (#1)] [Target 1] {SpellID: 9835} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:157.1, AfterAttackerMods:230.0, AfterResistances:230.0, AfterTargetMods:253.0, AfterOutcome:506.1, AfterPostOutcome:506.1
+[161.14] [ (#1)] [Target 1] {SpellID: 9835} tick Crit for 506.054 damage (SpellSchool: 64). (Threat: 506.054)
+[161.51] [ (#1)] Gained 76.080 mana from {OtherID: 2, Tag: 1}, 29.280 of it from regen buffs (3908.801 --> 3984.881) of 6514 total, regenerating from 159.093972s to 161.493972s in 24 ticks from 159.193972s.
+[161.51] [ (#1)] Queueing up {SpellID: 9876} to cast at 2m41.511000001s.
+[161.51] [ (#1)] Completed cast {SpellID: 9876}
+[161.51] [ (#1)] [Target 1] {SpellID: 9876} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:1176.7, AfterAttackerMods:1423.8, AfterResistances:1423.8, AfterTargetMods:1566.1, AfterOutcome:3132.3, AfterPostOutcome:3132.3
+[161.51] [ (#1)] [Target 1] {SpellID: 9876} Crit for 3132.283 damage (SpellSchool: 64). (Threat: 3132.283)
+[161.51] [ (#1)] Aura faded: {SpellID: 16870}
+[161.51] [ (#1)] {SpellID: 408255} stacks: 4 --> 3
+[161.51] [ (#1)] Casting {SpellID: 9876} (Cost = 236.250, Cast Time = 2.379s, GCD = 1.427s, Effective Time = 2.379s) APL: priority 11
+[161.52] [ (#1)] Aura gained: {SpellID: 16886}
+[162.85] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:152.2, AfterAttackerMods:202.6, AfterResistances:202.6, AfterTargetMods:222.8, AfterOutcome:445.6, AfterPostOutcome:445.6
+[162.85] [ (#1)] [Target 1] {SpellID: 24977} tick Crit for 445.631 damage (SpellSchool: 8). (Threat: 445.631)
+[163.89] [ (#1)] Gained 72.910 mana from {OtherID: 2, Tag: 1}, 28.060 of it from regen buffs (3984.881 --> 4057.791) of 6514 total, regenerating from 161.493972s to 163.793972s in 23 ticks from 161.593972s.
+[163.89] [ (#1)] Queueing up {SpellID: 9876} to cast at 2m43.890000001s.
+[163.89] [ (#1)] Completed cast {SpellID: 9876}
+[163.89] [ (#1)] Spent 236.250 mana from {SpellID: 9876} (4057.791 --> 3821.541) of 6514 total.
+[163.89] [ (#1)] [Target 1] {SpellID: 9876} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:1169.2, AfterAttackerMods:1414.7, AfterResistances:1414.7, AfterTargetMods:1556.1, AfterOutcome:1556.1, AfterPostOutcome:1556.1
+[163.89] [ (#1)] [Target 1] {SpellID: 9876} Hit for 1556.143 damage (SpellSchool: 64). (Threat: 1556.143)
+[163.89] [ (#1)] {SpellID: 408255} stacks: 3 --> 2
+[163.89] [ (#1)] Casting {SpellID: 9876} (Cost = 236.250, Cast Time = 2.163s, GCD = 1.168s, Effective Time = 2.163s) APL: priority 11
+[163.90] [ (#1)] Gained 3.170 mana from {OtherID: 2, Tag: 1}, 1.220 of it from regen buffs (3821.541 --> 3824.711) of 6514 total, regenerating from 163.793972s to 163.893972s in 1 ticks from 163.893972s.
+[163.90] [ (#1)] Gained 59.000 mana from {SpellID: 20355} (3824.711 --> 3883.711) of 6514 total.
+[164.14] [Target 1] Aura faded: {SpellID: 9835}
+[164.14] [ (#1)] [Target 1] {SpellID: 9835} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:157.1, AfterAttackerMods:230.0, AfterResistances:230.0, AfterTargetMods:253.0, AfterOutcome:253.0, AfterPostOutcome:253.0
+[164.14] [ (#1)] [Target 1] {SpellID: 9835} tick Hit for 253.027 damage (SpellSchool: 64). (Threat: 253.027)
+[164.52] [ (#1)] Aura faded: {SpellID: 16886}
+[164.85] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:152.2, AfterAttackerMods:202.6, AfterResistances:202.6, AfterTargetMods:222.8, AfterOutcome:445.6, AfterPostOutcome:445.6
+[164.85] [ (#1)] [Target 1] {SpellID: 24977} tick Crit for 445.631 damage (SpellSchool: 8). (Threat: 445.631)
+[166.05] [ (#1)] Gained 66.570 mana from {OtherID: 2, Tag: 1}, 25.620 of it from regen buffs (3883.711 --> 3950.281) of 6514 total, regenerating from 163.893972s to 165.993972s in 21 ticks from 163.993972s.
+[166.05] [ (#1)] Queueing up {SpellID: 9835} to cast at 2m46.053000001s.
+[166.05] [ (#1)] Completed cast {SpellID: 9876}
+[166.05] [ (#1)] Spent 236.250 mana from {SpellID: 9876} (3950.281 --> 3714.031) of 6514 total.
+[166.05] [ (#1)] [Target 1] {SpellID: 9876} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:1208.9, AfterAttackerMods:1462.7, AfterResistances:1462.7, AfterTargetMods:1609.0, AfterOutcome:1609.0, AfterPostOutcome:1609.0
+[166.05] [ (#1)] [Target 1] {SpellID: 9876} Hit for 1609.020 damage (SpellSchool: 64). (Threat: 1609.020)
+[166.05] [ (#1)] {SpellID: 408255} stacks: 2 --> 1
+[166.05] [ (#1)] Casting {SpellID: 9835} (Cost = 281.250, Cast Time = 0s, GCD = 1.427s, Effective Time = 1.427s) APL: priority 9
+[166.05] [ (#1)] Completed cast {SpellID: 9835}
+[166.05] [ (#1)] Spent 281.250 mana from {SpellID: 9835} (3714.031 --> 3432.781) of 6514 total.
+[166.05] [ (#1)] [Target 1] {SpellID: 9835} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:243.1, AfterAttackerMods:323.6, AfterResistances:323.6, AfterTargetMods:356.0, AfterOutcome:356.0, AfterPostOutcome:356.0
+[166.05] [Target 1] Aura gained: {SpellID: 9835}
+[166.05] [ (#1)] [Target 1] {SpellID: 9835} Hit for 355.994 damage (SpellSchool: 64). (Threat: 355.994)
+[166.06] [ (#1)] Gained 59.000 mana from {SpellID: 20355} (3432.781 --> 3491.781) of 6514 total.
+[166.06] [ (#1)] Gained 59.000 mana from {SpellID: 20355} (3491.781 --> 3550.781) of 6514 total.
+[166.85] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:152.2, AfterAttackerMods:202.6, AfterResistances:243.1, AfterTargetMods:267.4, AfterOutcome:267.4, AfterPostOutcome:267.4
+[166.85] [ (#1)] [Target 1] {SpellID: 24977} tick Hit (20% Pierced) for 267.379 damage (SpellSchool: 8). (Threat: 267.379)
+[167.48] [ (#1)] Gained 44.380 mana from {OtherID: 2, Tag: 1}, 17.080 of it from regen buffs (3550.781 --> 3595.161) of 6514 total, regenerating from 165.993972s to 167.393972s in 14 ticks from 166.093972s.
+[167.48] [ (#1)] Casting {SpellID: 9876} (Cost = 236.250, Cast Time = 2.379s, GCD = 1.427s, Effective Time = 2.379s) APL: priority 11
+[168.85] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:152.2, AfterAttackerMods:202.6, AfterResistances:202.6, AfterTargetMods:222.8, AfterOutcome:222.8, AfterPostOutcome:222.8
+[168.85] [ (#1)] [Target 1] {SpellID: 24977} tick Hit for 222.816 damage (SpellSchool: 8). (Threat: 222.816)
+[169.05] [ (#1)] [Target 1] {SpellID: 9835} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:157.1, AfterAttackerMods:230.0, AfterResistances:230.0, AfterTargetMods:253.0, AfterOutcome:253.0, AfterPostOutcome:253.0
+[169.05] [ (#1)] [Target 1] {SpellID: 9835} tick Hit for 253.027 damage (SpellSchool: 64). (Threat: 253.027)
+[169.86] [ (#1)] Gained 76.080 mana from {OtherID: 2, Tag: 1}, 29.280 of it from regen buffs (3595.161 --> 3671.241) of 6514 total, regenerating from 167.393972s to 169.793972s in 24 ticks from 167.493972s.
+[169.86] [ (#1)] Queueing up {SpellID: 9912} to cast at 2m49.859000001s.
+[169.86] [ (#1)] Completed cast {SpellID: 9876}
+[169.86] [ (#1)] Spent 236.250 mana from {SpellID: 9876} (3671.241 --> 3434.991) of 6514 total.
+[169.86] [ (#1)] [Target 1] {SpellID: 9876} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:1244.4, AfterAttackerMods:1505.7, AfterResistances:1806.9, AfterTargetMods:1987.5, AfterOutcome:1987.5, AfterPostOutcome:1987.5
+[169.86] [ (#1)] [Target 1] {SpellID: 9876} Hit (20% Pierced) for 1987.539 damage (SpellSchool: 64). (Threat: 1987.539)
+[169.86] [ (#1)] Casting {SpellID: 1308132} (Cost = 0.000, Cast Time = 0s, GCD = 0s, Effective Time = 0s)
+[169.86] [ (#1)] Completed cast {SpellID: 1308132}
+[169.86] [ (#1)] [Target 1] {SpellID: 1308132} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:173.0, AfterAttackerMods:209.3, AfterResistances:209.3, AfterTargetMods:230.3, AfterOutcome:230.3, AfterPostOutcome:230.3
+[169.86] [ (#1)] {SpellID: 408255} stacks: 1 --> 0
+[169.86] [ (#1)] Aura faded: {SpellID: 408255}
+[169.86] [ (#1)] Casting {SpellID: 9912} (Cost = 45.000, Cast Time = 1.427s, GCD = 1.427s, Effective Time = 1.427s) APL: priority 12
+[169.86] [ (#1)] [Target 1] {SpellID: 1308132} Hit for 230.263 damage (SpellSchool: 64). (Threat: 230.263)
+[169.87] [ (#1)] Gained 59.000 mana from {SpellID: 20355} (3434.991 --> 3493.991) of 6514 total.
+[170.85] [Target 1] Aura faded: {SpellID: 24977}
+[170.85] [Target 1] Dynamic stat change: {"PhysicalHitPercent": 2.000,}
+[170.85] [Target 1] Aura faded: {SpellID: 24977}
+[170.85] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:152.2, AfterAttackerMods:202.6, AfterResistances:202.6, AfterTargetMods:222.8, AfterOutcome:222.8, AfterPostOutcome:222.8
+[170.85] [ (#1)] [Target 1] {SpellID: 24977} tick Hit for 222.816 damage (SpellSchool: 8). (Threat: 222.816)
+[171.29] [ (#1)] Gained 44.380 mana from {OtherID: 2, Tag: 1}, 17.080 of it from regen buffs (3493.991 --> 3538.371) of 6514 total, regenerating from 169.793972s to 171.193972s in 14 ticks from 169.893972s.
+[171.29] [ (#1)] Queueing up {SpellID: 24977} to cast at 2m51.286000001s.
+[171.29] [ (#1)] Completed cast {SpellID: 9912}
+[171.29] [ (#1)] Spent 45.000 mana from {SpellID: 9912} (3538.371 --> 3493.371) of 6514 total.
+[171.29] [ (#1)] [Target 1] {SpellID: 9912} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:543.2, AfterAttackerMods:657.3, AfterResistances:657.3, AfterTargetMods:723.0, AfterOutcome:1446.0, AfterPostOutcome:1446.0
+[171.29] [ (#1)] Aura gained: {SpellID: 408255}
+[171.29] [ (#1)] {SpellID: 408255} stacks: 0 --> 2
+[171.29] [ (#1)] Casting {ItemID: 12662} (Cost = 0.000, Cast Time = 0s, GCD = 0s, Effective Time = 0s) APL: priority 4
+[171.29] [ (#1)] Completed cast {ItemID: 12662}
+[171.29] [ (#1)] Gained 1165.000 mana from {ItemID: 12662} (3493.371 --> 4658.371) of 6514 total.
+[171.29] [ (#1)] [ (#1)] {ItemID: 12662, Tag: 1} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 727.0, BaseDamage:657.0, AfterAttackerMods:722.7, AfterResistances:722.7, AfterTargetMods:722.7, AfterOutcome:722.7, AfterPostOutcome:722.7
+[171.29] [ (#1)] [ (#1)] {ItemID: 12662, Tag: 1} Hit for 722.700 damage (SpellSchool: 32). (Threat: 722.700)
+[171.29] [ (#1)] Spent 722.700 health from {OtherID: 9} (5683.900 --> 4961.200) of 6378 total.
+[171.29] [ (#1)] Casting {SpellID: 24977} (Cost = 120.000, Cast Time = 0s, GCD = 1.427s, Effective Time = 1.427s) APL: priority 10
+[171.29] [ (#1)] Completed cast {SpellID: 24977}
+[171.29] [ (#1)] Spent 120.000 mana from {SpellID: 24977} (4658.371 --> 4538.371) of 6514 total.
+[171.29] [Target 1] Aura gained: {SpellID: 24977}
+[171.29] [Target 1] Dynamic stat change: {"PhysicalHitPercent": -2.000,}
+[171.29] [Target 1] Aura gained: {SpellID: 24977}
+[171.29] [ (#1)] [Target 1] {SpellID: 24977} Hit for 0.000 damage (SpellSchool: 8). (Threat: 0.000)
+[172.05] [ (#1)] [Target 1] {SpellID: 9835} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:157.1, AfterAttackerMods:230.0, AfterResistances:230.0, AfterTargetMods:253.0, AfterOutcome:506.1, AfterPostOutcome:506.1
+[172.05] [ (#1)] [Target 1] {SpellID: 9835} tick Crit for 506.054 damage (SpellSchool: 64). (Threat: 506.054)
+[172.29] [ (#1)] [Target 1] {SpellID: 9912} Crit for 1445.955 damage (SpellSchool: 8). (Threat: 1445.955)
+[172.30] [ (#1)] Aura gained: {SpellID: 16886}
+[172.71] [ (#1)] Gained 47.550 mana from {OtherID: 2, Tag: 1}, 18.300 of it from regen buffs (4538.371 --> 4585.921) of 6514 total, regenerating from 171.193972s to 172.693972s in 15 ticks from 171.293972s.
+[172.71] [ (#1)] Casting {SpellID: 9876} (Cost = 236.250, Cast Time = 2.163s, GCD = 1.168s, Effective Time = 2.163s) APL: priority 11
+[173.29] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:152.2, AfterAttackerMods:202.6, AfterResistances:222.8, AfterTargetMods:245.1, AfterOutcome:245.1, AfterPostOutcome:245.1
+[173.29] [ (#1)] [Target 1] {SpellID: 24977} tick Hit (10% Pierced) for 245.097 damage (SpellSchool: 8). (Threat: 245.097)
+[174.88] [ (#1)] Gained 66.570 mana from {OtherID: 2, Tag: 1}, 25.620 of it from regen buffs (4585.921 --> 4652.491) of 6514 total, regenerating from 172.693972s to 174.793972s in 21 ticks from 172.793972s.
+[174.88] [ (#1)] Queueing up {SpellID: 9876} to cast at 2m54.876000001s.
+[174.88] [ (#1)] Completed cast {SpellID: 9876}
+[174.88] [ (#1)] Spent 236.250 mana from {SpellID: 9876} (4652.491 --> 4416.241) of 6514 total.
+[174.88] [ (#1)] [Target 1] {SpellID: 9876} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:1227.1, AfterAttackerMods:1484.8, AfterResistances:1484.8, AfterTargetMods:1633.2, AfterOutcome:1633.2, AfterPostOutcome:1633.2
+[174.88] [ (#1)] [Target 1] {SpellID: 9876} Hit for 1633.239 damage (SpellSchool: 64). (Threat: 1633.239)
+[174.88] [ (#1)] {SpellID: 408255} stacks: 2 --> 1
+[174.88] [ (#1)] Casting {SpellID: 9876} (Cost = 236.250, Cast Time = 2.163s, GCD = 1.168s, Effective Time = 2.163s) APL: priority 11
+[174.89] [ (#1)] Gained 59.000 mana from {SpellID: 20355} (4416.241 --> 4475.241) of 6514 total.
+[175.05] [ (#1)] [Target 1] {SpellID: 9835} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:157.1, AfterAttackerMods:230.0, AfterResistances:230.0, AfterTargetMods:253.0, AfterOutcome:253.0, AfterPostOutcome:253.0
+[175.05] [ (#1)] [Target 1] {SpellID: 9835} tick Hit for 253.027 damage (SpellSchool: 64). (Threat: 253.027)
+[175.29] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:152.2, AfterAttackerMods:202.6, AfterResistances:202.6, AfterTargetMods:222.8, AfterOutcome:445.6, AfterPostOutcome:445.6
+[175.29] [ (#1)] [Target 1] {SpellID: 24977} tick Crit for 445.631 damage (SpellSchool: 8). (Threat: 445.631)
+[175.30] [ (#1)] Aura faded: {SpellID: 16886}
+[177.04] [ (#1)] Gained 69.740 mana from {OtherID: 2, Tag: 1}, 26.840 of it from regen buffs (4475.241 --> 4544.981) of 6514 total, regenerating from 174.793972s to 176.993972s in 22 ticks from 174.893972s.
+[177.04] [ (#1)] Queueing up {SpellID: 9912} to cast at 2m57.039000001s.
+[177.04] [ (#1)] Completed cast {SpellID: 9876}
+[177.04] [ (#1)] Spent 236.250 mana from {SpellID: 9876} (4544.981 --> 4308.731) of 6514 total.
+[177.04] [ (#1)] [Target 1] {SpellID: 9876} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:1213.2, AfterAttackerMods:1468.0, AfterResistances:1468.0, AfterTargetMods:1614.8, AfterOutcome:3229.5, AfterPostOutcome:3229.5
+[177.04] [ (#1)] [Target 1] {SpellID: 9876} Crit for 3229.525 damage (SpellSchool: 64). (Threat: 3229.525)
+[177.04] [ (#1)] {SpellID: 408255} stacks: 1 --> 0
+[177.04] [ (#1)] Aura faded: {SpellID: 408255}
+[177.04] [ (#1)] Casting {SpellID: 9912} (Cost = 45.000, Cast Time = 1.427s, GCD = 1.427s, Effective Time = 1.427s) APL: priority 12
+[177.05] [ (#1)] Aura gained: {SpellID: 16886}
+[177.05] [ (#1)] Aura gained: {SpellID: 16870}
+[177.29] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:152.2, AfterAttackerMods:202.6, AfterResistances:202.6, AfterTargetMods:222.8, AfterOutcome:222.8, AfterPostOutcome:222.8
+[177.29] [ (#1)] [Target 1] {SpellID: 24977} tick Hit for 222.816 damage (SpellSchool: 8). (Threat: 222.816)
+[178.05] [ (#1)] [Target 1] {SpellID: 9835} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:157.1, AfterAttackerMods:230.0, AfterResistances:230.0, AfterTargetMods:253.0, AfterOutcome:506.1, AfterPostOutcome:506.1
+[178.05] [ (#1)] [Target 1] {SpellID: 9835} tick Crit for 506.054 damage (SpellSchool: 64). (Threat: 506.054)
+[178.47] [ (#1)] Gained 44.380 mana from {OtherID: 2, Tag: 1}, 17.080 of it from regen buffs (4308.731 --> 4353.111) of 6514 total, regenerating from 176.993972s to 178.393972s in 14 ticks from 177.093972s.
+[178.47] [ (#1)] Queueing up {SpellID: 9835} to cast at 2m58.466000001s.
+[178.47] [ (#1)] Completed cast {SpellID: 9912}
+[178.47] [ (#1)] Spent 45.000 mana from {SpellID: 9912} (4353.111 --> 4308.111) of 6514 total.
+[178.47] [ (#1)] [Target 1] {SpellID: 9912} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:556.7, AfterAttackerMods:673.7, AfterResistances:673.7, AfterTargetMods:741.0, AfterOutcome:1482.0, AfterPostOutcome:1482.0
+[178.47] [ (#1)] Aura gained: {SpellID: 408255}
+[178.47] [ (#1)] {SpellID: 408255} stacks: 0 --> 2
+[178.47] [ (#1)] Casting {SpellID: 9835} (Cost = 0.000, Cast Time = 0s, GCD = 1.168s, Effective Time = 1.168s) APL: priority 8
+[178.47] [ (#1)] Completed cast {SpellID: 9835}
+[178.47] [ (#1)] [Target 1] {SpellID: 9835} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:241.9, AfterAttackerMods:322.0, AfterResistances:322.0, AfterTargetMods:354.2, AfterOutcome:354.2, AfterPostOutcome:354.2
+[178.47] [Target 1] Aura faded: {SpellID: 9835}
+[178.47] [Target 1] Aura gained: {SpellID: 9835}
+[178.47] [ (#1)] [Target 1] {SpellID: 9835} Hit for 354.222 damage (SpellSchool: 64). (Threat: 354.222)
+[178.47] [ (#1)] Casting {SpellID: 1308132} (Cost = 0.000, Cast Time = 0s, GCD = 0s, Effective Time = 0s)
+[178.47] [ (#1)] Completed cast {SpellID: 1308132}
+[178.47] [ (#1)] [Target 1] {SpellID: 1308132} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:129.0, AfterAttackerMods:156.1, AfterResistances:156.1, AfterTargetMods:171.7, AfterOutcome:171.7, AfterPostOutcome:171.7
+[178.47] [ (#1)] Aura faded: {SpellID: 16870}
+[178.47] [ (#1)] [Target 1] {SpellID: 1308132} Hit for 171.699 damage (SpellSchool: 64). (Threat: 171.699)
+[178.48] [ (#1)] Gained 59.000 mana from {SpellID: 20355} (4308.111 --> 4367.111) of 6514 total.
+[179.29] [ (#1)] [Target 1] {SpellID: 24977} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 767.0, BaseDamage:152.2, AfterAttackerMods:202.6, AfterResistances:202.6, AfterTargetMods:222.8, AfterOutcome:222.8, AfterPostOutcome:222.8
+[179.29] [ (#1)] [Target 1] {SpellID: 24977} tick Hit for 222.816 damage (SpellSchool: 8). (Threat: 222.816)
+[179.47] [ (#1)] [Target 1] {SpellID: 9912} Crit for 1482.041 damage (SpellSchool: 8). (Threat: 1482.041)
+[179.48] [ (#1)] Aura refreshed: {SpellID: 16886}
+[179.48] [ (#1)] Gained 31.700 mana from {OtherID: 2, Tag: 1}, 12.200 of it from regen buffs (4367.111 --> 4398.811) of 6514 total, regenerating from 178.393972s to 179.393972s in 10 ticks from 178.493972s.
+[179.48] [ (#1)] Gained 59.000 mana from {SpellID: 20355} (4398.811 --> 4457.811) of 6514 total.
+[179.63] [ (#1)] Gained 6.340 mana from {OtherID: 2, Tag: 1}, 2.440 of it from regen buffs (4457.811 --> 4464.151) of 6514 total, regenerating from 179.393972s to 179.593972s in 2 ticks from 179.493972s.
+[179.63] [ (#1)] Casting {SpellID: 9835} (Cost = 281.250, Cast Time = 0s, GCD = 1.168s, Effective Time = 1.168s) APL: priority 8
+[179.63] [ (#1)] Completed cast {SpellID: 9835}
+[179.63] [ (#1)] Spent 281.250 mana from {SpellID: 9835} (4464.151 --> 4182.901) of 6514 total.
+[179.63] [ (#1)] [Target 1] {SpellID: 9835} [DEBUG] MAP: 148.0, RAP: 0.0, SP: 747.0, BaseDamage:260.3, AfterAttackerMods:346.5, AfterResistances:381.1, AfterTargetMods:419.3, AfterOutcome:419.3, AfterPostOutcome:419.3
+[179.63] [Target 1] Aura faded: {SpellID: 9835}
+[179.63] [Target 1] Aura gained: {SpellID: 9835}
+[179.63] [ (#1)] [Target 1] {SpellID: 9835} Hit (10% Pierced) for 419.264 damage (SpellSchool: 64). (Threat: 419.264)
+[180.00] [ (#1)] Gained 12.680 mana from {OtherID: 2, Tag: 1}, 4.880 of it from regen buffs (4182.901 --> 4195.581) of 6514 total, regenerating from 179.593972s to 179.993972s in 4 ticks from 179.693972s.
+[180.00] [ (#1)] Aura faded: {SpellID: 24858}
+[180.00] [ (#1)] Dynamic stat change: {"Armor": -3783.600,}
+[180.00] [ (#1)] Dynamic stat change: {"Armor": -288.000,"BonusArmor": -288.000,}
+[180.00] [ (#1)] Aura faded: {SpellID: 1291061}
+[180.00] [ (#1)] Aura faded: {SpellID: 16886}
+[180.00] [ (#1)] Aura faded: {SpellID: 408255}
+[180.00] [ (#1)] {SpellID: 408255} stacks: 2 --> 0
+[180.00] [ (#1)] Aura faded: {SpellID: 10494, Tag: -1}
+[180.00] [ (#1)] Dynamic stat change: {"MP5": -25.000,}
+[180.00] [ (#1)] Gained 0.191 mana from {OtherID: 2, Tag: 1}, 0.074 of it from regen buffs (4195.581 --> 4195.772) of 6514 total, regenerating from 179.993972s to 180.000000s in 1 ticks from 180.093972s.
+[180.00] [ (#1)] Aura faded: {SpellID: 10157, Tag: -1}
+[180.00] [ (#1)] Dynamic stat change: {"Intellect": -38.000,"Mana": -570.000,"SpellCritPercent": -0.635,}
+[180.00] [ (#1)] Dynamic stat change: {"Intellect": 31.000,"Mana": 465.000,"SpellCritPercent": 0.518,}
+[180.00] [ (#1)] Aura faded: {SpellID: 27681, Tag: -1}
+[180.00] [ (#1)] Dynamic stat change: {"Spirit": -44.000,}
+[180.00] [ (#1)] Aura faded: {SpellID: 9885, Tag: -1}
+[180.00] [ (#1)] Dynamic stat change: {"Armor": -385.000,"ArmorNoMods": -385.000,}
+[180.00] [ (#1)] Dynamic stat change: {"Strength": -17.000,"AttackPower": -34.000,}
+[180.00] [ (#1)] Dynamic stat change: {"Agility": -17.000,"Armor": -34.000,"PhysicalCritPercent": -0.850,"DodgePercent": -0.850,}
+[180.00] [ (#1)] Dynamic stat change: {"Stamina": -18.000,"Health": -270.000,}
+[180.00] [ (#1)] Dynamic stat change: {"Intellect": -20.000,"Mana": -300.000,"SpellCritPercent": -0.334,}
+[180.00] [ (#1)] Dynamic stat change: {"Spirit": -18.000,}
+[180.00] [ (#1)] Dynamic stat change: {"FireResistance": -27.000,}
+[180.00] [ (#1)] Dynamic stat change: {"NatureResistance": -27.000,}
+[180.00] [ (#1)] Dynamic stat change: {"FrostResistance": -27.000,}
+[180.00] [ (#1)] Dynamic stat change: {"ShadowResistance": -27.000,}
+[180.00] [ (#1)] Dynamic stat change: {"ArcaneResistance": -27.000,}
+[180.00] [ (#1)] Aura faded: {SpellID: 10938, Tag: -1}
+[180.00] [ (#1)] Dynamic stat change: {"Stamina": -77.000,"Health": -1155.000,}
+[180.00] [ (#1)] Aura faded: {SpellID: 24907, Tag: -1}
+[180.00] [ (#1)] Dynamic stat change: {"PhysicalCritPercent": -3.000,"SpellCritPercent": -3.000,}
+[180.00] [ (#1)] Aura faded: {SpellID: 25898, Tag: -1}
+[180.00] [ (#1)] Dynamic dep disabled (Strength *= 1.10): {"Strength": -6.000,"AttackPower": -12.000,}
+[180.00] [ (#1)] Dynamic dep disabled (Agility *= 1.10): {"Agility": -6.000,"Armor": -12.000,"PhysicalCritPercent": -0.300,"DodgePercent": -0.300,}
+[180.00] [ (#1)] Dynamic dep disabled (Stamina *= 1.10): {"Stamina": -22.000,"Health": -330.000,}
+[180.00] [ (#1)] Dynamic dep disabled (Intellect *= 1.10): {"Intellect": -31.000,"Mana": -465.000,"SpellCritPercent": -0.518,}
+[180.00] [ (#1)] Dynamic dep disabled (Spirit *= 1.10): {"Spirit": -12.000,}
+[180.00] [ (#1)] Aura faded: {SpellID: 25894, Tag: -1}
+[180.00] [ (#1)] Dynamic stat change: {"MP5": -36.000,}
+[180.00] [ (#1)] Aura faded: {ItemID: 13512}
+[180.00] [ (#1)] Dynamic stat change: {"SpellDamage": -150.000,}
+[180.00] [ (#1)] Aura faded: {ItemID: 13454}
+[180.00] [ (#1)] Dynamic stat change: {"SpellDamage": -35.000,}
+[180.00] [ (#1)] Aura faded: {ItemID: 250343}
+[180.00] [ (#1)] Dynamic stat change: {"NatureDamage": -40.000,}
+[180.00] [ (#1)] Aura faded: {ItemID: 250337}
+[180.00] [ (#1)] Dynamic stat change: {"PhysicalCritPercent": -2.000,}
+[180.00] [ (#1)] Dynamic stat change: {"SpellCritPercent": -2.000,}
+[180.00] [ (#1)] Dynamic stat change: {"Intellect": -28.000,"Mana": -420.000,"SpellCritPercent": -0.468,}
+[180.00] [ (#1)] Aura faded: {ItemID: 250341}
+[180.00] [ (#1)] Dynamic stat change: {"MP5": -20.000,}
+[180.00] [ (#1)] Aura faded: {ItemID: 13933}
+[180.00] [ (#1)] Dynamic stat change: {"SpellDamage": -28.000,}
+[180.00] [ (#1)] Aura faded: {ItemID: 8423}
+[180.00] [ (#1)] Dynamic stat change: {"Intellect": -27.000,"Mana": -405.000,"SpellCritPercent": -0.451,}
+[180.00] [Target 1] Aura faded: {SpellID: 20355, Tag: -1}
+[180.00] [Target 1] Aura faded: {SpellID: 1311680, Tag: -1}
+[180.00] [Target 1] Dynamic stat change: {"FireResistance": 75.000,}
+[180.00] [Target 1] Dynamic stat change: {"NatureResistance": 75.000,}
+[180.00] [Target 1] Dynamic stat change: {"FrostResistance": 75.000,}
+[180.00] [Target 1] Dynamic stat change: {"ShadowResistance": 75.000,}
+[180.00] [Target 1] Dynamic stat change: {"ArcaneResistance": 75.000,}
+[180.00] [Target 1] Aura faded: {SpellID: 24977}
+[180.00] [Target 1] Dynamic stat change: {"PhysicalHitPercent": 2.000,}
+[180.00] [Target 1] Aura faded: {SpellID: 24977}
+[180.00] [Target 1] Aura faded: {SpellID: 9835}
