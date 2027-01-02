@@ -1,0 +1,30 @@
+spent before { limitPerHour: 1000, pointsSpentThisHour: 526.48 }
+3343 Priest Discipline healers round 2 ok, 2 tanks 3 healers 133 s, 2 dead: Guardian Druid, Protection Paladin, Discipline Priest, Restoration Druid, Restoration Shaman
+3344 Warrior Protection tanks round 2 ok, 1 tanks 3 healers 68 s, 0 dead: Protection Warrior, Holy Priest, Restoration Shaman, Restoration Druid
+3341 Priest Discipline healers round 2 ok, 1 tanks 3 healers 96 s, 0 dead: Protection Warrior, Discipline Priest, Restoration Shaman, Restoration Shaman
+3341 Druid Restoration healers round 2 ok, 2 tanks 4 healers 97 s, 2 dead: Guardian Druid, Protection Warrior, Holy Paladin, Restoration Druid, Restoration Shaman, Holy Priest
+3340 Priest Discipline healers round 2 ok, 2 tanks 4 healers 152 s, 1 dead: Protection Paladin, Protection Warrior, Holy Paladin, Holy Priest, Restoration Druid, Discipline Priest
+3340 Druid Guardian tanks round 2 ok, 2 tanks 3 healers 143 s, 1 dead: Guardian Druid, Protection Warrior, Holy Priest, Holy Paladin, Restoration Shaman
+3339 Priest Discipline healers round 2 ok, 2 tanks 4 healers 159 s, 0 dead: Protection Warrior, Guardian Druid, Restoration Druid, Restoration Shaman, Discipline Priest, Restoration Druid
+3339 Paladin Holy healers round 2 8 deaths
+3346 Priest Holy healers round 2 8 deaths
+3346 Priest Discipline healers round 2 ok, 2 tanks 3 healers 136 s, 1 dead: Protection Warrior, Protection Paladin, Restoration Shaman, Discipline Priest, Holy Paladin
+points 132 kills 95
+3490 7 Holy Priest 2, Disc Priest 2, Rest Druid 2, Rest Shaman 5, Holy Paladin 3, Prot Warrior 5, Guar Druid 4, Prot Paladin 4
+3485 5 Holy Priest 2, Disc Priest 2, Rest Druid 2, Rest Shaman 2, Holy Paladin 2, Prot Warrior 2, Guar Druid 2, Prot Paladin 4
+3487 7 Holy Priest 3, Disc Priest 2, Rest Druid 2, Rest Shaman 3, Holy Paladin 3, Prot Warrior 6, Guar Druid 5, Prot Paladin 2
+3489 7 Holy Priest 2, Disc Priest 2, Rest Druid 4, Rest Shaman 4, Holy Paladin 2, Prot Warrior 3, Guar Druid 3, Prot Paladin 2
+3484 7 Holy Priest 2, Disc Priest 2, Rest Druid 2, Rest Shaman 2, Holy Paladin 3, Prot Warrior 5, Guar Druid 3, Prot Paladin 3
+3486 7 Holy Priest 3, Disc Priest 2, Rest Druid 2, Rest Shaman 2, Holy Paladin 2, Prot Warrior 4, Guar Druid 2, Prot Paladin 3
+3491 7 Holy Priest 3, Disc Priest 2, Rest Druid 2, Rest Shaman 3, Holy Paladin 2, Prot Warrior 4, Guar Druid 2, Prot Paladin 3
+3483 6 Holy Priest 3, Disc Priest 2, Rest Druid 2, Rest Shaman 3, Holy Paladin 2, Prot Warrior 3, Guar Druid 5, Prot Paladin 3
+3345 4 Holy Priest 4, Disc Priest 2, Rest Druid 4, Rest Shaman 3, Holy Paladin 2, Prot Warrior 2, Guar Druid 3, Prot Paladin 2
+3343 6 Holy Priest 4, Disc Priest 2, Rest Druid 5, Rest Shaman 6, Holy Paladin 3, Prot Warrior 4, Guar Druid 3, Prot Paladin 4
+3342 4 Holy Priest 3, Disc Priest 4, Rest Druid 3, Rest Shaman 3, Holy Paladin 2, Prot Warrior 5, Guar Druid 3, Prot Paladin 3
+3344 5 Holy Priest 3, Disc Priest 2, Rest Druid 6, Rest Shaman 3, Holy Paladin 2, Prot Warrior 2, Guar Druid 2, Prot Paladin 4
+3341 4 Holy Priest 4, Disc Priest 2, Rest Druid 2, Rest Shaman 4, Holy Paladin 3, Prot Warrior 3, Guar Druid 2, Prot Paladin 2
+3340 5 Holy Priest 4, Disc Priest 2, Rest Druid 5, Rest Shaman 4, Holy Paladin 3, Prot Warrior 4, Guar Druid 2, Prot Paladin 4
+3339 4 Holy Priest 4, Disc Priest 2, Rest Druid 5, Rest Shaman 4, Holy Paladin 1, Prot Warrior 3, Guar Druid 2, Prot Paladin 2
+3346 3 Holy Priest 1, Disc Priest 2, Rest Druid 2, Rest Shaman 2, Holy Paladin 4, Prot Warrior 2, Guar Druid 1, Prot Paladin 2
+3338 4 Holy Priest 4, Disc Priest 2, Rest Druid 4, Rest Shaman 3, Holy Paladin 1, Prot Warrior 2, Guar Druid 2, Prot Paladin 2
+3337 3 Holy Priest 5, Disc Priest 1, Rest Druid 1, Rest Shaman 2, Holy Paladin 4, Prot Warrior 3, Guar Druid 2, Prot Paladin 1
